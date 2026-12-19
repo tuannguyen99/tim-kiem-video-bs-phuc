@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-24T07:21:39Z",
+ "updated": "2026-12-19T09:14:48Z",
  "videos": {
   "1Ft9vsq3QG4": {
    "overview": "Số 115 trong chuỗi về các vitamin nhóm B (sau B1, B2, B3, B6, B9, B12), phát sóng ngày 23/5/2026, chủ đề \"Vitamin B5 – sự hiện diện thầm lặng và khiêm cung\". Khoảng 70 phút đầu là phần giao lưu: bác sĩ trả lời bình luận khán giả, nhắc lại bảy nhóm vi chất đã xây dựng hơn hai năm qua, điểm lại 18 vi chất cơ bản và nhấn mạnh việc bổ sung vi chất cần đi cùng tình thương, hiểu biết và lối sống hài hòa. Phần chính (từ khoảng phút 78) giải thích B5 (acid pantothenic) là thành phần tạo coenzyme A, \"phương tiện\" đưa đường, béo, đạm vào ti thể để tạo năng lượng; kể năm vai trò của B5; dùng lý thuyết đồ thị để cho thấy B5 là một đỉnh bậc rất cao trong mạng chuyển hóa; phân tích đồng phân quay phải/quay trái (D/L) và vì sao điều này quan trọng khi chọn vitamin; rồi nêu nguy cơ thiếu B5 trong chế độ ăn hiện đại và ba dạng bổ sung (thực phẩm, panthenol bôi da, calcium pantothenate uống).",
@@ -13092,6 +13092,2504 @@
    "model": "claude-sonnet-5-5",
    "at": "2026-11-24T07:21:39Z",
    "dur": 10532
+  },
+  "CiFISNQaaBI": {
+   "overview": "Số 142 của chương trình bác sĩ Trần Văn Phúc xoay quanh chất xơ, khối dinh dưỡng thứ bảy từng bị lãng quên. Chất xơ được trình bày không chỉ là chổi quét ruột mà còn là thức ăn nuôi hệ vi sinh, nền tảng cho 'bộ não thứ hai' và hệ miễn dịch lớn nhất của cơ thể. Bác sĩ đi từ tiến hóa ăn uống của loài người, so sánh hệ tiêu hóa bò, gà, lợn và người, đến cơ chế phân tử: vi khuẩn lên men chất xơ thành acetat, propionat và butyrat, cùng cách phân loại chất xơ tan và không tan.\n\nVideo cũng nhấn mạnh hiểu biết là yếu tố quyết định khi bổ sung vi chất (cách đọc nhãn Omega 3, chọn hãng, bảo quản). Chương trình còn giải đáp về mãn kinh và 8 nguyên tắc bổ sung nội tiết tố. Phần lớn thời lượng phân tích hồ sơ một bệnh nhân Parkinson, cơ chế bệnh, trục ruột–não và tác hại của lá Phan Tả Diệp. Nội dung phù hợp người quan tâm dinh dưỡng, vi chất, sức khỏe đường ruột, phụ nữ tiền mãn kinh và người có người thân mắc Parkinson; chỉ mang tính tham khảo, không thay thế tư vấn y tế.",
+   "takeaways": [
+    "Chất xơ là khối dinh dưỡng thứ bảy (cùng carbohydrate, lipid, protein, vitamin, khoáng chất, nước); không loài động vật nào tự tiết enzyme tiêu hóa chất xơ, việc này nhờ vi khuẩn có lợi ở đại tràng.",
+    "Ăn đủ chất xơ (không thừa, không thiếu) giảm nguy cơ tử vong khoảng 21–25%, giảm bệnh chuyển hóa, tim mạch và giúp trẻ học tốt hơn; ở Mỹ khoảng 90% đàn ông và 95% phụ nữ thiếu chất xơ nghiêm trọng.",
+    "Vi khuẩn lên men chất xơ hòa tan tạo ba axit béo chuỗi ngắn: acetat nuôi não, propionat điều hòa mỡ máu (giảm LDL, tăng HDL), butyrat nuôi niêm mạc ruột (khoảng 70% nhu cầu năng lượng).",
+    "Chất xơ không tan (xenlulo, lignin) hút nước, tăng thể tích phân; chất xơ tan (pectin, beta glucan, inulin) được vi khuẩn lên men. Người đại tràng giãn, nhu động kém, rò rỉ ruột hoặc tổn thương thần kinh ruột nên ưu tiên chất xơ hòa tan.",
+    "Nhu cầu chất xơ 20–35 g/ngày, người Việt khoảng 25–30 g; ví dụ khoảng 150 g ngũ cốc nguyên hạt/đậu/củ, 500 g rau, 300 g quả và 10 g hạt. Thứ tự giàu xơ: hạt > đậu > ngũ cốc nguyên hạt > củ > nấm > hoa quả > rau.",
+    "Ưu tiên bổ sung chất xơ qua ăn uống; chỉ mua thực phẩm bổ sung khi không đủ, và phải uống đủ nước (nam trên 2 lít, nữ trên 1,7 lít/ngày), nếu không sẽ thành thảm họa.",
+    "Lá Phan Tả Diệp (sennoside) có nguồn gốc ngoại nhập, hút nước và điện giải vào đại tràng; dùng kéo dài gây nhờn thuốc, polyp, đại tràng đen, rò rỉ ruột, táo bón mãn tính, chỉ nên dùng tẩy ruột cấp trong vài ngày.",
+    "Hiệu quả vi chất phụ thuộc vào hiểu biết hơn giá hay thương hiệu: khoảng 60–64% sản phẩm NMN được cho là mất hoạt tính, và bảo quản sai làm hỏng sản phẩm. Với Omega 3 cần đủ 5 chỉ số (DHA, EPA, tổng Omega 3, tổng dầu cá, tổng chất béo); độ tinh khiết tính bằng (EPA+DHA)/tổng chất béo với hàng Mỹ và /tổng dầu cá với hàng châu Âu.",
+    "Mãn kinh chỉ chẩn đoán khi từ 40 tuổi trở lên, mất kinh liên tục từ 12 tháng và không tìm ra nguyên nhân; tuổi bình thường 48–52. Nhiều người mất kinh do thiếu vi chất có thể có kinh lại sau bổ sung.",
+    "Bổ sung nội tiết tố là con dao hai lưỡi, cần 8 nguyên tắc: bổ sung sớm (có chỉ định, không chống chỉ định, có nhu cầu), cửa sổ vàng (dưới 60 tuổi hoặc trong 10 năm sau mãn kinh), bảo vệ tử cung, cá thể hóa, đánh giá hàng năm, ung thư vú chỉ dùng tại chỗ, theo dõi triệu chứng sinh dục–tiết niệu, kiểm soát mỡ, insulin, cân nặng.",
+    "Quản lý sức khỏe cần khám định kỳ đúng cách, đường không quá 25–50 g/ngày, dầu mỡ khoảng 25–30 g/ngày, muối dưới 5 g/ngày, nước phụ nữ tối thiểu khoảng 1,7 lít/ngày, và vận động aerobic ít nhất 150 phút/tuần kèm 2–3 buổi kháng lực.",
+    "Parkinson bắt nguồn từ protein alpha-synuclein gấp lỗi, tạo thể Lewy và phá hủy tế bào thần kinh tiết dopamine. Gen chỉ là yếu tố nguy cơ; hóa chất, gốc tự do từ stress và thiếu vi chất mới thúc đẩy bệnh, còn tổn thương ti thể là điều đáng sợ nhất.",
+    "Táo bón và rò rỉ ruột thường xuất hiện 10–20 năm trước Parkinson, tổn thương lan theo dây thần kinh phế vị lên não (trục ruột–não); người có gia đình mang gen cần giữ ruột khỏe, đủ vi chất và chất xơ.",
+    "Với bệnh mạn tính nặng như Parkinson, nên bổ sung vi chất từ từ, cân đối, tránh dồn liều như vitamin D tăng vọt hay B12 lên khoảng 4.690 pg/ml, và chọn đúng dạng magie, canxi theo tình trạng ruột."
+   ],
+   "sections": [
+    {
+     "start": 2,
+     "end": 599,
+     "title": "Tiến hóa loài người và vai trò nền tảng của dinh dưỡng",
+     "points": [
+      {
+       "t": 2,
+       "text": "Chương trình số 142 phát sóng 9:00 sáng thứ Bảy 28/11/2026 có chủ đề: chất xơ là chìa khóa vàng vực dậy tế bào cơ thể. Chất xơ không chỉ là chiếc chổi quét rác đường ruột mà còn là dinh dưỡng tối thượng nuôi dưỡng hệ vi sinh, là chìa khóa vực dậy 'bộ não thứ hai' của cơ thể và củng cố hệ miễn dịch lớn nhất của cơ thể."
+      },
+      {
+       "t": 124,
+       "text": "Lưu ý: kênh YouTube Bác sĩ Trần Văn Phúc Official là duy nhất, không phát trên kênh hay nền tảng khác. Bác sĩ chỉ có một fanpage (bác sĩ viết tắt chấm Trần Văn Phúc) và một Facebook cá nhân tên Trần Văn Phúc. Khán giả cần cảnh giác với kênh giả mạo."
+      },
+      {
+       "t": 154,
+       "text": "Ekip khẳng định không quảng cáo, không bảo trợ hay đứng sau bất kỳ sản phẩm y tế, nhãn hàng, thương hiệu nào, không nhận tiền của đơn vị, tổ chức hay cá nhân nào; kiến thức được chia sẻ nhằm phụng sự sức khỏe cộng đồng."
+      },
+      {
+       "t": 216,
+       "text": "Từ năm 2024 đến nay, qua 142 số phát sóng, chương trình đã nói nhiều về các vi chất và nhóm chất dinh dưỡng, giúp thay đổi cơ bản cuộc sống, hướng tới 'thân khỏe, tâm an, trí sáng'. Số này tập trung vào một nhóm dưỡng chất rất quan trọng là chất xơ."
+      },
+      {
+       "t": 246,
+       "text": "Con người được mệnh danh là chúa tể của muôn loài nhờ quá trình tiến hóa từ vượn người; trong nhiều yếu tố, chế độ dinh dưỡng (ăn uống) là yếu tố nền tảng, cơ bản và đầu tiên quyết định con người khác với các loài vật khác."
+      },
+      {
+       "t": 308,
+       "text": "Giai đoạn 1: tổ tiên là loài vượn người sống trên cây, ăn chủ yếu nguồn thực vật: lá cây (già đến non) và hoa quả như chuối, mít, bưởi, cam. Chế độ này dựa gần như hoàn toàn vào thực vật."
+      },
+      {
+       "t": 371,
+       "text": "Với chế độ ăn thực vật, tổ tiên có tuổi thọ không cao và có bụng rất to để tiêu hóa thức ăn."
+      },
+      {
+       "t": 378,
+       "text": "Các kỷ băng hà tràn từ phía bắc xuống phía nam buộc vượn người di cư từ trên cây xuống mặt đất, phải cạnh tranh với nhiều loài khác; khí hậu khắc nghiệt hơn khiến nguồn thức ăn không còn dồi dào, và chỉ sống bằng thực vật là cực kỳ khó khăn."
+      },
+      {
+       "t": 401,
+       "text": "Giai đoạn 2: chuyển sang ăn thức ăn cứng (có vỏ, như các loại hạt vỏ cứng) và ăn 'mót'. Trước đây ăn lá và quả chín sẵn dễ bóc vỏ; nay để có thức ăn thì không còn đơn giản."
+      },
+      {
+       "t": 463,
+       "text": "Ăn mót nghĩa là ăn phần thừa của thú ăn thịt (như hổ, báo) săn mồi yếu hơn. Hai phần thú ăn thịt khó ăn là xương ống cứng (bên trong có tủy xương) và hộp sọ (bên trong có não); não và tủy xương đều chứa rất nhiều chất dinh dưỡng quan trọng."
+      },
+      {
+       "t": 524,
+       "text": "Khi mới xuống đất, con người không đủ sức khỏe để săn bắt con vật khác nên chuyển sang ăn mót xương ống và hộp sọ của các loài vật khác."
+      },
+      {
+       "t": 558,
+       "text": "Để ăn được, con người phải có kỹ thuật đập vỡ xương và hộp sọ để lấy tủy và não. Quá trình ăn hạt cứng và ăn mót này thúc đẩy sự phát triển của con người: phải dùng hàm để nhai hạt cứng chưa bóc vỏ được và để làm vỡ vật cứng như xương, dẫn tới xương hàm phát triển."
+      }
+     ]
+    },
+    {
+     "start": 601,
+     "end": 1199,
+     "title": "Tiến hóa ăn uống của loài người và sai lầm dinh dưỡng hiện đại",
+     "points": [
+      {
+       "t": 601,
+       "text": "Trong quá trình tiến hóa có hai nhánh: nhánh xương hàm (hàm dưới) phát triển, nhô ra phía trước và nhánh xương hàm ở mức bình thường. Các mẫu hóa thạch người cổ đại cho thấy xương hàm rất phát triển."
+      },
+      {
+       "t": 633,
+       "text": "Nhánh xương hàm dưới phát triển nhô ra dần không thích nghi và diệt vong; thay vào đó là nhóm người có xương hàm phát triển ở mức bình thường như hiện nay. Đây là giai đoạn thứ hai: ăn các vật cứng và đi mót thức ăn."
+      },
+      {
+       "t": 665,
+       "text": "Giai đoạn thứ ba là săn bắt và hái lượm: chủ động săn các loài vật và hái cây, cỏ về ăn, phát triển cao hơn bước đi mót trước đó vì điều kiện sống chỉ trông chờ mót thức ăn thì quá khắc nghiệt để duy trì nòi giống."
+      },
+      {
+       "t": 697,
+       "text": "Giai đoạn thứ tư là nền nông nghiệp (thời vua Thần Nông, biết canh tác; hàng triệu năm trước đó đã biết trồng trọt thuần hóa cây). Nông nghiệp gồm hai khái niệm là trồng trọt và chăn nuôi, thúc đẩy xã hội loài người phát triển."
+      },
+      {
+       "t": 727,
+       "text": "Giai đoạn thứ năm là thời kỳ công nghiệp, tức các cuộc cách mạng công nghiệp, thay đổi đáng kể bộ mặt cuộc sống."
+      },
+      {
+       "t": 758,
+       "text": "Trong năm giai đoạn, giai đoạn thứ ba đóng vai trò cực kỳ quan trọng vì phát minh ra lửa: biết nướng, nấu chín protein, chất béo và các sản vật hái lượm. Cách mạng về lửa đã thay đổi xã hội loài người."
+      },
+      {
+       "t": 788,
+       "text": "Nông nghiệp và công nghiệp giúp xã hội ngày càng dồi dào thức ăn, tiện nghi hơn. Nhưng từ thế kỷ 20, khi khoa học phát triển như vũ bão, con người có xu hướng chọn thức ăn tinh hơn, tức là được chế biến, vì cần nhanh và tiện nghi hơn, làm nguồn dinh dưỡng thay đổi đáng kể."
+      },
+      {
+       "t": 851,
+       "text": "Sai lầm của khoa học dinh dưỡng là luôn tách các thành phần dinh dưỡng và từng thức ăn ra để nghiên cứu, trong khi con người ăn thức ăn tổng hợp, hài hòa; vì vậy nghiên cứu không phản ánh toàn bộ bức tranh dinh dưỡng."
+      },
+      {
+       "t": 881,
+       "text": "Hậu quả là các khuyến cáo thay đổi bất hợp lý: có lúc ăn nhiều trứng rồi lại tẩy chay trứng; có lúc ăn nhiều đường rồi từ bỏ hoàn toàn đường; có lúc lao vào ăn butirat (bơ) rồi bỏ, sau lại ăn trở lại."
+      },
+      {
+       "t": 912,
+       "text": "Từ sau thế kỷ 20, dù khoa học dinh dưỡng phát triển cao vẫn liên tục mắc sai lầm, ảnh hưởng sức khỏe, là một căn nguyên làm nảy sinh nhiều bệnh tật và thay đổi mô hình bệnh tật, mô hình sức khỏe. Tuổi thọ, trí tuệ, khoa học tăng nhưng cùng lúc xuất hiện khủng hoảng bệnh tật."
+      },
+      {
+       "t": 942,
+       "text": "Trong hàng triệu năm phát triển, tổ tiên chủ yếu ăn thực vật nên chế độ ăn có rất nhiều chất xơ; sau cách mạng nông nghiệp và công nghiệp, con người dần từ bỏ chất xơ."
+      },
+      {
+       "t": 973,
+       "text": "Chất xơ có tác động vô cùng quan trọng và lớn đến đời sống loài vật nói chung và loài người nói riêng."
+      },
+      {
+       "t": 1005,
+       "text": "So sánh các loài: gia súc như trâu, bò, ngựa, cừu chủ yếu ăn thực vật (cỏ, rơm); còn người, lợn, gà thiên về ăn tạp."
+      },
+      {
+       "t": 1067,
+       "text": "Lấy bò làm đại diện cho loài ăn thuần thực vật để xem tiến hóa với chế độ thực vật: bò (và trâu) có bốn dạ dày chứ không phải một."
+      },
+      {
+       "t": 1098,
+       "text": "Dạ dày thứ nhất là dạ dày cỏ, lớn nhất, chủ yếu phát triển lớp cơ, chứa lượng cỏ rất nhiều và chứa cực nhiều vi khuẩn có lợi cùng các loại nấm để phân hủy, lên men cỏ."
+      },
+      {
+       "t": 1129,
+       "text": "Cỏ từ thực quản xuống dạ dày cỏ như một kho chứa; lúc nghỉ ngơi bò ợ cỏ lên để nhai lại."
+      },
+      {
+       "t": 1160,
+       "text": "Trong lòng bò, dạ dày cỏ ăn kém ngon nhất vì dai, độ giòn không bằng các bộ phận khác của dạ dày. Dạ dày thứ hai (như sách, tổ ong mà người ta hay ăn) được bác sĩ bắt đầu giới thiệu."
+      }
+     ]
+    },
+    {
+     "start": 1202,
+     "end": 1798,
+     "title": "Dạ dày bò, gà và mức độ ăn tạp ở các loài",
+     "points": [
+      {
+       "t": 1202,
+       "text": "Dạ dày thứ hai của bò là dạ dày tổ ong, nằm phía trước dạ dày cỏ. Cỏ bò ăn vào được chứa ở dạ dày cỏ, rồi được lọc ở bước thứ hai; thành tổ ong có các ô đa diện, chủ yếu hình ngũ giác (đôi khi lục giác)."
+      },
+      {
+       "t": 1232,
+       "text": "Tổ ong lọc tách phần cỏ ra riêng, còn sạn, đinh, kim loại, mảnh vụn và những thứ không tốt cho tiêu hóa thì dồn sang đây. Đây là nơi lưu trữ những thứ bò không tiêu hóa được, sau đó chúng được đẩy ra và thải qua phân."
+      },
+      {
+       "t": 1263,
+       "text": "Cỏ sau khi lọc đi xuống dạ dày thứ ba là dạ dày sách, cấu tạo bởi nhiều lá giống các tờ giấy của cuốn sách. Nhiệm vụ chính của dạ dày sách là hấp thu nước và điện giải."
+      },
+      {
+       "t": 1293,
+       "text": "Dạ dày thứ tư là dạ dày khế, có dạng múi khế và rất giống dạ dày người. Nó có các nếp gấp dọc tạo khía, nơi tiết dịch vị, acid và men tiêu hóa."
+      },
+      {
+       "t": 1322,
+       "text": "Trong ẩm thực, thứ tự ngon của dạ dày bò, trâu là tổ ong đứng đầu, thứ hai là dạ dày sách, thứ ba là dạ dày khế, thứ tư là dạ dày cơ."
+      },
+      {
+       "t": 1350,
+       "text": "Người Việt lại xếp sách ngon hơn tổ ong vì hay ăn món trần (sách trần, tổ ong trần), xào và lẩu. Sách rất giòn, mềm, dễ ăn, xào nấu tiện lợi."
+      },
+      {
+       "t": 1360,
+       "text": "Người Trung Quốc, Nhật, Hàn, Đài Loan, Hồng Kông và cả người phương Tây đều xếp tổ ong số một, vì họ chế biến rất kỹ và độ giòn, dai vừa phải của tổ ong phù hợp để chế biến thành món ăn."
+      },
+      {
+       "t": 1418,
+       "text": "Bò và trâu phải có bốn dạ dày mới tiêu hóa được thực vật, vì chế độ ăn thực vật rất phức tạp. Chúng ăn đơn điệu nhất (chủ yếu rơm, dạ, cỏ), cùng với cừu, dê. Các loài vượn, khỉ cũng có bụng và dạ dày to."
+      },
+      {
+       "t": 1450,
+       "text": "Ngựa chỉ có một dạ dày nhưng bù lại đường ruột rất dài: ruột non và đại tràng kéo dài tới 30 m để tiêu hóa thức ăn. Trâu bò có ruột ngắn hơn nên cấu trúc dạ dày phức tạp hơn. Ngựa còn ăn được thóc, ngũ cốc, còn trâu bò không ăn ngũ cốc."
+      },
+      {
+       "t": 1543,
+       "text": "Gia cầm như gà, vịt có chế độ ăn phức tạp hơn trâu bò một chút. Gà ăn hạt và sâu bọ nên có hai dạ dày; ngan, vịt ăn thêm thủy hải sản như cua, ốc, cá, tôm."
+      },
+      {
+       "t": 1576,
+       "text": "Diều gà không phải dạ dày mà là phần thực quản giãn to nhất, đóng vai trò kho chứa thức ăn, không có chức năng tiêu hóa, chỉ dẫn thức ăn từ miệng xuống dạ dày."
+      },
+      {
+       "t": 1606,
+       "text": "Gà có hai dạ dày: dạ dày trước (tuyến vị) tiết enzyme, acid, dịch vị để tiêu hóa, giống dạ dày người; dạ dày thứ hai là mề gà, co bóp thay cho răng."
+      },
+      {
+       "t": 1638,
+       "text": "Gà không có răng nên nghiền thức ăn bằng hai cách: ăn sỏi, đá nhỏ hỗ trợ tiêu hóa, và mề co bóp nghiền nát thức ăn."
+      },
+      {
+       "t": 1669,
+       "text": "Lợn ăn tạp hơn gà và bò: ăn cám, bèo, rau, cơm thừa canh cặn và mọi loại thịt, nhưng chỉ có một dạ dày."
+      },
+      {
+       "t": 1708,
+       "text": "Con người ăn tạp nhất trong mọi loài động vật: rau củ quả, thịt, cá, mọi thứ không có độc chất, và cũng chỉ có một dạ dày."
+      },
+      {
+       "t": 1739,
+       "text": "Thứ tự mức độ ăn tạp mà bác sĩ chọn so sánh là: người nhiều nhất, rồi lợn, gà, bò. Hai thái cực để so sánh là con người và con bò, với bò cần hệ tiêu hóa đặc biệt để tiêu hóa cỏ và rơm rạ."
+      }
+     ]
+    },
+    {
+     "start": 1800,
+     "end": 2399,
+     "title": "Chất xơ – khối dinh dưỡng thứ bảy và lợi ích sức khoẻ",
+     "points": [
+      {
+       "t": 1800,
+       "text": "Hệ tiêu hóa của loài ăn thực vật (gia súc) rất phức tạp: dạ dày có bốn ngăn và manh tràng phát triển rất lớn, là nơi chứa cực kỳ nhiều vi khuẩn để tiêu hóa thực vật."
+      },
+      {
+       "t": 1830,
+       "text": "Thực vật cung cấp ít năng lượng, trong khi não là cơ quan tiêu thụ năng lượng nhiều nhất cơ thể; vì vậy loài ăn cỏ đơn điệu như bò có não kém phát triển cả về thể tích so với trọng lượng cơ thể lẫn về trí tuệ, chủ yếu dùng não để phát hiện nguy hiểm rồi chiến đấu hoặc bỏ chạy (nên có câu 'ngu như bò')."
+      },
+      {
+       "t": 1894,
+       "text": "Con người thì ngược lại: chỉ có một dạ dày, manh tràng kém phát triển (ruột thừa thoái triển), còn bộ não lại phát triển lên."
+      },
+      {
+       "t": 1925,
+       "text": "Loài người phát triển qua các bước về thức ăn: từ thực vật đến săn bắt hái lượm, rồi xã hội nông nghiệp và công nghiệp; dù vậy hàng triệu năm trước chúng ta vẫn ăn rất nhiều thực vật, vốn chứa nhiều chất xơ (kể cả các loại hạt cũng rất nhiều chất xơ)."
+      },
+      {
+       "t": 1957,
+       "text": "Ăn đủ chất xơ giúp mô hình bệnh tật giảm rõ rệt, đặc biệt các bệnh chuyển hóa như mỡ máu, béo phì, tiểu đường, huyết áp và từ đó là bệnh tim mạch."
+      },
+      {
+       "t": 2019,
+       "text": "Chế độ ăn cân đối, đủ chất xơ cùng các dưỡng chất khác, không lệch mô hình nào, giúp trí tuệ tăng lên và tuổi thọ tăng lên."
+      },
+      {
+       "t": 2051,
+       "text": "Ăn đủ chất xơ (không thừa, không thiếu) làm giảm nguy cơ tử vong khoảng 21–25% và giảm bệnh tật nhiều; trẻ em ăn đủ chất xơ có xu hướng học hành, trí tuệ tốt hơn hẳn trẻ ăn thiếu chất xơ."
+      },
+      {
+       "t": 2082,
+       "text": "Theo giai thoại (chưa phải nghiên cứu chính thức) của một số nhà khoa học đến các nước như ở Châu Phi, nơi ăn ít thịt, cá, bơ, sữa và nhiều chất xơ, dù đời sống khó khăn và vệ sinh kém thì các bệnh của mô hình bệnh tật hiện đại vẫn không có."
+      },
+      {
+       "t": 2113,
+       "text": "Điều đập vào mắt các nhà khoa học đó là phân rất to (giống phân trâu, bò, ngựa, cừu) và ít mùi, không nặng mùi như người Châu Âu hoặc người Châu Á ở các nước phát triển."
+      },
+      {
+       "t": 2143,
+       "text": "Nhờ đó các bệnh đường ruột như táo bón, rò rỉ ruột, hội chứng ruột kích thích, đau dạ dày, trào ngược dạ dày thực quản giảm nhiều ở các quốc gia ăn nhiều chất xơ, còn ở các nước phát triển thì các bệnh này đang tăng lên."
+      },
+      {
+       "t": 2205,
+       "text": "Ở Mỹ, khoảng 90% đàn ông và 95% phụ nữ thiếu chất xơ nghiêm trọng, làm mô hình bệnh tật khác các quốc gia khác dù điều kiện kinh tế, khoa học kỹ thuật rất phát triển."
+      },
+      {
+       "t": 2257,
+       "text": "Dinh dưỡng có bảy khối (tương tự bảy nhóm vi chất): carbohydrate, lipid (chất béo) và protein là ba khối sinh năng lượng; vitamin, khoáng chất và nước là các nhóm không sinh năng lượng."
+      },
+      {
+       "t": 2301,
+       "text": "Hôm nay, số 142, kênh đã nói hết sáu khối trước và đến khối thứ bảy là chất xơ, mảng ghép cuối cùng; dinh dưỡng học hiện đại coi chất xơ là khối dinh dưỡng thứ bảy, từng bị gần như xóa sổ vì người ta chỉ chú ý sáu khối còn lại, nay được khôi phục và nói đến nhiều."
+      },
+      {
+       "t": 2363,
+       "text": "Các nhà khoa học Đức đề xuất khái niệm chất xơ từ những năm 1860: là chất ăn vào rất khó tan, không tan trong môi trường axit nhẹ hoặc bazơ nhẹ (định nghĩa cổ điển)."
+      }
+     ]
+    },
+    {
+     "start": 2400,
+     "end": 2997,
+     "title": "Định nghĩa chất xơ và vai trò của đường ruột",
+     "points": [
+      {
+       "t": 2400,
+       "text": "Dịch vị dạ dày có môi trường axit nhẹ, ruột non có môi trường kiềm nhẹ; theo định nghĩa cũ, chất xơ là chất không tan trong môi trường axit nhẹ và kiềm nhẹ này."
+      },
+      {
+       "t": 2400,
+       "text": "Định nghĩa hiện đại: chất xơ là những chất khi ăn vào mà cơ thể không có enzyme để tiêu hóa; ruột người không tiết enzyme nào tiêu hóa được chất xơ."
+      },
+      {
+       "t": 2432,
+       "text": "Không chỉ người, trâu bò, lợn gà và các loài vật khác cũng không có enzyme tiêu hóa chất xơ; trâu bò ăn cỏ, rơm mà tạo được thịt, mỡ, thân hình lớn là nhờ hệ vi sinh vật, cụ thể là vi khuẩn có lợi."
+      },
+      {
+       "t": 2462,
+       "text": "Ở người, vi khuẩn có lợi tiêu hóa chất xơ tập trung ở đại tràng; ở bò chủ yếu ở manh tràng và dạ dày cỏ (cũng như đại tràng)."
+      },
+      {
+       "t": 2495,
+       "text": "Loài ăn thực vật là chính thì manh tràng phát triển để tiêu hóa chất xơ; con người manh tràng không phát triển nên việc tiêu hóa chất xơ chủ yếu nhờ vi khuẩn có lợi ở đại tràng."
+      },
+      {
+       "t": 2527,
+       "text": "Số loài vi khuẩn tiêu hóa được chất xơ không nhiều; không loài động vật nào trên thế giới tự tiết enzyme tiêu hóa chất xơ. Định nghĩa này hình thành từ thế kỷ 20."
+      },
+      {
+       "t": 2557,
+       "text": "Chất xơ là mảnh ghép thứ bảy (nhóm thứ bảy) cuối cùng của các nhóm dinh dưỡng, cực kỳ quan trọng; khoảng 5–7 năm gần đây người ta thấy rõ vai trò của nó."
+      },
+      {
+       "t": 2589,
+       "text": "Cũng như các vi chất khác, chất xơ bị bán tràn lan trên thị trường; bổ sung mù quáng, không hiểu biết, không cần thiết có thể lợi bất cập hại."
+      },
+      {
+       "t": 2620,
+       "text": "Bệnh tòng khẩu nhập, họa tòng ngôn xuất; đường ruột là bộ não thứ hai và là hệ miễn dịch lớn nhất của cơ thể, hầu hết bệnh tật đi từ đường ruột đi lên."
+      },
+      {
+       "t": 2650,
+       "text": "Từ đường ruột hình thành các trục như trục nội tiết ruột, não ruột, thần kinh ruột, giáp ruột, sinh dục ruột; bệnh tật phát sinh chủ yếu từ đường ruột."
+      },
+      {
+       "t": 2672,
+       "text": "Một nguyên nhân quan trọng gây bệnh là chế độ ăn thiếu chất xơ, ăn sai hoặc mất cân bằng chất xơ; ăn quá nhiều hay quá ít đều sinh bệnh, chỉ khi ăn đủ và cân đối mới có sức khỏe tốt."
+      },
+      {
+       "t": 2715,
+       "text": "Phần giao lưu khán giả: một người phụ nữ 54 tuổi kể chồng 58 tuổi bị tiểu đường HbA1c 7.0, trĩ độ một, nứt kẽ hậu môn, đau dạ dày, đại tiện 7–8 lần/ngày; sau 16 tháng bổ sung vi chất HbA1c còn 5,8 và hết các bệnh trên. Bản thân bà hết táo bón, đau đầu chóng mặt, đau đầu gối, đau dạ dày sau 18 tháng (đây là lời kể cá nhân của khán giả)."
+      },
+      {
+       "t": 2872,
+       "text": "Khán giả Phạm Vũ (56 tuổi) kể dùng vi chất hai năm, hết hội chứng ruột kích thích, rụng tóc, nấm móng tay, mắt nháy, giảm 3 cân; năm đầu mua vi chất chứa titanium dioxide nên tốn tiền, sau đó biết lựa chọn kỹ hơn."
+      },
+      {
+       "t": 2932,
+       "text": "Khán giả Phương Huỳnh bị loãng xương, thoái hóa cột sống cổ, mỡ máu cao, điều trị mãi không hết; sau khi theo dõi kênh đã bổ sung bảy loại vi chất."
+      }
+     ]
+    },
+    {
+     "start": 3001,
+     "end": 3599,
+     "title": "Phản hồi khán giả: bệnh nhân khỏi bệnh nhờ bổ sung vi chất",
+     "points": [
+      {
+       "t": 3001,
+       "text": "Một khán giả cho biết sức khỏe cải thiện rõ rệt, hết đau nhức, không còn phải đi cấy chỉ, và xét nghiệm mỡ máu về mức bình thường. Người này cho rằng thiếu vi chất là vấn đề cốt lõi gây bệnh và mong đồng nghiệp lan tỏa kiến thức để người bệnh được hưởng lợi."
+      },
+      {
+       "t": 3001,
+       "text": "Người này kể việc làm của bác sĩ Phúc đơn độc và bị phản ứng, gia đình có người làm y tế cũng từng có điều tiếng khi họ bổ sung vi chất. Khi thấy sức khỏe người này tốt lên thì họ không nói gì nữa."
+      },
+      {
+       "t": 3063,
+       "text": "Bé Nguyễn Khoa, 11 tuổi ở Ninh Bình, xem các số về canxi, magie, omega 3. Mẹ bé 47 tuổi bị vàng da, hai bàn tay rất vàng. Các bệnh viện chẩn đoán thiếu máu và cho bổ sung sắt nhưng không hiệu nghiệm."
+      },
+      {
+       "t": 3094,
+       "text": "Mẹ bé bổ sung bảy loại vi chất kèm nhóm B (B2, B3, B6, B12) theo hướng dẫn trên kênh. Sức khỏe đỡ nhiều, hết đau lưng không còn phải đeo đai, hai bàn tay hết vàng khoảng 8 phần."
+      },
+      {
+       "t": 3125,
+       "text": "Bố bé hay mệt mỏi nhưng không chịu uống vi chất. Khi bị sốt và mệt kiệt sức, bố uống vi chất, khỏe lại như điều kỳ diệu, sau 15 ngày khỏe hẳn và đi làm lại bình thường. Gần đây gia đình hết tiền nên không mua được nhóm B vì nhà làm ruộng, kinh tế khó khăn."
+      },
+      {
+       "t": 3155,
+       "text": "Bé Khoa 11 tuổi, cao 1,43 m, nặng 42 kg, bụng hơi to, chạy thể dục không bằng bạn. Bé bổ sung vi chất, nhịn ăn gián đoạn (ăn từ 8:00 tối đến 12:00 trưa hôm sau mới ăn tiếp) và hít thở theo phương pháp 4-7-8, đã giảm được 2 kg."
+      },
+      {
+       "t": 3186,
+       "text": "Bé hỏi về omega 3: loại bé dùng là 1200 mg (780 mg tổng omega 3, trong đó DHA 252 mg, EPA 384 mg), loại mẹ dùng là 1250 mg (1055 mg, omega 3 690 mg, DHA 310 mg). Bé hỏi uống mỗi ngày một viên có được không và uống lúc nào tốt nhất."
+      },
+      {
+       "t": 3217,
+       "text": "Mẹ bé cao 1,54 m, nặng 51 kg, nay giảm 3 kg còn 48 kg nhờ vi chất. Nhưng hai bàn chân vẫn tê bì nhiều và bé hỏi cần bổ sung thêm gì. Bé mong bình luận được đưa vào số phát sóng; người dẫn chương trình cho biết bác sĩ sẽ giải thích sau."
+      },
+      {
+       "t": 3309,
+       "text": "Một kỹ sư hóa học ở Pháp nghe bác sĩ Phúc giảng, tự tìm loại omega-3 tốt ở Mỹ và các vitamin ở dạng hoạt động như Benfotiamine (B1), D-Biotin (B7), B12 dạng Methyl kèm Adenosylcobalamin, cùng vitamin tổng hợp chứa dạng hoạt động."
+      },
+      {
+       "t": 3339,
+       "text": "Người này còn tìm các hoạt chất cao cấp như Q10 Ubiquinol, PQQ, NAC, Lycopene, GABA, NADH, NMN, Glutathione. Họ nhận xét cách phân loại vi chất của bác sĩ Phúc khiến người có nền hóa cũng hoa mắt, nói chi người dân thường. Họ ngưỡng mộ bác sĩ, và cho cha dùng vi chất thì sau 2 tuần ngủ ngon hơn nhiều."
+      },
+      {
+       "t": 3432,
+       "text": "Một khán giả kể 5 tháng trước bị đau vai gáy, tê bì tay, không giơ được tay chải tóc, hụt hơi, sức khỏe sa sút nhanh. Sau khi dùng vi chất, họ khỏi khoảng 80% bệnh, khỏi hẳn viêm xoang và hết đờm kéo dài 9 năm (nằm xuống là đờm ra cả cuộn giấy)."
+      },
+      {
+       "t": 3467,
+       "text": "Mẹ khán giả này 89 tuổi, gãy xương chậu, nằm liệt 16 năm, mất ngủ, mỗi ngày uống một vỉ thuốc giảm đau và mỗi tháng truyền 2 chai đạm. Sau 7 tháng dùng vi chất, bà không cần thuốc ngủ, bỏ được thuốc giảm đau, không phải truyền đạm, khỏe và minh mẫn."
+      },
+      {
+       "t": 3526,
+       "text": "Khán giả tiếc không biết kênh sớm hơn 10 năm để tránh mất một bờ vai và mổ thay đĩa đệm L4-L5. Họ đang cho hai cháu ngoại dùng vi chất và hỏi vì sao tay vẫn còn tê khi đêm về sáng chưa dứt điểm."
+      },
+      {
+       "t": 3559,
+       "text": "Bác sĩ Thiên, một đồng nghiệp, bày tỏ sự kính trọng bác sĩ Phúc, coi là người thầy mong được học, với kiến thức khoa học toàn diện, sâu sắc và ai cũng tiếp nhận được; và mong bác sĩ Phúc viết sách."
+      }
+     ]
+    },
+    {
+     "start": 3601,
+     "end": 4198,
+     "title": "Bình luận khán giả và vai trò của bổ sung vi chất, tri thức",
+     "points": [
+      {
+       "t": 1000,
+       "text": "Một khán giả 67 tuổi ở Canada hỏi: xét nghiệm máu cách đây 20 ngày các chỉ số đều ổn, chỉ có mỡ máu 6.37 và LDL 394 (số liệu theo phụ đề, có thể sai). Người này đã bổ sung bảy vi chất gần hai năm theo hướng dẫn của bác sĩ, gần đây thêm Creatin, Omega 3 (EPA+DHA hơn 0.6) và Omega 3 Q-sterol; hiện uống 1 viên Omega 3 và 2 viên Omega 3 Q-sterol mỗi ngày, hỏi cách dùng này có được không."
+      },
+      {
+       "t": 1054,
+       "text": "Một cô giáo kể: hơn 2 năm trước đã tốn nhiều tiền mua NMN và collagen để cứu làn da và sức khỏe nhưng không thấy lợi ích; sau đó mất kinh gần 2 năm, kéo theo rối loạn chuyển hóa, dấu hiệu tiểu đường, mỡ máu, tụt huyết áp, mệt mỏi, đầu óc sương mù, chân tay rã rời."
+      },
+      {
+       "t": 1125,
+       "text": "Bác sĩ khác cho rằng các bệnh trên do mãn kinh và khuyên hạn chế ăn trứng để tránh mỡ máu, tiểu đường. Bác sĩ sản phụ khoa kê sản phẩm nội tiết bản chất là estrogen; cô thấy cải thiện chút ít, kinh nguyệt có dấu hiệu trở lại, nhưng đau nhức xương khớp ngày càng nặng, cầm phấn viết bảng cũng mỏi rã rời. Cô lo việc dùng nội tiết kéo dài; tầm soát ung thư cổ tử cung và ung thư vú ở bệnh viện trung ương được khuyên tiếp tục duy trì, xét nghiệm máu bình thường."
+      },
+      {
+       "t": 1188,
+       "text": "Cô biết đến kênh của bác sĩ Phúc, mua vi chất (dù khan hiếm), học hỏi từ bình luận của các chị em trên kênh. Sau 5 tháng, đau mỏi vai gáy gần như biến mất, ngồi máy tính cả ngày không đau, da dẻ cải thiện, khỏe mạnh hơn; xét nghiệm mỡ máu tháng trước rất đẹp dù ngày nào cũng ăn trứng theo hướng dẫn của bác sĩ."
+      },
+      {
+       "t": 1210,
+       "text": "Mẹ chồng cô được bệnh viện cắt thuốc mỡ máu từ tháng trước. Mẹ đẻ từng suy nhược, thiếu máu phải truyền, sa sút trí tuệ, yếu tay chân sau tai biến 2 năm trước, kèm tiểu đường, mỡ máu, huyết áp cao, nay đi lại nhanh nhẹn, vui vẻ, nói nhiều hơn, quét sân, tưới cây được."
+      },
+      {
+       "t": 1240,
+       "text": "Cô cảm thấy bất lực vì nhiều người dù đang bệnh vẫn không xem video của kênh mà chỉ hỏi 'em uống gì thì cho chị uống theo'. Cô đã thử dừng thuốc nội tiết 3 ngày nay để chỉ uống vi chất vì lo dùng lâu dài, và xin bác sĩ cho lời khuyên."
+      },
+      {
+       "t": 1343,
+       "text": "Một kiều bào ở Úc có vấn đề mỡ máu và sắt giống chị Ngân Ly (khán giả được nhắc trước đó), học được nhiều từ buổi tư vấn đó, và mong bác sĩ phân tích thêm về gốc tự do, tác động của nó tới cơ chế chuyển hóa và chống lão hóa, sau các chủ đề glutathione, creatin, coenzym Q10."
+      },
+      {
+       "t": 1427,
+       "text": "Câu hỏi: vì bổ sung glutathione ngoại sinh hầu như ít hiệu quả, thì bổ sung glycin cùng NAC, cũng như NMN hoặc tiền chất của nó, có hiệu quả cao hơn không."
+      },
+      {
+       "t": 1561,
+       "text": "Bác sĩ Phúc cảm ơn khán giả và nhấn mạnh: khi bổ sung vi chất và thay đổi lối sống thì sức khỏe thay đổi, con người có thân khỏe, tâm an, trí sáng, đẩy lùi bệnh tật và trở về cuộc sống hạnh phúc; kênh theo đuổi hành trình 10 năm phụng sự sức khỏe nhân dân."
+      },
+      {
+       "t": 1733,
+       "text": "Bác sĩ cho rằng viên thuốc tốt nhất và phác đồ điều trị tốt nhất là trí tuệ; quản trị sức khỏe tốt nhất là dùng tri thức, hiểu biết vào chính cơ thể mình, nên cần tỉ mỉ, chăm chỉ, dành nhiều thời gian học tập kiến thức."
+      },
+      {
+       "t": 1764,
+       "text": "Theo bác sĩ, qua 10 bình luận ở số 142, những người bổ sung vi chất thay đổi ngoạn mục, ít nhất khoảng 80% tình trạng bệnh tật cải thiện dù trước đó rơi vào trạng thái vô vọng."
+      },
+      {
+       "t": 1795,
+       "text": "Bác sĩ bắt đầu trả lời câu hỏi cuối: khi uống glutathione trực tiếp thì hiệu quả đôi khi rất thấp, rồi dẫn vào việc bổ sung các chất tiền chất (đoạn bị cắt ở đây)."
+      }
+     ]
+    },
+    {
+     "start": 4201,
+     "end": 4797,
+     "title": "Hiểu biết là chìa khoá khi bổ sung vi chất",
+     "points": [
+      {
+       "t": 4201,
+       "text": "Người xem hỏi về bổ sung glycin, NAC, NMN có hiệu quả hơn không; bác sĩ cho biết câu trả lời đã nằm trong các số phát sóng trước về NAC và NMN."
+      },
+      {
+       "t": 4232,
+       "text": "Thế giới vi chất và thực phẩm bổ sung (magie, canxi, omega-3, glutathione, NMN...) giống một 'ma trận', bán tràn lan trên thị trường; nếu không hiểu bản chất mà mua theo cảm tính thì chẳng khác gì ném tiền qua cửa sổ, uống vào không hiệu quả hoặc hiệu quả thấp."
+      },
+      {
+       "t": 4295,
+       "text": "NMN dù nhà sản xuất tốt đến đâu, nếu khâu vận chuyển và kho bãi bảo quản kém thì giá trị NMN về 0; bác sĩ nhắc lại rằng 60%, thậm chí 64% sản phẩm NMN trên thị trường khi kiểm định xét nghiệm không còn giá trị NMN."
+      },
+      {
+       "t": 4326,
+       "text": "Nguyên nhân mất hoạt tính không chỉ do nhà sản xuất kém mà do vận chuyển sai cách, kho bãi sai, nhà thuốc phân phối bảo quản sai, và người mua bảo quản sai tại nhà; vì vậy có người nói NMN hiệu quả rõ rệt, người khác nói mua đắt mà uống không tác dụng."
+      },
+      {
+       "t": 4358,
+       "text": "Điều quan trọng nhất không phải mua giá cao hay thương hiệu nổi tiếng mà là sự hiểu biết; cùng một viên canxi, magie, vitamin, omega-3, kẽm, uống bằng hiểu biết cho kết quả khác xa uống khi không hiểu biết."
+      },
+      {
+       "t": 4390,
+       "text": "Nhiều người đến khám xin bác sĩ kê một đơn vi chất; bác sĩ không đánh giá cao cách tiếp cận này vì người đó không trang bị 'vắc xin nhận thức' (kiến thức về vi chất) mà phó thác hoàn toàn sức khoẻ cho bác sĩ. Bác sĩ Phúc không được phép kê đơn, và dù có bác sĩ khác ghi tên sản phẩm cho mua, mua và uống không hiểu biết vẫn hỏng."
+      },
+      {
+       "t": 4453,
+       "text": "Việc 'uống vi chất không có tác dụng' chủ yếu phụ thuộc vào hiểu biết của người dùng; uống như người mù đi trong đêm thì không đạt kết quả, còn có hiểu biết thì chọn đúng sản phẩm, bảo quản tốt, uống đúng và đủ, thay đổi sức khoẻ rất nhiều."
+      },
+      {
+       "t": 4485,
+       "text": "Một số khán giả (bạn Khoa, khán giả thứ sáu) hỏi vì sao bổ sung vi chất làm sức khoẻ ổn định 80%, thậm chí trên 90% nhưng tê tay chân vẫn không hết."
+      },
+      {
+       "t": 4515,
+       "text": "Tê tay chân phụ thuộc nhiều yếu tố: thiếu canxi, magie, vitamin D, và đặc biệt vitamin nhóm B, rất quan trọng với hệ thần kinh, não bộ và tình trạng tê bì; nếu không mua đủ và đúng vitamin nhóm B thì không cải thiện được."
+      },
+      {
+       "t": 4560,
+       "text": "Ví dụ B12: methylcobalamin sửa chữa tổn thương ở tế bào chất, còn trong ti thể là adenosylcobalamin; nếu không bổ sung đúng và đủ các dạng này thì không hiệu quả, và dùng sản phẩm hoạt tính kém thì cũng không hiệu quả."
+      },
+      {
+       "t": 4576,
+       "text": "Ngay cả sản phẩm cao cấp, uy tín, nhưng vận chuyển và kho bãi kém, hoặc về nhà phơi ra ánh sáng, đậy nắp lọ không kỹ, uống kéo dài, để nơi độ ẩm cao thì sẽ bị phá huỷ tác dụng nên uống không hiệu quả."
+      },
+      {
+       "t": 4640,
+       "text": "Khi hiểu vấn đề, chọn được sản phẩm tốt (vận chuyển, kho bãi, nguyên liệu nhà sản xuất tốt), uống đúng đủ, biết bảo quản và sử dụng phù hợp, tức là uống bằng sự hiểu biết, thì kết quả thay đổi rất nhiều; hiểu biết là vấn đề quan trọng số một."
+      },
+      {
+       "t": 4670,
+       "text": "Nhiều khán giả báo cải thiện nhiều nhưng vẫn còn vấn đề chưa hết, vì bệnh tiến triển qua các giai đoạn tổn thương: phân tử, tế bào, cơ quan, rồi toàn thân (thực thể)."
+      },
+      {
+       "t": 4702,
+       "text": "Từ mức cơ quan trở lên thì khó, khi đã tổn thương thực thể thì chỉ giảm bớt được; còn các dấu hiệu như tê bì, kiến bò tay chân đa số mới tổn thương ở mức phân tử hoặc tế bào nên bổ sung vi chất đúng và đủ thì hầu hết hết."
+      },
+      {
+       "t": 4734,
+       "text": "Với bệnh nặng đã tổn thương đến cơ quan, thực thể toàn thân, bổ sung vi chất chỉ giảm được phần nào, thuốc chỉ chữa phần ngọn; dù dùng thuốc hay vi chất, điều quan trọng nhất vẫn là kiến thức."
+      },
+      {
+       "t": 4765,
+       "text": "Bác sĩ nhấn mạnh cần xem kỹ các số phát sóng và ghi chép cẩn thận, như một khán giả Việt kiều ở Pháp (anh Hoàng, kỹ sư hoá học) nói rằng vi chất đã giống ma trận khó với cả người học hoá, nên với người không chuyên hoá, sinh thì càng khó; bác sĩ sẽ tìm cách giải thích ở góc độ đơn giản nhất."
+      }
+     ]
+    },
+    {
+     "start": 4800,
+     "end": 5399,
+     "title": "Khái niệm, tiêu chuẩn chẩn đoán và độ tuổi mãn kinh",
+     "points": [
+      {
+       "t": 1200,
+       "text": "Bác sĩ cố gắng giúp khán giả hiểu vấn đề dù không có kiến thức hóa học, sinh học, y học; về phía khán giả cần dành thời gian, kiên trì, ghi chép và xâu chuỗi kiến thức để vượt qua chính mình."
+      },
+      {
+       "t": 1220,
+       "text": "Một khán giả là giáo viên có các triệu chứng, được bác sĩ chẩn đoán tiền mãn kinh/mãn kinh và được bổ sung nội tiết tố estrogen kết hợp progesterone; cô lo lắng liệu bổ sung nội tiết tố kéo dài có được hay không."
+      },
+      {
+       "t": 1295,
+       "text": "Tuổi thọ con người có xu hướng gấp khoảng 7 lần tuổi sinh học; tuổi sinh học khoảng 25 nên có thể đạt tới 175 tuổi, và với khoa học phát triển nhanh con số có thể còn vượt xa hơn."
+      },
+      {
+       "t": 1326,
+       "text": "Trước đây mãn kinh được coi là bên kia con dốc cuộc đời, tuổi đẹp nằm trước mãn kinh; nay xu hướng là kéo dài giai đoạn trước mãn kinh, cần điều chỉnh nhiều yếu tố, trong đó bổ sung và xem xét vấn đề nội tiết là cực kỳ quan trọng."
+      },
+      {
+       "t": 1388,
+       "text": "Bổ sung nội tiết là con dao hai lưỡi: bổ sung sai thì rất nguy hiểm, bổ sung đúng thì thay đổi chất lượng cuộc sống và kéo dài tuổi thọ; việc có bổ sung kéo dài được hay không phụ thuộc vào kiến thức của người bệnh, không thể phó thác hoàn toàn cho bác sĩ."
+      },
+      {
+       "t": 1419,
+       "text": "Bình luận của cô giáo thiếu thông tin quan trọng là tuổi; bác sĩ còn coi trọng cả ngày tháng năm sinh, nơi sinh, quê quán, nơi sống, nghề nghiệp và điều kiện sống."
+      },
+      {
+       "t": 1451,
+       "text": "Nhiều người gửi hồ sơ cho mục Sức khỏe của bạn nhưng bỏ đi ngày sinh, nơi sinh, quê quán, nơi sống, nghề nghiệp, chỉ nêu triệu chứng, chất đang bổ sung, thuốc đang uống; như vậy là thiếu, vì sức khỏe toàn diện đòi hỏi tổ hợp nhiều yếu tố từ nhiều góc độ."
+      },
+      {
+       "t": 1513,
+       "text": "Với vấn đề mãn kinh và bổ sung nội tiết thì không thể không nói đến tuổi; bác sĩ đọc đi đọc lại bình luận dài của cô giáo nhưng không thấy tuổi."
+      },
+      {
+       "t": 1544,
+       "text": "Tiêu chuẩn thứ nhất để chẩn đoán mãn kinh: tuổi từ 40 trở lên (≥ 40). Nếu dưới 40 tuổi mà không có kinh thì phải đi tìm nguyên nhân."
+      },
+      {
+       "t": 1576,
+       "text": "Tiêu chuẩn thứ hai: mất kinh liên tục từ 12 tháng trở lên."
+      },
+      {
+       "t": 1591,
+       "text": "Tiêu chuẩn thứ ba: mất kinh không tìm ra nguyên nhân; phải thỏa mãn đủ ba yếu tố này mới chẩn đoán là mãn kinh."
+      },
+      {
+       "t": 1607,
+       "text": "Có nhiều người 40-47 tuổi mất kinh hai ba năm, sau khi bổ sung vi chất (không dùng nội tiết) lại có kinh, thậm chí có thai; nguyên nhân là thiếu vi chất. Người dưới 40 tuổi mất kinh nhiều năm cũng có thể có kinh bình thường lại sau bổ sung vi chất, nghĩa là có nguyên nhân chứ không phải mãn kinh."
+      },
+      {
+       "t": 1688,
+       "text": "Việc cô giáo thắc mắc bổ sung nội tiết tố mà không nêu tuổi là thiếu sót nghiêm trọng; bác sĩ khuyên cô tự xem xét tuổi, thời gian mất kinh và việc đã khám nhiều bệnh viện (sản, nội tiết) không tìm ra nguyên nhân, đủ ba yếu tố mới được chẩn đoán mãn kinh."
+      },
+      {
+       "t": 1728,
+       "text": "Tuổi mãn kinh bình thường là từ 48 đến 52; xu hướng hiện nay đang tăng dần lên tới khoảng 55 tuổi."
+      },
+      {
+       "t": 1760,
+       "text": "Mãn kinh sớm là mãn kinh trong khoảng 40-45 tuổi."
+      },
+      {
+       "t": 1775,
+       "text": "Dưới 40 tuổi không được coi là mãn kinh mà là vấn đề bệnh lý; trên 60 tuổi mà vẫn còn kinh cũng là bệnh lý. Bác sĩ tin tuổi mãn kinh sau này sẽ còn tăng cao hơn, nhưng hiện tại với tuổi thọ trung bình của phụ nữ thì dùng các con số này."
+      }
+     ]
+    },
+    {
+     "start": 5401,
+     "end": 5998,
+     "title": "Quản lý mãn kinh: khám định kỳ, xét nghiệm và chế độ ăn",
+     "points": [
+      {
+       "t": 1801,
+       "text": "Phân loại tuổi mãn kinh theo màu: 40–45 tuổi là mãn kinh sớm (đỏ); 45–48 là cửa sổ vàng; 48–52 là bình thường (xanh); 52–55 là vàng; 55–60 có xu hướng bắt đầu chuyển sang đỏ. Cần nắm các khái niệm này để tự quản lý và theo dõi sức khỏe."
+      },
+      {
+       "t": 1863,
+       "text": "Với phụ nữ từ tiền mãn kinh đến mãn kinh có hai việc quan trọng: một là hiểu kiến thức về mãn kinh, hai là biết cách quản lý giai đoạn này."
+      },
+      {
+       "t": 1894,
+       "text": "Điều quan trọng hàng đầu trong quản lý là khám sức khỏe định kỳ. Không nên khám sơ sài, được chăng hay chớ, mà phải khám chuyên sâu để phòng bệnh (phòng từ xa), chứ không chỉ để phát hiện và điều trị bệnh."
+      },
+      {
+       "t": 1924,
+       "text": "Khám định kỳ có hai việc: phòng bệnh, và phát hiện bệnh để điều trị; hai việc này khác nhau và phòng bệnh là việc khó khăn hơn. Khám sức khỏe là khám hàng năm với bộ xét nghiệm phù hợp, kèm chụp X-quang tim phổi."
+      },
+      {
+       "t": 1986,
+       "text": "Hiện nay đang vừa thiếu vừa thừa: xét nghiệm ung thư sớm bị làm tràn lan, không phù hợp. Chỉ có đàn ông trên 40 tuổi cần xét nghiệm tầm soát ung thư tuyến tiền liệt bằng PSA."
+      },
+      {
+       "t": 2016,
+       "text": "Danh sách xét nghiệm cơ bản khi khám định kỳ: 1) công thức máu; 2) chức năng gan; 3) chức năng thận; 4) mỡ máu và axit uric; 5) tiểu đường gồm HbA1c và glucose máu; 6) tổng phân tích nước tiểu; 7) các xét nghiệm khác theo bệnh đã có trước đó."
+      },
+      {
+       "t": 2078,
+       "text": "Có thể làm thêm X-quang tim phổi, điện tâm đồ để đánh giá tim mạch, siêu âm ổ bụng, siêu âm tuyến giáp, siêu âm mạch cảnh (đánh giá tổn thương sớm của mạch máu)."
+      },
+      {
+       "t": 2109,
+       "text": "Phân nhóm xét nghiệm: A là xét nghiệm cơ bản; B là sàng lọc ung thư (đàn ông trên 40 tuổi làm PSA); C là xét nghiệm vi chất và khoáng chất."
+      },
+      {
+       "t": 2121,
+       "text": "Xét nghiệm vi chất gồm: nhóm vitamin (B9, B12, vitamin D); khoáng chất (canxi, magie, kẽm đi kèm đồng, phốt pho); và các chỉ số sắt."
+      },
+      {
+       "t": 2140,
+       "text": "Sắt có bốn chỉ số: ferritin là kho chứa sắt; transferrin là vận chuyển sắt; TIBC ví như số ghế ngồi trên ô tô; sắt huyết thanh ví như hành khách."
+      },
+      {
+       "t": 2172,
+       "text": "Chẩn đoán hình ảnh cần làm gồm siêu âm tuyến giáp, siêu âm ổ bụng, siêu âm mạch cảnh, X-quang tim phổi và có thể thêm điện tâm đồ; không nên bỏ thiếu, nhưng không nên xét nghiệm ung thư tràn lan không cần thiết."
+      },
+      {
+       "t": 2202,
+       "text": "Sàng lọc ung thư là khám chuyên sâu với phác đồ riêng cho từng loại (ung thư vú, đại tràng, dạ dày). Không nên làm một loạt chỉ số ung thư tràn lan mà phải tuân thủ từng phác đồ."
+      },
+      {
+       "t": 2234,
+       "text": "Điều quan trọng thứ hai trong quản lý là chế độ ăn uống cân bằng, gồm bảy nhóm chất: năng lượng (đường/tinh bột/carbohydrate, chất béo, đạm), vitamin, khoáng chất, nước, và cuối cùng là chất xơ (nhóm thứ bảy, chủ đề hôm nay)."
+      },
+      {
+       "t": 2340,
+       "text": "Bác sĩ đã đưa ra \"đĩa thức ăn hạnh phúc\" trong phần sức khỏe, quy định lượng tinh bột và cần tính toán cẩn thận lượng đường."
+      },
+      {
+       "t": 2370,
+       "text": "Chất béo (dầu mỡ) cần ăn cân đối nhưng không quá 25–30 g mỗi ngày; một thìa cà phê hoặc một nắp chai bia tương ứng khoảng 5 g."
+      },
+      {
+       "t": 2400,
+       "text": "Phải ăn cả dầu lẫn mỡ cho cân đối: sai lầm là chỉ ăn dầu và bỏ hẳn mỡ, hoặc chỉ ăn mỡ và bỏ dầu, đều không hợp lý."
+      }
+     ]
+    },
+    {
+     "start": 6000,
+     "end": 6598,
+     "title": "Bốn quản lý sức khỏe và 8 nguyên tắc bổ sung nội tiết tố",
+     "points": [
+      {
+       "t": 6000,
+       "text": "Sau khi bổ sung dầu cá/omega 3 (dầu mỡ), nhiều chị em thấy mỡ máu giảm; trước đây loại bỏ hoàn toàn mỡ thì mỡ máu lại tăng vút. Ăn quá ít hay quá nhiều dầu mỡ đều làm mỡ máu tăng, nên không thể ăn thừa."
+      },
+      {
+       "t": 6031,
+       "text": "Quản lý muối: không bao giờ quá 5 g/ngày, tức không quá một thìa cà phê muối một ngày."
+      },
+      {
+       "t": 6040,
+       "text": "Quản lý nước: phụ nữ phải uống tối thiểu khoảng 1,7 L nước mỗi ngày. Bốn thứ cần quản lý chặt là đường, dầu mỡ, muối và nước để có sức khỏe tốt."
+      },
+      {
+       "t": 6061,
+       "text": "Quản lý vận động, trước hết là aerobic (thể dục nhịp điệu nhẹ nhàng, không đưa nhịp tim lên tối đa hay mức gắng sức): 3–5 buổi/tuần, tổng ít nhất khoảng 150 phút/tuần."
+      },
+      {
+       "t": 6123,
+       "text": "Thêm 2–3 buổi/tuần tập kháng lực, đẩy nhịp tim tới nhịp tim tối đa. Nhịp tim tối đa = 220 trừ số tuổi. Ví dụ: đẩy tạ, đu xà, chạy nhảy, bật tại chỗ, nhảy nhún lò xo."
+      },
+      {
+       "t": 6155,
+       "text": "Tóm tắt các quản lý: (1) khám sức khỏe định kỳ, lý tưởng kèm khám sàng lọc ung thư chuyên sâu theo đúng phác đồ, không khám sơ sơ lấy lệ; (2) ăn uống cân bằng bảy nhóm chất dinh dưỡng (hôm nay nói nhóm thứ bảy) và ăn hạnh phúc."
+      },
+      {
+       "t": 6190,
+       "text": "Kiểm soát đường không quá 25–50 g/ngày; cứ tra cứu dần để hiểu chế độ ăn thay vì học hết một lúc."
+      },
+      {
+       "t": 6218,
+       "text": "Dầu mỡ duy trì khoảng 25–30 g/ngày, không quá ít cũng không quá nhiều, cân đối giữa dầu và mỡ. Cần cá thể hóa: ai ăn mức đó mà mỡ máu tăng thì giảm, ai ăn vào mà mỡ máu giảm thì tăng dần; có người ăn trên 30 g/ngày, có người phải dưới 20 g/ngày, phải dò dần."
+      },
+      {
+       "t": 6248,
+       "text": "Muối không quá 5 g/ngày; nước phải uống đủ và đúng cách. Nhiều người uống thứ cơ thể thích nhưng tế bào không cần (nước có ga, nước ngọt, các loại trà lá lẩu), lạm dụng nên uống nhiều mà vẫn không đủ nước, rất nguy hiểm."
+      },
+      {
+       "t": 6279,
+       "text": "Với người không muốn bổ sung hormone, ngoài bổ sung vi chất còn phải quản lý chặt các điều trên và cả lối sống."
+      },
+      {
+       "t": 6310,
+       "text": "Phần thứ ba là nguyên tắc bổ sung nội tiết tố. Hiện nội tiết tố là mảng trống: nội tiết không đi vào estrogen, progesteron, hormone sinh dục nam; sản khoa, ung bướu (ung thư vú), nội khoa đều bỏ trống, đẩy nhau nên rơi vào tình trạng trông chênh dù rất quan trọng."
+      },
+      {
+       "t": 6372,
+       "text": "Bác sĩ tin nội tiết tố là một chìa khóa quan trọng để lấy lại tuổi trẻ, phong độ, kéo dài tuổi thọ và đẩy lùi bệnh tật. Các chương trình về estrogen ít người xem nên các hormone khác phải tạm dừng."
+      },
+      {
+       "t": 6403,
+       "text": "Có tám nguyên tắc vàng khi bổ sung nội tiết tố. Nguyên tắc đầu tiên là bổ sung sớm, dựa trên ba điều kiện: có chỉ định, không có chống chỉ định, có nhu cầu."
+      },
+      {
+       "t": 6433,
+       "text": "Điều kiện 1 – có chỉ định: phải do bác sĩ khám; nữ giới khám chuyên khoa sản, nội tiết, nội hoặc bác sĩ chuyên lĩnh vực này. Không tự ý bổ sung vì nội tiết tố là con dao hai lưỡi."
+      },
+      {
+       "t": 6465,
+       "text": "Điều kiện 2 – không có chống chỉ định: có trường hợp không được bổ sung vì lý do bệnh lý, và chỉ bác sĩ khám mới xác định được."
+      },
+      {
+       "t": 6496,
+       "text": "Điều kiện 3 – có nhu cầu (áp dụng cả nam giới): không phải ai cũng muốn bổ sung, ví dụ người muốn sống tự nhiên thì không có nhu cầu. Phải thỏa đủ ba yếu tố: chỉ định, không chống chỉ định, nhu cầu."
+      },
+      {
+       "t": 6528,
+       "text": "Nguyên tắc vàng thứ hai là cửa sổ vàng: người phụ nữ dưới 60 tuổi, hoặc nếu không thì mãn kinh trong vòng 10 năm. Mãn kinh 15–20 năm hoặc quá 60 tuổi (ví dụ 80–90 tuổi) thì bổ sung nội tiết tố không còn phù hợp."
+      }
+     ]
+    },
+    {
+     "start": 6601,
+     "end": 7199,
+     "title": "8 nguyên tắc vàng khi bổ sung nội tiết tố ở phụ nữ mãn kinh",
+     "points": [
+      {
+       "t": 4201,
+       "text": "Không nên làm tầm soát không cần thiết ở người rất cao tuổi: ví dụ siêu âm tuyến giáp để tìm ung thư ở cụ 95 tuổi là không phù hợp, vì ung thư giáp nếu có thì phải khoảng 30 năm sau mới thực sự ảnh hưởng. Siêu âm tuyến giáp chỉ hợp lý khi tìm bệnh khác như suy giáp hay cường giáp có triệu chứng. Vì vậy cửa sổ vàng của bổ sung nội tiết tố/vi chất là dưới 60 tuổi và trong vòng 10 năm sau mãn kinh."
+      },
+      {
+       "t": 4262,
+       "text": "Nguyên tắc thứ ba là bảo vệ tử cung. Nếu còn tử cung thì phải bổ sung estrogen kèm progesterone để bảo vệ niêm mạc tử cung; không bảo vệ thì có nguy cơ ung thư. Bác sĩ phải cân đối tỷ lệ hai loại này."
+      },
+      {
+       "t": 4293,
+       "text": "Nếu đã cắt tử cung thì chỉ cần bổ sung estrogen, không nhất thiết kèm progesterone; chỉ thêm progesterone khi bác sĩ thấy có dấu hiệu cần thiết. Nguyên tắc: còn tử cung thì bổ sung cả hai với tỷ lệ nhất định, đã cắt thì xu hướng chỉ dùng một loại."
+      },
+      {
+       "t": 4324,
+       "text": "Nguyên tắc thứ tư là cá thể hóa, vì không ai giống ai: cá thể hóa loại sản phẩm (hãng, công thức, tên), liều lượng và đường dùng."
+      },
+      {
+       "t": 4355,
+       "text": "Đường dùng gồm uống toàn thân (vào máu), miếng dán và bôi; mỗi người chọn loại, liều, đường dùng phù hợp riêng."
+      },
+      {
+       "t": 4395,
+       "text": "Ví dụ: người đau ngực/đau vú có thể do thiếu nội tiết tố chứ không phải ung thư (nhiều người đi khám khắp nơi). Nếu toàn thân tốt và chỉ đau vú tại một vị trí liên quan nội tiết thì chỉ cần bôi hoặc dán tại chỗ, không cần uống toàn thân."
+      },
+      {
+       "t": 4446,
+       "text": "Nguyên tắc thứ năm là đánh giá hàng năm: xem bổ sung có hiệu quả không, mức độ, mặt lợi và mặt hại."
+      },
+      {
+       "t": 4477,
+       "text": "Việc chị em tự mua sản phẩm nội tiết tố, truyền tay nhau hướng dẫn, không đánh giá hàng năm là rất nguy hiểm: có thể rơi vào loãng xương, ung thư, khối u và nhiều bệnh lý khác mà không biết; chỉ người có chuyên môn mới đánh giá được."
+      },
+      {
+       "t": 4488,
+       "text": "Nguyên tắc thứ sáu: bệnh nhân ung thư vú hoặc có tiền sử ung thư vú thì không dùng đường toàn thân mà chỉ bổ sung tại chỗ, bằng bôi hoặc dán."
+      },
+      {
+       "t": 4540,
+       "text": "Nguyên tắc thứ bảy: triệu chứng sinh dục - tiết niệu khi mãn kinh (khô hạn, giảm nhu cầu tình dục, đau khi quan hệ, tiểu rắt, tiểu buốt, tiểu són, khó chịu đường tiểu) là dấu hiệu thiếu nội tiết tố và phải cải thiện khi bổ sung."
+      },
+      {
+       "t": 4570,
+       "text": "Nếu dùng đường toàn thân mà các triệu chứng sinh dục - tiết niệu không cải thiện thì kết hợp thêm dạng bôi gel vào âm đạo hoặc đặt âm đạo; có người uống cải thiện tốt cả sinh dục và tiết niệu, có người chỉ cải thiện các triệu chứng khác."
+      },
+      {
+       "t": 4602,
+       "text": "Nguyên tắc thứ tám: kiểm soát các yếu tố chuyển hóa khi bổ sung. Mỡ (mỡ máu, mỡ nội tạng/trung tâm, mỡ dưới da) phải giảm xuống, không được tăng."
+      },
+      {
+       "t": 4650,
+       "text": "Insulin/đường huyết phải cải thiện, không được xấu đi."
+      },
+      {
+       "t": 4663,
+       "text": "Cân nặng được kiểm soát: eo thon lại, dáng đẹp hơn, BMI tốt lên; nếu tăng cân thì là bổ sung không đạt."
+      },
+      {
+       "t": 4684,
+       "text": "Tóm tắt 8 nguyên tắc vàng: (1) bổ sung sớm, (2) cửa sổ vàng, (3) bảo vệ tử cung, (4) cá thể hóa, (5) đánh giá hàng năm, (6) ung thư vú không dùng đường toàn thân, (7) theo dõi triệu chứng sinh dục - tiết niệu, (8) kiểm soát mỡ, insulin, cân nặng."
+      },
+      {
+       "t": 4725,
+       "text": "Nội tiết tố là con dao hai lưỡi: khi người dùng hiểu biết và cùng bác sĩ xây dựng phác đồ tốt thì rất có lợi; còn thiếu kiến thức hoặc bác sĩ bổ sung không xem xét từng người thì lợi bất cập hại."
+      },
+      {
+       "t": 4758,
+       "text": "Nếu không đủ kiến thức hoặc không có bác sĩ giỏi về nội tiết tố thì nên bỏ qua mục ba (bổ sung nội tiết tố) và tập trung vào mục một và hai (điều chỉnh lối sống, chế độ ăn uống); nếu đủ điều kiện thì triển khai mục ba sẽ mang lại hiệu quả rất cao."
+      }
+     ]
+    },
+    {
+     "start": 7202,
+     "end": 7799,
+     "title": "Chọn Omega 3 đúng: liều EPA+DHA, hiểu biết và tiền",
+     "points": [
+      {
+       "t": 2002,
+       "text": "Mục tiêu bổ sung vi chất là cải thiện các chỉ số: đường huyết và HbA1c hạ xuống nếu đang tiền tiểu đường, đo vòng eo, vòng hông, chỉ số cánh tay, đùi, xét nghiệm mỡ máu; khi các chỉ số này cải thiện thì mục tám coi như tốt. Các vấn đề sinh dục, tiết niệu, ung thư vú cũng không khó nếu nắm đủ kiến thức."
+      },
+      {
+       "t": 2030,
+       "text": "Cần có 'vắc xin của sự hiểu biết'; thiếu nó thì như người mù đi trong đêm khi bổ sung vi chất."
+      },
+      {
+       "t": 2040,
+       "text": "Anh Hoàng (Việt kiều Pháp, kỹ sư hóa) tìm được vi chất, omega 3 tốt nhờ đầu tư nghiên cứu, nhưng không phải ai cũng làm được như vậy."
+      },
+      {
+       "t": 2092,
+       "text": "Nên thay câu 'tôi không mua được vi chất vì quá khó' bằng 'tôi không đủ tiền'; khó khăn duy nhất là tiền, có tiền thì mua được. Nhưng có tiền mà thiếu kiến thức vẫn mua phải sản phẩm không hiệu quả."
+      },
+      {
+       "t": 2126,
+       "text": "'Nhân sâm thì ít, rễ tre thì nhiều': phần lớn sản phẩm người ta mang đến cho bác sĩ là hàng kém, ở cả Mỹ, châu Âu, Pháp, Canada; thiếu hiểu biết thì ở đâu cũng không mua được sản phẩm tốt."
+      },
+      {
+       "t": 2157,
+       "text": "Đang rơi vào 'ma trận vi chất' (đã nói ở số 122): ở quốc gia nào cũng vậy, ước tính trong 10 sản phẩm có khoảng 9 sản phẩm hiệu quả không tương xứng số tiền bỏ ra, nên cần xem kỹ số 122."
+      },
+      {
+       "t": 2187,
+       "text": "Một bác Việt kiều ở Canada mua một loại Omega 3 có tỷ lệ EPA:DHA trên 0,6 uống 1 viên/ngày, và một loại Q-sterol uống 2 viên/ngày, rồi hỏi uống vậy có được không."
+      },
+      {
+       "t": 2228,
+       "text": "Người nước ngoài thường uống EPA+DHA khoảng 1000–2500 mg/ngày (2400–2500 mg). Có hai khuyến cáo: RDA là ngưỡng tối thiểu để duy trì sống, không thiếu; ODA (ngưỡng lý tưởng) khác RDA rất nhiều về hàm lượng."
+      },
+      {
+       "t": 2279,
+       "text": "Người Việt uống 2400 mg EPA+DHA/ngày có nhiều trường hợp mỡ máu tăng vọt khi xét nghiệm; theo kinh nghiệm theo dõi của bác sĩ, liều của người Việt thấp hơn nhiều, thông thường khoảng 1000 mg EPA+DHA/ngày, sau khi xem chế độ ăn và đặc điểm từng người."
+      },
+      {
+       "t": 2343,
+       "text": "Câu hỏi của bác Việt kiều không trả lời được vì chỉ đưa tỷ lệ 0,6 và số viên, không nêu số mg. Câu hỏi tối thiểu phải nêu tổng EPA+DHA của mỗi loại là bao nhiêu mg, thậm chí cả total fish oil; như vậy là mua theo quảng cáo chứ không mua bằng hiểu biết."
+      },
+      {
+       "t": 2406,
+       "text": "Hai yếu tố quan trọng nhất để mua được vi chất tốt là tiền và hiểu biết; kênh làm chi tiết để người xem ghi chép và thực hành, kiến thức không quá khó."
+      },
+      {
+       "t": 2434,
+       "text": "Bạn Khoa 11 tuổi nêu: Omega 3 của bạn 1200 mg, trong đó Kids fish oil 780 mg, DHA 252 mg, EPA 384 mg; của mẹ là 1250 mg, total fish oil 1045 mg, total Omega 3 650 mg, DHA 310 mg, không nêu EPA."
+      },
+      {
+       "t": 2528,
+       "text": "Khi mua Omega 3, 'vàng thứ nhất' là DHA (ví dụ của mẹ bạn là 310 mg) và 'vàng thứ hai' là EPA; mục tiêu bổ sung Omega 3 là tập trung vào hai chất này. Hàm lượng bạn Khoa đưa ra nhìn đã thấy chưa đến nơi đến chốn."
+      },
+      {
+       "t": 2568,
+       "text": "Các thành phần khác ít được quan tâm hơn vì EPA, DHA chỉ là các axit béo trong Omega 3, còn nhiều axit béo khác."
+      }
+     ]
+    },
+    {
+     "start": 7800,
+     "end": 8399,
+     "title": "Cách đọc nhãn Omega 3 và phân nhóm hãng thực phẩm bảo vệ sức khỏe",
+     "points": [
+      {
+       "t": 7800,
+       "text": "Một sản phẩm Omega 3 gồm các thành phần: DHA, EPA, các Omega 3 khác. Tổng Omega 3 (Total Omega 3) = DHA + EPA + các Omega 3 khác."
+      },
+      {
+       "t": 7831,
+       "text": "Sau đó là tổng dầu cá (Total Fish Oil), và cuối cùng là tổng chất béo (Total Fat). Tổng chất béo phải nằm ở dòng cuối."
+      },
+      {
+       "t": 7863,
+       "text": "Số liệu bạn Khoa đưa (Omega 3 = 650 mg, theo bình luận sửa lại là 690) bị què cụt và thiếu: không có EPA nên số liệu chưa đầy đủ."
+      },
+      {
+       "t": 7924,
+       "text": "Bác sĩ đoán con số 690 mg của sản phẩm thực chất là EPA chứ không phải Omega 3; bạn Khoa (11 tuổi) cần đọc lại nhãn sản phẩm của mẹ để kiểm tra, và ông chắc EPA là 690 mg."
+      },
+      {
+       "t": 7955,
+       "text": "Cách ghi đúng theo bác sĩ: EPA = 690 mg; Total Omega 3 = 1055 mg (1050 là con số nằm sai chỗ); Total Fish Oil = 1250 mg; Total Fat = 1,5 g (1500 mg). Người hỏi ghi sai hàng loạt do nhầm lẫn các khái niệm, và nhiều người cũng nhầm giống vậy."
+      },
+      {
+       "t": 8015,
+       "text": "Vì vậy cần có đủ 5 chỉ số, dịch ra tiếng Việt: (1) DHA, (2) EPA, (3) tổng Omega 3, (4) tổng dầu cá, (5) tổng chất béo."
+      },
+      {
+       "t": 8046,
+       "text": "Khi mua sản phẩm (theo số 122), phải chọn hãng, và hãng được chia làm 3 nhóm. Nhóm 1 là nhóm cao cấp (ví dụ ký hiệu RD)."
+      },
+      {
+       "t": 8076,
+       "text": "Nhóm 2 là nhóm thương mại, bình dân. Ở một số quốc gia nhóm này có khi đắt hơn nhóm 1, nhưng một người ở Pháp cho biết nhóm 2 rẻ hơn nhiều so với nhóm 1; cách chọn cần có kiến thức."
+      },
+      {
+       "t": 8128,
+       "text": "Nhóm 3 là nhóm logistic, thực chất là nhóm nguyên liệu thô."
+      },
+      {
+       "t": 8139,
+       "text": "Để phân biệt 3 nhóm: ghi tên hãng vào công cụ trí tuệ nhân tạo (AI) rồi yêu cầu không quảng cáo và trả lời 3 câu hỏi đã nêu ở số 122, AI sẽ cho biết hãng thuộc nhóm nào, rồi mới xem xét giá."
+      },
+      {
+       "t": 8204,
+       "text": "Dấu hiệu nhận biết nhóm cao cấp thứ nhất: có chữ R trong vòng tròn và chữ TM ở dạng số mũ, mặc định là nhóm cao cấp."
+      },
+      {
+       "t": 8236,
+       "text": "Dấu hiệu thứ hai là con dấu/logo của cơ quan kiểm định: tốt nhất là cơ quan kiểm định của Mỹ (FDA) hoặc cơ quan kiểm định độc lập thứ ba, ưu tiên có trụ sở tại Mỹ thì uy tín."
+      },
+      {
+       "t": 8267,
+       "text": "Rất ít sản phẩm đạt logo FDA hoặc kiểm định độc lập thứ ba có trụ sở tại Mỹ vì xếp hàng chờ rất lâu và rất khó, nên khi mua sản phẩm thật cao cấp cần kiểm tra logo."
+      },
+      {
+       "t": 8297,
+       "text": "Hôm nay bác sĩ chỉ nói về hai dòng cao cấp: sản phẩm của Mỹ và của châu Âu. Các nước khác (Canada, Úc, Trung Quốc, Nhật Bản, Hàn Quốc, Việt Nam) sẽ nói dần ở các buổi sau; kiến thức cần được nâng cấp dần."
+      },
+      {
+       "t": 8328,
+       "text": "Với hàng Mỹ, điều cực kỳ quan trọng là quy định của FDA; với châu Âu là quy định của EU hoặc EFSA (cơ quan của Liên minh châu Âu)."
+      },
+      {
+       "t": 8358,
+       "text": "Điều này áp dụng không riêng Omega 3 mà cả các vi chất khác như canxi, magie, vitamin, kẽm, vitamin C. Theo văn bản pháp lý của Việt Nam, các sản phẩm này phải gọi là \"thực phẩm bảo vệ sức khỏe\"; hàng nhập từ Mỹ, Anh, châu Âu, Pháp, Đức thì không có chữ tiếng Việt."
+      }
+     ]
+    },
+    {
+     "start": 8400,
+     "end": 8998,
+     "title": "Đọc nhãn dầu cá: quy định Mỹ/EU và cách tính độ tinh khiết",
+     "points": [
+      {
+       "t": 2220,
+       "text": "Sản phẩm đạt chuẩn phải ghi trên mặt trước bao bì cụm từ 'thực phẩm bảo vệ sức khỏe' bằng tiếng Anh tương đương; FDA (Mỹ) quy định cụm này ở mặt tiền bao bì, còn EU thì thay chữ đầu bằng 'food'. Nếu thiếu thì sản phẩm không ổn."
+      },
+      {
+       "t": 2463,
+       "text": "Sản phẩm không có các cụm từ này thường là của nhà sản xuất nhỏ lẻ, bán xách tay hoặc vào thị trường ngách, các nước kém phát triển; sản phẩm theo đúng FDA hoặc Liên minh châu Âu thì bắt buộc phải có."
+      },
+      {
+       "t": 2475,
+       "text": "Theo FDA, bắt buộc phải có 'tổng chất béo' (total fat); thiếu thì không phải sản phẩm Mỹ đạt yêu cầu. Theo EU, bắt buộc phải có 'tổng dầu cá' (total fish oil); không bắt buộc phải có chỉ tiêu của bên kia."
+      },
+      {
+       "t": 2557,
+       "text": "Nếu sản phẩm châu Âu thiếu cụm bắt buộc thì không chấp nhận được, dù có các chữ khác."
+      },
+      {
+       "t": 2587,
+       "text": "Với sản phẩm Mỹ, độ tinh khiết dầu cá tính theo công thức 1: (EPA + DHA) chia cho tổng chất béo (total fat)."
+      },
+      {
+       "t": 2587,
+       "text": "Nếu sản phẩm Mỹ có ghi thêm tổng dầu cá thì có công thức 2: (EPA + DHA) chia cho tổng dầu cá. Với sản phẩm châu Âu thì bắt buộc dùng công thức này (EPA + DHA chia tổng dầu cá)."
+      },
+      {
+       "t": 2620,
+       "text": "Công thức 2 là lý tưởng và chính xác, nhưng nhiều sản phẩm Mỹ không ghi tổng dầu cá nên đa số dùng công thức 1, là công thức phổ biến."
+      },
+      {
+       "t": 2655,
+       "text": "Chỉ tiêu định lượng phải ghi con số chính xác, nhưng cả Mỹ và EU đều cho phép làm tròn số với tổng chất béo, nên chia cho tổng chất béo chỉ là con số tương đối, còn chia cho tổng dầu cá là gần như chính xác tuyệt đối."
+      },
+      {
+       "t": 2685,
+       "text": "Quy tắc làm tròn: lượng dưới 0,5 g có hai cách ghi (0 hoặc 'dưới 0,5'); từ 0,5 g trở lên (đến 5 g ở Mỹ, đến 10 g ở EU) thì làm tròn."
+      },
+      {
+       "t": 2715,
+       "text": "Mỹ làm tròn theo bước 0,5 g, gần phía nào làm tròn về phía đó (ví dụ 1,15 g thành 1 g, 1,255 g thành 1,5 g). EU làm tròn đến một chữ số sau dấu thập phân (ví dụ 1,56 g thành 1,6 g)."
+      },
+      {
+       "t": 2790,
+       "text": "Tổng chất béo và tổng dầu cá chênh nhau vì tổng chất béo tính cả vỏ viên nang, chất bảo quản/tá dược có chất béo, và các gốc chất béo không hoàn toàn là chất béo như cholesterol hay glycerol gắn một axit béo."
+      },
+      {
+       "t": 2870,
+       "text": "Mục tiêu là khoảng chênh này càng nhỏ càng tốt và EPA + DHA càng tăng; khoảng chênh giữa dầu cá và EPA+DHA cũng phải nhỏ dần, nhỏ nhất là khoảng giữa tổng dầu cá và EPA+DHA, rồi đến các khoảng còn lại."
+      },
+      {
+       "t": 2902,
+       "text": "Tóm lại, sản phẩm Mỹ bắt buộc phải có cụm 'thực phẩm bảo vệ sức khỏe' bằng tiếng Anh Mỹ và 'tổng chất béo'; có thêm tổng dầu cá thì càng tốt, nhưng phải có chữ 'tổng', không chỉ 'dầu cá'."
+      },
+      {
+       "t": 2933,
+       "text": "Sản phẩm châu Âu không bắt buộc tổng chất béo mà bắt buộc có tổng dầu cá; tuỳ sản phẩm mà chọn cách tính phù hợp."
+      },
+      {
+       "t": 2965,
+       "text": "Lỗi phổ biến là mua sản phẩm Mỹ nhưng lấy EPA + DHA chia cho tổng Omega-3 (ví dụ (310 + 690) chia 1055) rồi kết luận rất tinh khiết, như vậy là sai và không phù hợp; tương tự không nên lấy EPA + DHA chia tổng chất béo cho sản phẩm châu Âu, tổng chất béo chỉ để tham khảo."
+      }
+     ]
+    },
+    {
+     "start": 9000,
+     "end": 9598,
+     "title": "Cách đọc nhãn dầu cá, tránh ma trận vi chất; mở đầu hồ sơ bệnh nhân Parkinson",
+     "points": [
+      {
+       "t": 9000,
+       "text": "Nhà sản xuất có thể xóa con số lớn trên mặt tiền nhãn và chỉ để một con số nhỏ khiến người mua hoa mắt, chia nhầm; hiểu nguyên tắc đọc nhãn thì sẽ không bị lừa bởi các con số này."
+      },
+      {
+       "t": 9031,
+       "text": "Nếu đọc nhãn thấy các con số mâu thuẫn nhau, ví dụ có chỗ tổng chất béo nhỏ hơn tổng dầu cá (chấp nhận được) nhưng có chỗ tổng chất béo nhỏ hơn mức không thể chấp nhận, thì có thể nhận ra nhà sản xuất thiếu kiến thức."
+      },
+      {
+       "t": 9061,
+       "text": "Đó thường là công ty nhỏ mới làm, mua nguyên liệu về đóng gói bán ở thị trường ngách, chưa đủ kiến thức để làm sản phẩm tốt."
+      },
+      {
+       "t": 9075,
+       "text": "Một số sản phẩm được kiểm định bởi cơ quan uy tín, nhưng nhiều sản phẩm chỉ qua một phòng thí nghiệm không đáng tin; có kiểm định mà vẫn không tin được, khiến người mua tốn nhiều tiền nhưng hiệu quả thấp, đây là lý do rơi vào ma trận vi chất."
+      },
+      {
+       "t": 9091,
+       "text": "Lời khuyên: chép lại các mục bắt buộc phải có trên nhãn và đối chiếu thường xuyên, dần sẽ quen."
+      },
+      {
+       "t": 9122,
+       "text": "Hãy kiểm tra nguồn gốc xuất xứ sản phẩm (Mỹ, Châu Âu; Canada, Úc và các nước khác sẽ nói ở buổi sau) và xem nhãn có cụm 'thực phẩm bảo vệ sức khỏe' bằng tiếng Anh Mỹ hoặc Châu Âu không."
+      },
+      {
+       "t": 9140,
+       "text": "Nhãn phải có tổng chất béo, tổng dầu cá, và phải ghi cả EPA lẫn DHA; sản phẩm chỉ ghi DHA không ghi EPA, hoặc không ghi cả hai thì không nên mua, và những sản phẩm này thường rất đắt tiền."
+      },
+      {
+       "t": 9185,
+       "text": "Nhà sản xuất chính thống phải bảo vệ sản phẩm của họ nên không cần quá lo hàng đóng gói linh tinh; điều đáng sợ là người mua thiếu kiến thức nên bị quảng cáo dẫn dắt."
+      },
+      {
+       "t": 9215,
+       "text": "Bình luận của bạn Khoa: cao 1,43 m, nặng 42 kg là đang thừa cân; giảm 3 kg còn 39 kg vẫn hơi thừa cân nên cần tiếp tục điều chỉnh."
+      },
+      {
+       "t": 9246,
+       "text": "Cách làm: tra chỉ số BMI và chiều cao chuẩn theo lứa tuổi; với việc uống dầu cá, Omega 3 hay vi chất khác thì tra khuyến cáo RDA và ODA rồi cân đối theo lứa tuổi."
+      },
+      {
+       "t": 9276,
+       "text": "Khi đi khám nên hỏi bác sĩ xem với tình trạng bản thân uống như vậy có được không, vì bác sĩ sẽ tư vấn dựa trên tình trạng thực tế."
+      },
+      {
+       "t": 9337,
+       "text": "Do hạn chế thời gian, bác sĩ chỉ phân tích những bình luận có nội dung quan trọng nhất trong số 10 bình luận."
+      },
+      {
+       "t": 9337,
+       "text": "Chuyển sang chuyên mục 'Sức khỏe của bạn': hồ sơ của bác Nguyễn Văn Dũng, sinh năm 1969, cựu lãnh đạo doanh nghiệp, đang mắc bệnh Parkinson, đã gửi nhiều email tổng hợp thành hồ sơ sức khỏe đầy đủ."
+      },
+      {
+       "t": 9399,
+       "text": "Bác Dũng, 57 tuổi, Parkinson giai đoạn tiến triển, theo dõi kênh từ 8/1/2026; thuốc Levodopa có tác dụng 3–4 giờ (trạng thái on) giúp tay chân hoạt động bình thường, hết thuốc thì cơ thể bị khóa lại (trạng thái off) và bác dùng giọng nói điện thoại để viết thư."
+      },
+      {
+       "t": 9430,
+       "text": "Bác đã chuẩn bị một tuần, gửi kèm nhiều hình ảnh lưu giữ trong 20 năm cùng hồ sơ sức khỏe."
+      },
+      {
+       "t": 9462,
+       "text": "Bác nêu nhiều điểm chung với bác sĩ Phúc sau khi nghe gần 60 video: cùng sinh năm 1969 gần đó, lớn lên ở làng bên sông Cà Lồ, Sóc Sơn, Hà Nội; bác học Đại học Tài chính Kế toán Phúc Yên 8/1986–8/1990, quê Thanh Miện, Hải Dương, từng đi qua sân bay Nội Bài."
+      },
+      {
+       "t": 9526,
+       "text": "Bác xúc động với những câu chuyện thời bao cấp bác sĩ Phúc kể: nhặt thức ăn thừa của máy bay, nuôi gia đình có mẹ tàn tật, cày thuê, trồng nấm, đạp xe qua cầu Thăng Long buôn bán, làm đá lạnh cho quán nước ven quốc lộ, đóng gạch."
+      },
+      {
+       "t": 9589,
+       "text": "Bác đồng tình với quan điểm của bác sĩ về sự cần thiết tiếp thu kiến thức toàn diện như triết học, toán học, khoa học máy tính, nghệ thuật và ứng dụng vào cuộc sống."
+      }
+     ]
+    },
+    {
+     "start": 9600,
+     "end": 10197,
+     "title": "Hồ sơ bệnh Parkinson và lịch bổ sung vi chất của khán giả",
+     "points": [
+      {
+       "t": 2400,
+       "text": "Một khán giả chia sẻ nghề nghiệp: quê Thanh Miện, Hải Dương; học ở Phúc Yên 1992–2006; làm ở một ngân hàng lớn tại Hà Nội, là Phó Tổng Giám đốc Công ty Chứng khoán Ngân hàng từ 2005."
+      },
+      {
+       "t": 2432,
+       "text": "Từ 2006 đến 2017 họ là đồng sáng lập, Chủ tịch kiêm Tổng Giám đốc một công ty cổ phần chứng khoán; do Parkinson nặng dần, tháng 5/2017 họ bán toàn bộ 10% vốn điều lệ để nghỉ dưỡng và chữa bệnh."
+      },
+      {
+       "t": 2462,
+       "text": "Họ ở Đống Đa và Hoàng Mai (Hà Nội) 1991–2014, từ 2014 ở Long Biên. Họ chia sẻ để bác sĩ hiểu rõ hơn bệnh của mình, theo quan điểm 'không có căn bệnh, chỉ có người bệnh'."
+      },
+      {
+       "t": 2495,
+       "text": "Sau gần 10 năm chữa Parkinson giai đoạn tiến triển, từ 8/1/2026 họ thấy hy vọng sống thêm 10–20 năm nhờ học y học, bổ sung vi chất từ mức chữa bệnh ở cấp độ tế bào, và quan niệm thức ăn là thuốc, cách chế biến là liệu pháp."
+      },
+      {
+       "t": 2526,
+       "text": "Họ tự bổ sung 18 vi chất theo hướng dẫn của bác sĩ Phúc; ban đầu tự mua thì không hiệu quả rõ, sau đổi sang sản phẩm cao cấp 'nhóm một' thì táo bón hết; trước đó họ sợ lá Phan Tả Diệp và có đêm mơ bay khỏi giường lao đầu xuống đất, nay giấc mơ đẹp trở lại."
+      },
+      {
+       "t": 2589,
+       "text": "Hồ sơ của họ gồm nhiều bản điện tử và ảnh chụp bản giấy từ các bệnh viện nên không gửi qua bình luận được mà gửi trong tài liệu đính kèm; MC đọc vắn tắt hồ sơ."
+      },
+      {
+       "t": 2619,
+       "text": "Thông tin cá nhân: ông Nguyễn Văn Dũng, sinh 1969 tại Thanh Miện, Hải Dương, ở phường Phúc Đồng, Hà Nội; công tác ngân hàng, Phó Tổng Giám đốc công ty chứng khoán từ 2005, bán 10% cổ phần nghỉ hưu chữa bệnh tháng 5/2017."
+      },
+      {
+       "t": 2649,
+       "text": "Chỉ số cơ thể: cao 1,65 m, nặng 55,3 kg; ngực 90, eo 79, mông 87 cm; vòng cánh tay 28 cm, vòng đùi 49,5 cm, vòng cổ 38 cm."
+      },
+      {
+       "t": 2665,
+       "text": "Tiền sử ngoại khoa: mổ thoát vị bẹn năm 2010; cắt túi mật năm 2012 do viêm teo túi mật."
+      },
+      {
+       "t": 2683,
+       "text": "Parkinson giai đoạn đầu 2013–2017: từ 2013 chân phải đi quét mặt đất và xệ vai; 2014 bên phải cứng, bị nhầm là bệnh xương khớp do chấn thương tay khi đánh golf; 2015–2017 chẩn đoán Parkinson nhưng chưa dùng thuốc thần kinh vì mong tìm phương pháp khác."
+      },
+      {
+       "t": 2715,
+       "text": "Triệu chứng lúc đó: chữ ký và chữ viết nhỏ li ti, cứng toàn bộ cánh tay và bàn tay phải, co rút cổ-vai-gáy, dáng đi lệch nghiêng phải, chỉ đánh máy được bằng tay trái; thử khí công, châm cứu, bấm huyệt đều xấu đi."
+      },
+      {
+       "t": 2746,
+       "text": "Điều trị chuyên sâu từ tháng 2/2018: được giới thiệu gặp bác sĩ chủ tịch hiệp hội Parkinson thế giới, dùng thuốc chứa Levodopa phối hợp hai thuốc hỗ trợ, dò liều dần; được tái khám 3–4 lần mỗi năm."
+      },
+      {
+       "t": 2777,
+       "text": "Táo bón xuất hiện từ 2022 do tăng liều thuốc, gây khó đại tiện, phải dùng lá Phan Tả Diệp làm lỏng phân liên tục đến hết 2025."
+      },
+      {
+       "t": 2797,
+       "text": "Từ 2018 đến 2025 họ không bổ sung vi chất, nên mỗi khi thuốc hết tác dụng thì đau nhức vai và chân, có đêm ác mộng lao đầu khỏi giường rơi xuống sàn."
+      },
+      {
+       "t": 2829,
+       "text": "Bước ngoặt từ 8/1/2026 khi bổ sung vitamin và khoáng chất: vai bớt đau ở trạng thái off, hết ác mộng, hết táo bón, ăn ngon hơn, ngửi rõ mùi, miệng bớt nhạt, sáng dậy miệng đỡ đắng."
+      },
+      {
+       "t": 2842,
+       "text": "Từ tháng 1 đến tháng 6/2026 dùng magie citrat và canxi citrat, sau đó tạm ngưng do lo ngại tích tụ nhôm gây suy thoái não; cân nặng giảm từ 64 kg xuống 55–56 kg nhờ chế độ ăn khoa học 18-6 và dinh dưỡng hợp lý."
+      },
+      {
+       "t": 2872,
+       "text": "Mốc 1 (từ 8/1/2026), vitamin D3 loại 2000 và 5000 đơn vị, tăng dần từ 2000 đến 10.000 IU/ngày; tổng tích lũy cao nên chỉnh về 4000 rồi 2000 IU/ngày khi xét nghiệm đạt 82,3; các vi chất khác không có thông tin."
+      },
+      {
+       "t": 2902,
+       "text": "Mốc 2 (từ 1/4/2026), magie: magie citrat 125 mg, magie lactat 48 mg (và 48 mg magie khác)."
+      },
+      {
+       "t": 2902,
+       "text": "Mốc 2, canxi: một loại 95 mg kèm D3 500 đơn vị và canxi citrat 325 mg kèm D3 1000 đơn vị; tổng canxi khoảng 700–800 mg/ngày; tổng vitamin D3 từ canxi, dầu cá và các nguồn khác khoảng 5500–6000 đơn vị."
+      },
+      {
+       "t": 2928,
+       "text": "Mốc 2, vitamin tổng hợp chứa canxi 187 mg và D3 2000 đơn vị; chưa ghi nhận riêng vitamin nhóm B; vitamin C 500 mg một viên/ngày; kẽm sinh học 15 mg một viên/ngày."
+      },
+      {
+       "t": 2951,
+       "text": "Mốc 2, Omega 3: dầu cá Omega 3 RTG D3 (có 1000 đơn vị) và dầu cá tự nhiên TG, mỗi loại ba viên/ngày; dùng thêm men tiêu hóa."
+      },
+      {
+       "t": 2966,
+       "text": "Mốc 3 (17/4/2026 đến 17/7/2026, ba tháng): magie citrat 125 mg và magie lactat 48 mg, tổng magie khoảng 525 mg; canxi dùng canxi bisglycinat 95 mg hoặc canxi lithothamnium 192 mg hoặc canxi citrat 325 mg."
+      }
+     ]
+    },
+    {
+     "start": 10203,
+     "end": 10798,
+     "title": "Hồ sơ bổ sung vi chất và bệnh sử Parkinson của bác Dũng",
+     "points": [
+      {
+       "t": 10203,
+       "text": "Mốc trước: canxi 700-800 mg/ngày; vitamin D3 tổng 5.500-6.000 đơn vị; vitamin tổng hợp chứa canxi 187 mg, D3 1.000 đơn vị, magiê 50 mg, cùng B6 125 mg, B1 125 mg, B12 125 microgam, một viên/ngày."
+      },
+      {
+       "t": 10234,
+       "text": "Vẫn dùng vitamin C 500 mg một viên/ngày; kẽm sinh học 15 mg một viên vào thứ bảy hàng tuần; Omega 3 dạng dầu cá rTG (có 1.000 đơn vị vitamin D) và men tiêu hóa."
+      },
+      {
+       "t": 10266,
+       "text": "Mốc 4 (lịch trình từ 15/6/2026): magiê gồm lactat 48 mg, oxit 500 mg, glycinat 150 mg, tổng magiê nguyên tố khoảng 400 mg; canxi gồm bisglycinat 95 mg, citrat 325 mg hoặc lithothamnium 192 mg, tổng khoảng 600-700 mg/ngày."
+      },
+      {
+       "t": 10301,
+       "text": "Mốc 4: vitamin D3 tổng 6.700 IU; vitamin tổng hợp có canxi carbonat 187 mg, vitamin D 1.000 đơn vị, magiê oxit 50 mg; bổ sung thêm methylcobalamin B12 500 microgam."
+      },
+      {
+       "t": 10333,
+       "text": "Mốc 4: B6 pyridoxal-5-phosphat 50 mg, B3 niacinamid 500 mg, B2 riboflavin-5-phosphat 50 mg, B12 adenosylcobalamin ngậm dưới lưỡi 3.000 microgam dùng nửa viên; đủ nhóm B (B2, B3, B6, B12); vẫn uống vitamin C 500 mg/ngày."
+      },
+      {
+       "t": 10366,
+       "text": "Giai đoạn này không bổ sung kẽm riêng, chỉ có lượng nhỏ trong vitamin tổng hợp; vẫn uống Omega 3 rTG (có 1.000 đơn vị vitamin D) và men tiêu hóa."
+      },
+      {
+       "t": 10397,
+       "text": "Bản cập nhật mới nhất: magiê lactat 48 mg, oxit 500 mg, glycinat 150 mg, tổng magiê nguyên tố 400-450 mg; canxi chelat 250 mg, tổng canxi uống mỗi ngày 750 mg; vitamin D3 tổng 7.000 đơn vị."
+      },
+      {
+       "t": 10430,
+       "text": "Vitamin tổng hợp hiện tại có D3 1.000 đơn vị, B2 5 mg, B1 25 mg, B6 10 mg, B12 25 mg, kẽm 10 mg; thêm B12 methylcobalamin 1.000 microgam, B3 niacinamid 500 mg, B2 riboflavin-5-phosphat 50 mg, B6 pyridoxal-5-phosphat 50 mg, B12 adenosyl ngậm dưới lưỡi 3.000 microgam (nửa viên), B12 methylcobalamin 500 microgam; đủ B1, B2, B3, B6, B12."
+      },
+      {
+       "t": 10495,
+       "text": "Vitamin C 500 mg/ngày; kẽm 10 mg trong vitamin tổng hợp; Omega 3 rTG có D3 1.000 đơn vị, DHA 200 mg, EPA 500 mg, vitamin E alpha-tocopherol 20 mg (tổng DHA 800 mg, EPA 2.000 mg); vẫn dùng men tiêu hóa."
+      },
+      {
+       "t": 10517,
+       "text": "Bệnh Parkinson ngày càng nặng, triệu chứng lan sang bên trái từ 2022; phải tăng levodopa từ 400 mg x3 lần/ngày lên 800 mg x4 lần/ngày mới đi lại, sinh hoạt và ngủ được."
+      },
+      {
+       "t": 10526,
+       "text": "Rối loạn giấc ngủ từ 2026: ngủ 3-4 tiếng, xen kẽ đêm 5-6 tiếng (trước 2022 ngủ 6-7 tiếng); nhức cổ bàn chân khó ngủ sớm, phải chờ levodopa có tác dụng; sáng tỉnh sớm vì thuốc hết tác dụng gây co rút chân tay, vai gáy, không nằm thẳng ngủ tiếp được."
+      },
+      {
+       "t": 10556,
+       "text": "Đi đứng, làm việc tay chỉ thuận lợi khi thuốc ở trạng thái on (3-4 tiếng), sau đó sang trạng thái off bị cứng khóa tay chân, nên cứ khoảng 5 tiếng phải uống thuốc, ngày hai lần buổi chiều tối và hai lần ban đêm."
+      },
+      {
+       "t": 10589,
+       "text": "Hệ bài tiết: khi thuốc mất tác dụng không đi đại tiện được, kèm bí tiểu."
+      },
+      {
+       "t": 10600,
+       "text": "Xét nghiệm: huyết cầu tố đôi lúc tăng nhẹ, còn lại công thức máu bình thường; chức năng gan, thận bình thường."
+      },
+      {
+       "t": 10621,
+       "text": "Mỡ máu 2026: cholesterol toàn phần tăng nhẹ 5,3-5,99 mmol/l (bình thường <5,18); LDL-C tăng nhẹ 3,24-4 mmol/l (bình thường <3,4); triglycerid và axit uric bình thường."
+      },
+      {
+       "t": 10652,
+       "text": "Glucose máu bình thường, HbA1c ổn định; tổng phân tích nước tiểu và sàng lọc ung thư tuyến tiền liệt bình thường, âm tính; folate (B9) bình thường."
+      },
+      {
+       "t": 10683,
+       "text": "Vitamin B12 tăng cao do đang bổ sung tích cực: 4.690 pg/ml ngày 24/9/2026 (bình thường 197-771)."
+      },
+      {
+       "t": 10690,
+       "text": "Vitamin D ngày 24/9/2026 đạt mức tối ưu 74,47 ng/ml, cải thiện rõ so với thiếu hụt nặng 18,76 ng/ml hồi đầu tháng 1/2026."
+      },
+      {
+       "t": 10714,
+       "text": "Ferritin trước bổ sung 502-566, sau bổ sung (24/9/2026) 590, trong khi bình thường 30-400; transferrin 31,7 và TIBC, sắt huyết thanh bình thường; canxi, magiê, kẽm, đồng, phốt pho đều bình thường."
+      },
+      {
+       "t": 10756,
+       "text": "MRI sọ não: mất dấu hiệu đuôi chim én ở liềm đen hai bên, phù hợp Parkinson; có vài ổ khuyết nhỏ chất trắng bán cầu hai bên, tổn thương mạch máu nhỏ mạn tính."
+      },
+      {
+       "t": 10774,
+       "text": "Cột sống cổ thoái hóa, tăng đậm xương C3-C6, hẹp khe đốt sống C3-C4, gai xương C4; siêu âm bụng: gan nhiễm mỡ, nang gan khoảng 7 mm, nang thận trái khoảng 7 mm, tuyến tiền liệt 36 g tăng nhẹ kích thước."
+      }
+     ]
+    },
+    {
+     "start": 10800,
+     "end": 11399,
+     "title": "Tiểu sử Nguyễn Văn Dũng: từ Hải Dương đến bệnh Parkinson",
+     "points": [
+      {
+       "t": 3000,
+       "text": "Người bệnh (bác Nguyễn Văn Dũng) nhờ bác sĩ Trần Văn Phúc đánh giá tổng thể việc tự điều chỉnh bổ sung vi chất từ đầu năm 2026 đến nay (vitamin D3, vitamin nhóm B, omega 3, magie, canxi, kẽm) đã hợp lý hay chưa."
+      },
+      {
+       "t": 3000,
+       "text": "Người bệnh có Parkinson giai đoạn tiến triển, vitamin B12 và ferritin đang cao do uống bổ sung; họ hỏi có cần chỉnh liều vi chất để tối ưu sức khỏe, cải thiện giấc ngủ và giảm co rút cơ khi thuốc hết tác dụng hay không."
+      },
+      {
+       "t": 3032,
+       "text": "Bác sĩ Phúc viết một bản nhận xét sức khỏe toàn diện tặng bác Dũng; người dẫn (Khánh Lành) thay mặt đọc toàn bộ nội dung bản nhận xét này, mở đầu bằng bài thơ Niệm nô kiều – Xích Bích hoài cổ của Tô Thức (sông lớn chảy về đông, cuốn đi các bậc anh tài), dùng làm hình ảnh cho dòng chảy thời gian và số phận con người."
+      },
+      {
+       "t": 3158,
+       "text": "Bác Dũng sinh giữa mùa thu năm Kỷ Dậu 1969 tại vùng Chiêm Trũng, huyện Thanh Miện, tỉnh Hải Dương; tuổi thơ gắn với làng quê Bắc Bộ nhưng trải qua chiến tranh (còi báo động, hầm trú ẩn) và thiếu thốn thời bao cấp, cơm độn sắn khoai, rau muống chấm muối vừng."
+      },
+      {
+       "t": 3252,
+       "text": "Bản nhận xét mô tả bẩm sinh bác Dũng sắc sảo, mẫn tiệp, tư duy nhạy bén, nhưng thuộc tạng nội nhiệt cao, tính bộc trực, nóng nảy; bên trong là trái tim đa cảm, dễ tổn thương trước bất công, nặng tình gia đình và quê hương."
+      },
+      {
+       "t": 3314,
+       "text": "Bác học Đại học Tài chính Kế toán ở Phúc Yên từ tháng 8/1986 đến tháng 8/1990, sống tự lập, bươn chải kiếm sống, trải nghiệm này tôi luyện nên tính cách cứng cỏi."
+      },
+      {
+       "t": 3377,
+       "text": "Cuộc đời bác tự lập hoàn toàn, không có nền tảng gia tộc; bác có trí tuệ kiếm tiền nhưng khó giữ tài sản, nhiều lần có tiền rồi lại trắng tay làm lại từ đầu."
+      },
+      {
+       "t": 3439,
+       "text": "Ở tuổi trung niên bác là một trong những người sáng lập, giữ chức Tổng Giám đốc rồi Chủ tịch Hội đồng Quản trị một công ty cổ phần chứng khoán lớn, điều hành dòng vốn hàng nghìn tỷ đồng; áp lực, thức khuya, các phiên khớp lệnh căng thẳng làm tổn hại hệ thần kinh vốn nhạy cảm."
+      },
+      {
+       "t": 3470,
+       "text": "Bệnh Parkinson xuất hiện từ năm 2013 một cách âm thầm, với triệu chứng đầu tiên là chân phải lê quét mặt đất khi đi và vai xệ xuống bất thường."
+      },
+      {
+       "t": 3500,
+       "text": "Năm 2014 một chấn thương khi chơi golf bị nhầm với bệnh xương khớp nên bác bỏ lỡ thời điểm vàng chẩn đoán; từ 2015 đến 2017 bệnh lộ rõ: chữ viết nhỏ li ti, cánh tay và bàn tay phải cứng, cổ và bả vai co rút, dáng đi lệch về một bên, các ngón tay phải mất lực khi gõ phím nên chỉ dùng được tay trái."
+      },
+      {
+       "t": 3531,
+       "text": "Các nỗ lực khí công, châm cứu, bấm huyệt không hiệu quả; tháng 5/2017 bác phải bán sạch 10% cổ phần và rời vị trí đỉnh cao để về sống ở khu đô thị mới tại Hà Nội, tập trung chống chọi với bệnh."
+      },
+      {
+       "t": 3562,
+       "text": "Từ 2018 đến hết 2025 bác sống trong hai trạng thái dao động: trạng thái on ngắn chỉ 3–4 tiếng khi viên thuốc chứa levodopa còn hiệu lực, và trạng thái off khi thuốc hết tác dụng khiến tứ chi bị khóa cứng."
+      }
+     ]
+    },
+    {
+     "start": 11401,
+     "end": 11998,
+     "title": "Hồ sơ thể trạng bệnh nhân Parkinson: phân tích chỉ số cơ thể",
+     "points": [
+      {
+       "t": 3010,
+       "text": "Bệnh nhân (một cựu tổng giám đốc) bị Parkinson với những cơn đau nhức thấu xương mỗi khi thuốc hết tác dụng, cùng ác mộng đến mức ngã khỏi giường năm 2025."
+      },
+      {
+       "t": 3030,
+       "text": "Táo bón kinh niên nặng phải dùng lá phan tả diệp; liều Levodopa tăng lên 800 mg/ngày chia 4 lần; giấc ngủ chỉ còn 3–4 giờ/đêm, chân nhức mỏi chờ thuốc ngấm mới chợp mắt, sáng dậy miệng đắng và cơ thể co rút không nằm thẳng được."
+      },
+      {
+       "t": 3062,
+       "text": "Ngày 8/1/2026, sau khi xem kênh YouTube của bác sĩ Trần Văn Phúc, bệnh nhân tự học và tự đặt mua vitamin D3 cùng các nhóm vi chất để chăm sóc sức khỏe từ cấp độ tế bào."
+      },
+      {
+       "t": 3092,
+       "text": "Kết quả theo lời kể: táo bón biến mất, hết ác mộng, thèm ăn và khứu giác hồi phục."
+      },
+      {
+       "t": 3155,
+       "text": "Phần phân tích chỉ số cơ thể: cao 1,65 m, nặng 55,35 kg, giảm từ mốc 64 kg; sụt cân này không chỉ do ăn kiêng mà phản ánh biến đổi chuyển hóa do bệnh kéo dài."
+      },
+      {
+       "t": 3249,
+       "text": "Theo BMI, trạng thái chuyển hóa bị xô lệch: sụt cân kéo theo mất khối cơ nạc thầm lặng, mỡ và da lỏng lẻo bám trên khung xương."
+      },
+      {
+       "t": 3312,
+       "text": "Số đo: vòng ngực 90, eo 79, mông 87, bắp tay 28 cm, đùi 49,5 cm; có nghịch lý là mỡ nội tạng và mỡ trung tâm vẫn tích tụ ở bụng trong khi tứ chi teo."
+      },
+      {
+       "t": 3345,
+       "text": "Bắp tay 28 cm và đùi dưới 50 cm cho thấy suy giảm khối cơ do tính chất tĩnh tại bắt buộc của bệnh và do cơ bắp không được kích thích vận động tự nhiên giữa hai trạng thái on/off luân phiên."
+      },
+      {
+       "t": 3372,
+       "text": "Mỡ trung tâm nhiều kèm cơ tứ chi teo là nguy cơ chuyển hóa tương lai: kháng insulin, rối loạn mỡ máu và gánh nặng cho hệ tim mạch vốn mệt mỏi vì thuốc dùng gần một thập kỷ."
+      },
+      {
+       "t": 3404,
+       "text": "Vòng cổ 38 cm cùng tư thế đầu hơi chồm ra trước do co cứng cơ cổ vai gáy (tổn thương hắc chất) tạo điểm nghẽn nguy hiểm cho đường thở và dòng máu nuôi não."
+      },
+      {
+       "t": 3436,
+       "text": "Cổ và cột sống chịu xung lực cơ học từ các cơn co rút khi thuốc hết tác dụng, có nguy cơ chèn ép rễ thần kinh, làm xấu thêm rối loạn giấc ngủ mãn tính."
+      },
+      {
+       "t": 3468,
+       "text": "Co cứng khóa chặt tuần hoàn vùng đầu cổ, khiến đêm mất ngủ (chỉ ngủ chập chờn vài giờ) với co giật cơ nửa đêm càng ngột ngạt."
+      },
+      {
+       "t": 3531,
+       "text": "Tổng kết: một bên là nỗ lực tự bổ sung vi chất, một bên là thoái hóa thần kinh trung ương tiến triển âm thầm; mất cân bằng mỡ trung tâm – cơ tứ chi và áp lực vòng cổ 38 cm lên hô hấp đặt ra bài toán sinh tử cho tương lai."
+      },
+      {
+       "t": 3562,
+       "text": "Nếu không kiểm soát bằng dinh dưỡng tế bào, vận động trị liệu phù hợp và điều chỉnh cấu trúc cơ–mỡ, các nguy cơ hội chứng chuyển hóa, suy giảm tuần hoàn não và cứng khớp toàn thân sẽ tiếp tục nặng thêm."
+      },
+      {
+       "t": 3596,
+       "text": "Phần tiếp theo (thứ hai) sẽ phân tích các chỉ số xét nghiệm và chẩn đoán hình ảnh."
+      }
+     ]
+    },
+    {
+     "start": 12003,
+     "end": 12598,
+     "title": "Hồ sơ sức khỏe của anh Dũng: mỡ máu, Parkinson, vi chất",
+     "points": [
+      {
+       "t": 12003,
+       "text": "Phần mở đầu dùng hình ảnh thơ cổ 'Đại giang đông khứ' (dòng sông lớn chảy về phương Đông) để nói thời gian cuốn trôi mọi dấu vết. Các chỉ số xét nghiệm và hình ảnh chẩn đoán được xem như cuốn biên niên sử ghi lại sự tàn phá của thời gian lên tạng phủ của bệnh nhân."
+      },
+      {
+       "t": 12035,
+       "text": "Bệnh nhân là một cựu chủ tịch kiêm tổng giám đốc doanh nghiệp, xuất thân nghèo ở Thanh Miện, Hải Dương. Họ từng học ở Phúc Yên, làm việc trong áp lực thương trường Hà Nội với các hợp đồng chứng khoán hàng nghìn tỷ. Các chỉ số men gan, mỡ máu và vi chất hiện phản ánh những áp lực đó."
+      },
+      {
+       "t": 12098,
+       "text": "Tuổi thơ thời bao cấp ăn độn sắn khoai khiến cơ thể phải thích nghi với trạng thái đói khát. Về sau họ lại dự các bữa tiệc ngoại giao nhiều mỡ động vật. Sự mất cân bằng dinh dưỡng và thiếu hụt vi chất kéo dài được cho là đã gieo gốc rễ tổn thương tạng phủ."
+      },
+      {
+       "t": 12161,
+       "text": "Về mỡ máu, cholesterol toàn phần chớm vượt ngưỡng an toàn ở mức 5.3 đến 5.99 mmol/l. LDL-C (mỡ xấu) lên khoảng 4 mmol/l."
+      },
+      {
+       "t": 12161,
+       "text": "Nguyên nhân không chỉ là ăn dư năng lượng tuổi trung niên mà còn do stress mãn tính kéo dài suốt đời. Tính bộc trực, nóng nảy và ôm đồm mọi trọng trách khiến nội tiết liên tục tiết cortisol và adrenaline. Các hormone này kích thích gan phóng thích nhiều cholesterol vào máu để nuôi bộ não luôn ở trạng thái căng thẳng chiến đấu."
+      },
+      {
+       "t": 12193,
+       "text": "Mỡ máu như bùn đặc bám vào thành mạch, làm giảm tính đàn hồi của nội mạc huyết quản và cản trở dòng máu nuôi tế bào. Tuy vậy men gan và chức năng thận vẫn tốt, với độ lọc cầu thận trên 160 ml/phút. Bác sĩ cho rằng nhờ nền thể chất dẻo dai được rèn từ thời ăn sắn, khoai."
+      },
+      {
+       "t": 12254,
+       "text": "Chụp cộng hưởng từ sọ não cho thấy bệnh Parkinson đang tiến triển. Dấu hiệu 'đuôi chim én' ở vùng liềm đen (substantia nigra) hai bên thân não đã mờ rồi biến mất, tức là các tế bào thần kinh dopamine bị diệt."
+      },
+      {
+       "t": 12286,
+       "text": "Cơ chế sản xuất chất dẫn truyền thần kinh vận động bị đình trệ do protein alpha-synuclein tích tụ bất thường và stress oxy hóa nặng. Bác sĩ cho rằng nguyên nhân là nhiều thập kỷ áp lực thương trường cộng gánh nặng tâm lý lên hệ thần kinh vốn nhạy cảm từ thời chiến tranh, bao cấp."
+      },
+      {
+       "t": 12316,
+       "text": "Phim còn thấy các ổ khuyết nhũn chất trắng nhỏ li ti ở hệ chỉ huy vận động, kèm thoái hóa cột sống cổ và hẹp khe đốt sống. Lúc nửa đêm khi thuốc hết tác dụng, bệnh nhân bị co rút, tay chân cứng trong trạng thái 'tắt' (off) và miệng đắng, nên phải thức giấc."
+      },
+      {
+       "t": 12377,
+       "text": "Dù vậy bệnh nhân có ý chí sinh tồn mạnh mẽ, tự tìm hiểu y văn để chữa cho mình. Bác sĩ ví điều này với trận hỏa công Xích Bích của Chu Du thời Tam Quốc."
+      },
+      {
+       "t": 12377,
+       "text": "Ferritin dao động cao, từ 502 đến 590 ng/ml. Bác sĩ cho đây là chỉ số dự trữ sắt chịu chi phối bởi viêm mạn tính, sự tích tụ sắt độc hại ở các vùng thoái hóa của não do Parkinson, hoặc hệ quả của tổn thương mô."
+      },
+      {
+       "t": 12408,
+       "text": "Vitamin D3 tăng vọt lên mức tối ưu 74,47 ng/ml, từ mức thiếu hụt nặng 18,76 ng/ml hồi đầu năm."
+      },
+      {
+       "t": 12408,
+       "text": "Vitamin B12 tăng lên gần 4.690 pg/ml. Bác sĩ cho đây là nhờ bệnh nhân tự mua từng lọ vi chất nhóm một, loại cao cấp."
+      },
+      {
+       "t": 12440,
+       "text": "Các tổn thương nhỏ gồm nang gan, nang thận và phì đại lành tính tuyến tiền liệt (trọng lượng 36 g) chỉ là những 'gợn sóng nhỏ'. Bác sĩ nhận định bệnh nhân vẫn đang chủ động tiếp tục hành trình sống của mình bằng sự tỉnh thức và niềm tin."
+      },
+      {
+       "t": 12472,
+       "text": "Phần thứ tư là hướng dẫn chăm sóc sức khỏe toàn diện. Bài thơ của Tô Thức được dùng để nhấn mạnh rằng sau giông bão, con người tìm được bình yên khi quay về sự tĩnh tại, để tâm thức tự rửa sạch bụi trần."
+      },
+      {
+       "t": 12537,
+       "text": "Lời khuyên cho anh Nguyễn Văn Dũng là chăm sóc sức khỏe trước hết là tu sửa tâm tư và thay đổi toàn diện lối sống. Anh nên gác lại áp lực thương trường và các con số giao dịch hàng nghìn tỷ từng làm kiệt quệ thần kinh, thực hành lối sống chậm và buông bớt căng thẳng."
+      },
+      {
+       "t": 12569,
+       "text": "Bác sĩ khuyên bệnh nhân rũ bỏ giông bão cuộc đời, để tâm hồn trở về với ký ức tuổi thơ ở đồng quê Hải Dương, như cánh đồng lúa, mùi bùn non bãi bồi sông và vị ngọt trái nhãn lồng."
+      }
+     ]
+    },
+    {
+     "start": 12600,
+     "end": 13197,
+     "title": "Đĩa cơm hạnh phúc và vi chất cho bệnh nhân Parkinson",
+     "points": [
+      {
+       "t": 1800,
+       "text": "Chế độ ăn của anh Dũng (bệnh Parkinson) được thiết lập lại theo dinh dưỡng cân bằng qua 'đĩa cơm hạnh phúc' cá nhân hóa, dựa trên đa dạng hóa thực phẩm, kiểm soát năng lượng và tái lập nội môi, nhằm bảo dưỡng hệ tiêu hóa và hệ thần kinh trung ương."
+      },
+      {
+       "t": 1862,
+       "text": "Nguyên tắc đa dạng hóa: mỗi ngày tối thiểu 12 loại thực phẩm và tổng cộng ít nhất 25 loại khác nhau trong một tuần."
+      },
+      {
+       "t": 1893,
+       "text": "Nhóm ngũ cốc và khoai củ 2–3 lạng/ngày, gồm 0,5–1,5 lạng ngũ cốc nguyên hạt và các loại đậu đã xử lý kỹ để loại bỏ kháng chất như lectin (gây viêm và kích thích miễn dịch), cộng 0,5–1 lạng khoai củ lành tính."
+      },
+      {
+       "t": 1924,
+       "text": "Rau xanh tươi sạch 3–5 lạng/ngày, một nửa là rau màu sẫm giàu chất chống oxy hóa; trái cây tươi 2–3,5 lạng/ngày, cung cấp chất xơ hòa tan nuôi hệ vi sinh đường ruột và giải quyết nguy cơ táo bón."
+      },
+      {
+       "t": 1957,
+       "text": "Thực phẩm động vật mức vừa phải 120–200 g/ngày, ưu tiên cá biển sâu (nguồn omega 3 cho não) ít nhất 2 lần/tuần, tương đương 300–500 g, kèm 1 quả trứng luộc hoặc hấp mềm mỗi ngày và thịt trắng nạc."
+      },
+      {
+       "t": 1975,
+       "text": "Tuyệt đối tránh đồ chiên rán giòn, thực phẩm hun khói, đồ muối chua mặn."
+      },
+      {
+       "t": 1988,
+       "text": "Sữa và sản phẩm từ sữa 300–500 ml/ngày để cung cấp canxi dễ hấp thu, kết hợp 25–35 g các loại hạt và đậu nành."
+      },
+      {
+       "t": 1993,
+       "text": "Chế biến ưu tiên hấp, luộc, hấp nhừ, nấu canh; dầu ăn chỉ 25–30 g/ngày và muối dưới 5 g/ngày để bảo vệ tim mạch và huyết áp."
+      },
+      {
+       "t": 2020,
+       "text": "Ăn điều độ ba bữa chính đúng giờ, không vội vã, uống đủ nước tinh khiết đều đặn mỗi ngày để phục hồi sinh lực và giảm co rút cơ bắp."
+      },
+      {
+       "t": 2052,
+       "text": "Cần duy trì đều đặn và chuẩn xác bảy nhóm vi chất nền: magie, canxi, vitamin D3, vitamin tổng hợp, vitamin C, kẽm và omega 3."
+      },
+      {
+       "t": 2084,
+       "text": "Chỉ số vitamin B12 trong xét nghiệm tăng vọt bất thường, phản ánh việc anh tự mày mò phối hợp và dồn dập bổ sung vi chất liều cao, không tương thích với nhịp sinh học của tế bào."
+      },
+      {
+       "t": 2114,
+       "text": "Sự nóng vội này tạo thêm gánh nặng chuyển hóa cho gan thận; anh nên chậm lại, xem kỹ các chỉ số và ghi chép bằng sổ hoặc ghi âm điện thoại thay vì chạy theo số lượng."
+      },
+      {
+       "t": 2144,
+       "text": "Uống nước đúng và đủ nên được thực hành như một bài thiền định: nhấp từng ngụm nhỏ, tập trung cảm nhận, giúp làm dịu tế bào não mệt mỏi và cơn co cứng cơ."
+      },
+      {
+       "t": 2211,
+       "text": "Phần kết dùng thơ Tô Đông Pha (Xích Bích) và hình ảnh cuộc đời anh Nguyễn Văn Dũng để nhấn mạnh bệnh tật là khúc cua buộc phải chậm lại, đối thoại với tế bào bằng lòng trắc ẩn và sự tỉnh thức."
+      },
+      {
+       "t": 2366,
+       "text": "Người dẫn chương trình thay mặt bác sĩ Trần Văn Phúc gửi hồ sơ sức khỏe và bản nhận xét sức khỏe toàn diện cho anh Dũng, rồi chuyển sang hồ sơ sức khỏe tiếp theo."
+      }
+     ]
+    },
+    {
+     "start": 13200,
+     "end": 13799,
+     "title": "Bệnh Parkinson: chất dẫn truyền thần kinh và protein alpha-synuclein",
+     "points": [
+      {
+       "t": 2400,
+       "text": "Anh Nguyễn Văn Dũng (sinh năm 1969, Kỷ Dậu) gửi hồ sơ sức khỏe rất đầy đủ, kỳ công. Anh bị Parkinson từ năm 2013 nhưng đến năm 2017 mới được chẩn đoán và điều trị nên đã mất thời gian vàng."
+      },
+      {
+       "t": 2430,
+       "text": "Đến năm 2026 bệnh đã diễn biến phức tạp: phần lớn thời gian trong ngày anh ở trạng thái 'off' (cơ thể bị khóa), chỉ khi uống thuốc mới sang trạng thái 'on' khi dopamine được mở ra giúp vận động trở lại."
+      },
+      {
+       "t": 2461,
+       "text": "Anh viết hồ sơ bằng hai cách: gõ máy tính khi ở trạng thái on và dùng điện thoại bằng giọng nói khi ở trạng thái off. Điều này cho thấy sự kiên trì, quyết tâm của anh."
+      },
+      {
+       "t": 2524,
+       "text": "Muốn chiến thắng bệnh tật và vượt qua vấn đề sức khỏe thì không cách nào tốt hơn là hiểu biết và trang bị kiến thức cơ bản, đầy đủ cho bản thân."
+      },
+      {
+       "t": 2555,
+       "text": "Hệ thần kinh được điều khiển bởi nhiều yếu tố, trong đó có các chất trung gian hóa học và hormone tác động cơ bản lên hoạt động thần kinh. Với Parkinson, đứng đầu là dopamine."
+      },
+      {
+       "t": 2562,
+       "text": "Nếu coi hệ thần kinh như một hệ thống máy móc (hộp số), dopamine đóng vai trò dầu nhớt giúp mọi hoạt động thông suốt, điều hòa, trơn tru, liên tục nhịp nhàng mà không cần suy nghĩ hay làm từng bước."
+      },
+      {
+       "t": 2585,
+       "text": "Glutamate (thành phần trong mì chính) đóng vai trò chân ga, quyết định tăng tốc; GABA đóng vai trò chân phanh, làm giảm bớt hoạt động."
+      },
+      {
+       "t": 2627,
+       "text": "Acetylcholin là chất dẫn truyền trung gian hóa học rất quan trọng, phát tín hiệu gây rung hoặc giật cơ."
+      },
+      {
+       "t": 2644,
+       "text": "Noradrenaline quản lý nguồn năng lượng trong cơ thể, liên quan đến phản ứng chiến đấu hoặc bỏ chạy (nhịp tim nhanh, huyết áp tăng); serotonin quản lý cảm xúc."
+      },
+      {
+       "t": 2709,
+       "text": "Tất cả các chất dẫn truyền này cùng tham gia tạo nên bệnh cảnh Parkinson. Để hiểu bệnh phải bắt đầu từ bản chất, nếu không hiểu bản chất thì không giải quyết được vấn đề."
+      },
+      {
+       "t": 2740,
+       "text": "Trong mỗi tế bào thần kinh luôn phải đặt ti thể lên hàng đầu vì là nhà máy năng lượng của tế bào. Tế bào chất có các bào quan: lưới nội chất hạt (sản xuất protein), lưới nội chất trơn, thể vùi và thể Golgi."
+      },
+      {
+       "t": 2815,
+       "text": "Bản chất bệnh Parkinson xuất phát từ một protein đặc biệt là alpha-synuclein (viết tắt alpha-syn), được xem là chìa khóa gây bệnh; protein này có trong các tế bào thần kinh và được tổng hợp ở lưới nội chất hạt."
+      },
+      {
+       "t": 2864,
+       "text": "Quy trình tổng hợp bắt đầu từ ADN (quyển sách) nằm trong nhân tế bào, trong đó có một trang là gen alpha-syn. Nhân sao chép thành ARN thông tin (tin nhắn), ARN này đi ra khỏi nhân và di chuyển đến lưới nội chất hạt."
+      },
+      {
+       "t": 2927,
+       "text": "Tại lưới nội chất hạt, ribosome bám vào ARN thông tin; cứ mỗi bộ ba nucleotide thì một axit amin do ARN vận chuyển mang đến được lắp vào, ribosome chạy từng bộ ba tạo thành chuỗi axit amin (chuỗi peptit)."
+      },
+      {
+       "t": 2959,
+       "text": "Từ hai đến bốn chuỗi peptit liên kết với nhau tạo thành protein; sau khi tổng hợp chuỗi peptit, chúng liên kết và bắt đầu gấp lại để hình thành protein."
+      }
+     ]
+    },
+    {
+     "start": 13800,
+     "end": 14398,
+     "title": "Bệnh Parkinson: protein alpha-synuclein gấp lỗi, thể Lewy và tổn thương tế bào chất đen",
+     "points": [
+      {
+       "t": 3032,
+       "text": "Khi protein gấp lỗi, lưới nội chất hạt sẽ phát hiện ra. Nếu số lượng ít, kiểm soát được thì protein lỗi bị tháo ra để lấy nguyên liệu lắp lại thành protein hoàn chỉnh khác."
+      },
+      {
+       "t": 3050,
+       "text": "Protein alpha-synuclein cần gấp lại đúng cấu trúc, và việc gấp cần các vi chất như magie, kẽm, vitamin. Quá trình gấp có hai tình huống: gấp bình thường thì tạo ra alpha-synuclein bình thường, gấp lỗi thì tạo ra protein bị lỗi."
+      },
+      {
+       "t": 3063,
+       "text": "Nếu protein lỗi quá nhiều thì chúng tích tụ lại với nhau, hình thành lần lượt túi rác nhỏ, thùng rác lớn, rồi cả một bãi rác. Cái lớn nhất được gọi là thể vùi."
+      },
+      {
+       "t": 3094,
+       "text": "Thể vùi có thể đơn giản (túi rác nhỏ, thùng rác) hoặc là một bãi rác rất lớn. Với alpha-synuclein gấp lỗi, thể vùi đặc trưng mang tên nhà khoa học phát hiện ra là thể Lewy (đọc là 'Lu')."
+      },
+      {
+       "t": 3155,
+       "text": "Tế bào có quá nhiều rác rải rác khắp nơi hoặc có bãi rác lớn thì có xu hướng hỏng. Cách xử lý rác là thực bào; nếu sửa chữa và thực bào không được, nhiều bãi rác tập kết thành đám lớn thì tế bào tự phá hủy luôn vì không giải quyết được nữa."
+      },
+      {
+       "t": 3187,
+       "text": "Bản chất bệnh Parkinson: các tế bào thần kinh đều có alpha-synuclein, nhưng vì lý do nào đó protein này gấp sai quá nhiều, tạo thành bãi rác lớn là thể Lewy (thể vùi của alpha-synuclein). Tế bào không tiêu hủy hay tái tổng hợp protein mới được nên cuối cùng bị phá hủy."
+      },
+      {
+       "t": 3217,
+       "text": "Tế bào bị phá hủy ở vị trí nào thì gây bệnh lý ở đó. Tế bào thần kinh liên quan đến các chất trung gian hóa học khác nhau tùy từng nơi nên gây ra các bệnh lý, triệu chứng khác nhau."
+      },
+      {
+       "t": 3249,
+       "text": "Tế bào chất đen là tế bào tiết dopamin trên não (não có tế bào chất trắng, chất xám, chất đen). Dopamin được tiết ở hai nơi: khoảng 50% ở não và 50% ở đường ruột."
+      },
+      {
+       "t": 3283,
+       "text": "Tế bào chất đen nằm ở hạch nền (còn gọi là thân não), là nơi chỉ huy các hoạt động vận động của cơ thể. Các động tác cử động phụ thuộc vào tế bào tiết dopamin này, và trong Parkinson chúng bị tổn thương."
+      },
+      {
+       "t": 3345,
+       "text": "Tổn thương bán cầu não bên nào thì biểu hiện vận động ở bên đối diện: tổn thương bán cầu phải thì bên trái bị ảnh hưởng, bán cầu trái thì bên phải. Ví dụ bệnh nhân Dũng tổn thương hạch nền bên trái nên chân tay bên phải bắt đầu đi nặng nề, đau vai; anh nhầm tưởng do đi đánh gôn và bỏ lỡ thời gian vàng điều trị."
+      },
+      {
+       "t": 3376,
+       "text": "Tế bào đen bị hỏng, bị phá hủy thì dopamin giảm tiết; dopamin được ví như dầu nhớt nên thiếu thì 'dầu nhớt' không tra được, não ra lệnh nhưng hoạt động bên ngoài bị trục trặc."
+      },
+      {
+       "t": 3437,
+       "text": "Acetylcholin có tác dụng gây rung giật, co và duỗi cơ. Khi não ra lệnh mà phía dưới không nhận được tín hiệu (thiếu dopamin), acetylcholin ở tay chân bên đó 'nổi loạn', gây dấu hiệu run ở tay chân. Nếu lan cả hai bên thì biểu hiện cả hai bên."
+      },
+      {
+       "t": 3498,
+       "text": "Dopamin trên não chỉ truyền nội bộ trong não, không qua hàng rào máu não; hoạt động ngoại vi do dopamin của đường ruột. Khi dopamin não tiết rất ít, đường truyền tín hiệu chậm: não ra lệnh nhưng cơ thể không thực hiện được, nên động tác chậm chạp."
+      },
+      {
+       "t": 3528,
+       "text": "Biểu hiện thứ hai là khuôn mặt vô cảm, đờ đẫn, vì các cơ dưới da mặt không vận động để thể hiện cảm xúc."
+      },
+      {
+       "t": 3560,
+       "text": "Dopamin ban đầu còn tiết được nhiều nhưng sau đó giảm dần, nên các vận động ban đầu còn mạnh mẽ, cố gắng được rồi yếu dần, yếu dần theo thời gian."
+      }
+     ]
+    },
+    {
+     "start": 14401,
+     "end": 14998,
+     "title": "Parkinson: cơ chế triệu chứng vận động, phi vận động và nhóm nguyên nhân",
+     "points": [
+      {
+       "t": 1,
+       "text": "Khi thiếu dopamin, tín hiệu chỉ huy vận động yếu dần nên bước đi ngắn dần; chữ viết ban đầu to rồi nhỏ dần như con kiến vì không đủ dopamin truyền tín hiệu chỉ huy hoạt động bên ngoài."
+      },
+      {
+       "t": 32,
+       "text": "Triệu chứng gồm động tác chậm chạp, khuôn mặt đờ đẫn, chữ viết nhỏ dần. Acetylcholin điều tiết co giật cơ: khi ý thức ghìm lại thì còn giữ được, nhưng khi để cơ nghỉ ngơi thì tay chân run."
+      },
+      {
+       "t": 64,
+       "text": "Run kiểu 'đếm tiền' (đầu ngón cái và ngón trỏ cứ cọ vào nhau, rõ khi để tay thả lỏng trên đùi) là động tác rất đặc trưng của acetylcholin."
+      },
+      {
+       "t": 94,
+       "text": "Noradrenalin quản lý năng lượng: năng lượng lúc đầu còn nhiều rồi cạn dần nên hoạt động yếu dần. Run tăng lên do mất kiểm soát, còn các hoạt động có ý thức như chữ viết, vận động lại giảm."
+      },
+      {
+       "t": 125,
+       "text": "Hậu quả là bước đi ngắn, tư thế cúi khom đầu về phía trước, đi loạng choạng, chỉ xoay người cũng dễ ngã vì vùng thân não/hành não giữ thăng bằng bị ảnh hưởng; nói năng và tư duy cũng chậm chạp."
+      },
+      {
+       "t": 142,
+       "text": "Glutamat là chân ga, GABA là chân phanh. Khi cả hai cùng đạp một lúc thì cơ bị kẹt lại; kết hợp với acetylcholin (liên quan co và duỗi cơ) dẫn đến co cứng cơ."
+      },
+      {
+       "t": 187,
+       "text": "Co cứng cả cơ co và cơ duỗi (hai nhóm cơ đối kháng) khiến khi người khác gập hoặc duỗi tay bệnh nhân thì cử động từng nấc như hộp số; đây là trạng thái 'off', muốn vận động nhưng không vận động được."
+      },
+      {
+       "t": 218,
+       "text": "Dopamin có khoảng 50% ở não và 50% ở ruột; serotonin ở ruột chiếm 90–95%. Serotonin liên quan cảm xúc, GABA liên quan giấc ngủ."
+      },
+      {
+       "t": 249,
+       "text": "Rối loạn serotonin, GABA, glutamat gây u buồn, chán nản, dễ trầm cảm, nhìn cuộc đời tiêu cực; về đêm gây khó ngủ, mất ngủ, ngủ chập chờn và ác mộng."
+      },
+      {
+       "t": 283,
+       "text": "Bình thường khi ngủ não khóa cơ để không nói mơ, không vận động bất thường (như đấm người nằm cạnh); khi cơ chế on/off này rối loạn thì dễ bị bóng đè, hoảng sợ, vùng vẫy, có thể rơi xuống đất."
+      },
+      {
+       "t": 343,
+       "text": "Các triệu chứng do protein alpha-synuclein phá hủy tế bào: ở chất đen gây run giật cơ, chữ nhỏ dần, mặt đờ đẫn, dáng đi lom khom, dễ ngã, chậm chạp; ở tế bào tinh thần gây suy nghĩ kém thông suốt; ở tế bào giấc ngủ gây rối loạn giấc ngủ."
+      },
+      {
+       "t": 406,
+       "text": "Đường ruột là bộ não thứ hai, tiết nhiều serotonin và dopamin; alpha-synuclein gây tổn thương tế bào ruột dẫn đến táo bón kéo dài."
+      },
+      {
+       "t": 439,
+       "text": "Triệu chứng chia hai nhóm: vận động và phi vận động. Nhóm phi vận động thường ít được chú ý dù rất nặng nề, gồm rối loạn khứu giác (giảm/mất ngửi), vị giác, trầm cảm."
+      },
+      {
+       "t": 492,
+       "text": "Các rối loạn phi vận động khác gồm rối loạn cảm xúc, giấc ngủ, vị giác, khứu giác; trong đó táo bón và bệnh lý đường ruột là một trong những rối loạn đáng sợ nhất."
+      },
+      {
+       "t": 503,
+       "text": "Tài liệu cho rằng tổn thương tế bào não đen tiết dopamin chỉ là một phần của bệnh cảnh Parkinson; bệnh còn tổn thương nhiều loại tế bào khác. Tế bào chất dẫn truyền thần kinh tổn thương ở đâu thì triệu chứng tương ứng xuất hiện ở đó."
+      },
+      {
+       "t": 533,
+       "text": "Phần tiếp theo là tìm lý do bị Parkinson để giải quyết và phòng từ xa; nguyên nhân chia làm ba nhóm chính."
+      },
+      {
+       "t": 565,
+       "text": "Nhóm nguyên nhân thứ nhất là do gen, tức di truyền từ bố mẹ sang con."
+      }
+     ]
+    },
+    {
+     "start": 15001,
+     "end": 15597,
+     "title": "Nguyên nhân Parkinson: gen di truyền và môi trường sống",
+     "points": [
+      {
+       "t": 15001,
+       "text": "Nhóm gen thứ nhất là gen gây lỗi tổng hợp/gấp của chính alpha-synuclein, tên là SNCA. Người mang gen SNCA có nguy cơ (không chắc chắn) tạo ra nhiều alpha-syn lỗi; khi lỗi quá mức chúng tích tụ như một bãi rác trong tế bào và phá hủy tế bào."
+      },
+      {
+       "t": 15060,
+       "text": "Nhóm gen thứ hai là gen dọn rác trong tế bào chất, gồm bốn gen: PRKN, GBA, LRRK2 và VPS35. Các gen này dọn từ túi rác nhỏ, thùng rác đến bãi rác lớn (như thể Lewy)."
+      },
+      {
+       "t": 15095,
+       "text": "Khi các gen dọn rác này hỏng, rác (thể Lewy) ngập tràn trong tế bào, dẫn đến tế bào bị phá hủy rất nhanh."
+      },
+      {
+       "t": 15127,
+       "text": "Nhóm gen thứ ba là gen dọn rác trong ti thể, gồm hai gen: PINK1 và PARK7 (PARK7 trong phụ đề ghi là PAR K7)."
+      },
+      {
+       "t": 15158,
+       "text": "Rác trong ti thể tập trung chủ yếu ở trạm bơm số 1 (phức hợp 1) trong chuỗi truyền điện tử; đây là trạm quan trọng nhất, các trạm 2, 3, 4 ít vai trò dọn rác hơn."
+      },
+      {
+       "t": 15189,
+       "text": "Việc dọn rác ở các trạm bơm do 'Bộ trưởng Bộ Môi trường' là SIRT7 đảm nhiệm, như người dùng bàn chải cọ rửa từng trạm. Khi các gen bệnh khiến rác ngập tràn, SIRT7 bị vô hiệu hóa và không làm xuể."
+      },
+      {
+       "t": 15221,
+       "text": "Trạm số 1 là nơi nhận NADH từ ma trận nền để đổi 'ngân phiếu'; khi nó bị kẹt do ngập rác thì ti thể không tạo được năng lượng, mạng lưới điện của tế bào sụt giảm nghiêm trọng."
+      },
+      {
+       "t": 15253,
+       "text": "Thiếu năng lượng làm tổng hợp protein, cụ thể alpha-syn (140 axit amin), bị giảm và quá trình gấp dễ sai lỗi; alpha-syn lỗi lại làm ngập rác tế bào chất, phá hủy tế bào và gây bệnh Parkinson."
+      },
+      {
+       "t": 15316,
+       "text": "Tóm lại nguyên nhân thứ nhất là gen, gồm ba nhóm: gen gây lỗi tổng hợp, gen dọn rác ở tế bào chất, gen dọn rác ở ti thể. Chỉ cần ít nhất một gen (hoặc vài gen) trong số đó bị lỗi là có thể gây ra hiện tượng này."
+      },
+      {
+       "t": 15348,
+       "text": "Trong một gia đình có gen bệnh, chỉ một vài người bị Parkinson chứ không phải tất cả, nghĩa là gen mới chỉ là yếu tố nguy cơ chứ không quyết định tất cả; cần có yếu tố khác tác động. Nếu biết các yếu tố đó thì có thể ức chế, giảm nguy cơ."
+      },
+      {
+       "t": 15378,
+       "text": "Nguyên nhân thứ hai là môi trường sống, chia hai nhóm: hóa chất ăn vào hoặc tiếp xúc, và các yếu tố khác gây gốc tự do."
+      },
+      {
+       "t": 15409,
+       "text": "Nghiên cứu cho thấy tổn thương ti thể là điều đáng sợ nhất trong Parkinson, và tổn thương này do hóa chất và gốc tự do; bản chất hóa chất cũng là gây ra gốc tự do."
+      },
+      {
+       "t": 15441,
+       "text": "Hóa chất nguy cơ gồm thuốc trừ sâu và hóa chất tẩy rửa ao nuôi cá (dùng để tiêu diệt mầm trứng cá sau mỗi vụ thu hoạch, hút cạn và phơi ao); nếu dùng sai cách có thể gây Parkinson."
+      },
+      {
+       "t": 15471,
+       "text": "Gốc tự do xuất phát từ yếu tố tâm lý, ăn uống và lối sống: căng thẳng quá mức, làm việc cường độ và tốc độ không kiểm soát được, bức xúc kéo dài, tiếp xúc thông tin xấu trên mạng xã hội, áp lực công việc quá cao."
+      },
+      {
+       "t": 15502,
+       "text": "Bác sĩ lấy ví dụ trường hợp anh Dũng: xuất thân làng quê, thành đạt, giữ vị trí quan trọng trong ngành chứng khoán, chịu áp lực lớn, đây là nguyên nhân sinh gốc tự do."
+      },
+      {
+       "t": 15532,
+       "text": "Thế hệ chuyển từ thời đói kém bao cấp sang thời ăn uống nhiều thịt cá sau năm 2000, liên hoan và tiếp khách liên tục, cũng sinh ra rất nhiều gốc tự do; thêm vào đó là mất ngủ, mệt mỏi, căng thẳng và áp lực công việc."
+      },
+      {
+       "t": 15563,
+       "text": "Kết luận: yếu tố môi trường (hóa chất và gốc tự do) cộng với gen mới làm phát sinh bệnh Parkinson; nhiều người trong gia đình mang gen nhưng chỉ một số người mắc bệnh."
+      }
+     ]
+    },
+    {
+     "start": 15601,
+     "end": 16198,
+     "title": "Parkinson: gen, lối sống, vi chất và trục não–ruột",
+     "points": [
+      {
+       "t": 14400,
+       "text": "Người có gia đình mang gen Parkinson cần sống chậm lại, lùi lại phía sau, 'AQ' và 'chí phèo' một chút, biết buông bớt và tránh tạo áp lực trong công việc."
+      },
+      {
+       "t": 14431,
+       "text": "Bác sĩ kể khi làm bác sĩ ngoại khoa chịu áp lực cao, bản thân từng bị run tay chân; cách giải tỏa là có kiến thức để quản trị lĩnh vực của mình, thực hành, hướng dẫn người khác để đúc rút kinh nghiệm, rồi biết điểm dừng."
+      },
+      {
+       "t": 14463,
+       "text": "Muốn thoát khủng hoảng sức khỏe thì phải có kiến thức, không tham, không theo đuổi đam mê quá mức; cứ từ từ, bình lặng vì sức khỏe là quan trọng nhất."
+      },
+      {
+       "t": 14527,
+       "text": "Ngoài gen và môi trường, yếu tố tác động thứ ba là thiếu vi chất; ông Dũng bổ sung vi chất thì cải thiện nhiều vấn đề, chứng tỏ nhiều năm thiếu vi chất đã sinh gốc tự do tấn công cơ thể."
+      },
+      {
+       "t": 14537,
+       "text": "Bản chất bệnh là tổn thương protein alpha-synuclein tạo thành các 'bãi rác'; tổn thương đáng sợ nhất là ở ti thể, do yếu tố môi trường (thuốc trừ sâu, hóa chất độc hại) và thiếu vi chất, cùng gốc tự do từ căng thẳng tâm lý và lối sống."
+      },
+      {
+       "t": 14590,
+       "text": "Đổi lối sống, bổ sung đủ vi chất, hiểu biết để phòng tránh thuốc trừ sâu và hóa chất độc hại sẽ giảm được nguy cơ rất nhiều."
+      },
+      {
+       "t": 14590,
+       "text": "Nếu họ hàng nội ngoại cùng huyết thống có người bị Parkinson thì có thể mình mang gen, nhưng hầu hết người mang gen không bị bệnh; chỉ bị khi phối hợp với yếu tố môi trường, lối sống và thiếu vi chất."
+      },
+      {
+       "t": 14621,
+       "text": "Hầu hết người bị Parkinson có vấn đề đường ruột trước đó 10–20 năm, gồm táo bón và rò rỉ ruột; người mang gen có thêm hai vấn đề này rất dễ bị Parkinson nên cần đặc biệt chú ý."
+      },
+      {
+       "t": 14684,
+       "text": "Đường ruột là 'bộ não thứ hai' vì có khoảng 100 triệu tế bào thần kinh, tương đương tủy sống và chỉ kém não."
+      },
+      {
+       "t": 14716,
+       "text": "Trong ruột có hai đám rối quan trọng: đám rối cơ trơn có nhiệm vụ co bóp, nhu động xuôi chiều để tống phân ra, tổn thương thì gây táo bón; đám rối dưới niêm mạc liên quan đến tiêu hóa và hấp thu thức ăn."
+      },
+      {
+       "t": 14777,
+       "text": "Ruột còn có hạch thần kinh, sợi thần kinh, tế bào cảm giác và tế bào vận động."
+      },
+      {
+       "t": 14810,
+       "text": "Ruột nối lên não bằng dây thần kinh số 10 (thần kinh phế vị), dây thần kinh lớn nhất cơ thể; ruột và não liên lạc với nhau ngày đêm mà ta không hay biết, như câu của Victor Hugo: lời ngọt ngào của người táo bón còn khó nghe hơn lời chửi của người bình thường."
+      },
+      {
+       "t": 14872,
+       "text": "Tổn thương hệ thần kinh ruột dần ảnh hưởng đến não qua 10–20 năm."
+      },
+      {
+       "t": 14890,
+       "text": "Ruột còn là cơ quan miễn dịch lớn nhất, chiếm khoảng 70–80% hệ miễn dịch; khi rò rỉ ruột, protein lạ và thức ăn lạ lọt vào trở thành vật thể lạ, gây tổn thương viêm."
+      },
+      {
+       "t": 14902,
+       "text": "Tổn thương protein alpha-synuclein của tế bào thần kinh ruột lan theo dây phế vị lên não, tạo thành trục não–ruột, là trục gây ra Parkinson."
+      },
+      {
+       "t": 14933,
+       "text": "Người có gia đình từng bị Parkinson cần tránh rò rỉ ruột và táo bón bằng cách bổ sung đủ vi chất và điều chỉnh chất xơ; chất xơ rất quan trọng với vấn đề rò rỉ ruột."
+      },
+      {
+       "t": 14970,
+       "text": "Tổng kết bức tranh: gen di truyền chỉ là nền ẩn phía sau, cộng với hóa chất, lối sống (áp lực, căng thẳng tạo gốc tự do ngầm) và tổn thương đường ruột, vốn rất đáng sợ vì hầu hết bệnh nhân đều có."
+      }
+     ]
+    },
+    {
+     "start": 16201,
+     "end": 16799,
+     "title": "Bổ sung vi chất từ từ, cân đối cho bệnh nhân Parkinson",
+     "points": [
+      {
+       "t": 15601,
+       "text": "Bệnh nhân Parkinson thường có tiền sử táo bón, rò rỉ ruột và các bệnh lý tiêu hóa, nên cần giải quyết các vấn đề đường tiêu hóa; mọi vấn đề trong cơ thể đều liên quan với nhau."
+      },
+      {
+       "t": 15631,
+       "text": "Áp lực công việc căng thẳng, địa vị, tiếp khách, ăn uống... dồn nén lại có thể kích thích các gen bùng phát thành bệnh Parkinson."
+      },
+      {
+       "t": 15661,
+       "text": "Dù đã cố sống chậm và bình thản, người bệnh vẫn đang rất áp lực và sốt ruột, thể hiện qua cách bổ sung vi chất ồ ạt, vội vã."
+      },
+      {
+       "t": 15694,
+       "text": "Ví dụ vitamin D: xét nghiệm chỉ 18, người bệnh liền bổ sung 2000, 3000, 4000, 6000 đến 10.000 để đẩy lên bằng được 74. Khi cơ thể đang mắc bệnh mãn tính, nghiêm trọng nên bổ sung từ từ, nhẹ nhàng, tránh tạo gánh nặng cho gan, cơ thể và tế bào."
+      },
+      {
+       "t": 15725,
+       "text": "Vitamin nhóm B cũng bổ sung ồ ạt và mất cân đối: B12 vọt lên xấp xỉ 4700, cho thấy lượng nhóm B nạp quá nhiều."
+      },
+      {
+       "t": 15788,
+       "text": "Nên bổ sung từ từ: một hai viên vitamin B tổng hợp theo hướng dẫn, chọn loại tốt, dạng hoạt động, để chỉ số tăng dần và hiệu quả hơn, thay vì dồn một bữa no."
+      },
+      {
+       "t": 15821,
+       "text": "Magie đang dùng lộn xộn: oxit, citrat, lactat, bisglycinat, glycinat, malat... mỗi thứ một ít. Cần phân biệt rạch ròi dạng nào ưu tiên cho não và thần kinh, dạng nào cho táo bón, rồi bóc tách từng lớp một cách cẩn thận."
+      },
+      {
+       "t": 15852,
+       "text": "Người bệnh Parkinson suy giảm nhận thức và hoạt động trí não nên rất cần người thân hỗ trợ; con gái ở nước ngoài nên dành thời gian nghiên cứu kỹ để mua sản phẩm tốt cho bố."
+      },
+      {
+       "t": 15854,
+       "text": "Các sản phẩm hiện dùng chưa thực sự tốt; chưa thấy sản phẩm nào đi trực tiếp vào não để giải quyết tổn thương dopamine."
+      },
+      {
+       "t": 15882,
+       "text": "Liều magie bị đẩy cao (magie oxit 400-500mg, tổng magie có lúc lên tới 550mg). Bệnh đã kéo dài 13 năm nên đừng vội đòi kết quả trong một năm, hãy từ từ."
+      },
+      {
+       "t": 15914,
+       "text": "Omega 3 đang dùng khoảng 800mg DHA và 2000mg EPA, là liều quá nhiều; mỗi nhóm bệnh có bổ sung đặc thù riêng nhưng không nên dùng số lượng lớn như vậy."
+      },
+      {
+       "t": 15945,
+       "text": "Vitamin D, các vitamin khác, canxi, magie đều bổ sung nhiều, thiếu cân đối, mỗi thứ một ít; điều này phản ánh tính sốt ruột, nóng vội, quyết đoán do công việc thương trường, nhưng cần chuyển cơ thể sang trạng thái khác."
+      },
+      {
+       "t": 15977,
+       "text": "Bệnh tật không phải đường cùng. Bác sĩ không nghĩ đến chiều dài cuộc sống mà là chiều rộng: sống khoa học, hiệu quả, vui vẻ, hạnh phúc trên nền sức khỏe toàn diện, không cố kiệt sức để sống dài hơn hay lao ra khỏi bệnh; hãy để bệnh tật từ từ đi ra khỏi vũng lầy."
+      },
+      {
+       "t": 16009,
+       "text": "Cần xem kỹ lại các số bổ sung vi chất, cùng gia đình điều chỉnh chế độ ăn: chất xơ, nước uống, khoáng chất, vitamin, đạm, đường... và xây dựng bữa ăn phù hợp cá nhân; bác sĩ chỉ gợi ý chung, người bệnh cùng người thân tự xây dựng."
+      },
+      {
+       "t": 16039,
+       "text": "Sức khỏe không chỉ dựa vào viên vi chất hay thuốc mà phải điều chỉnh lối sống, ăn uống; cách tốt nhất là làm từ từ, nhìn lại mọi vấn đề, đừng vội."
+      },
+      {
+       "t": 16070,
+       "text": "Sản phẩm mua theo thương hiệu, con cái cho là tốt nhất chưa chắc hiệu quả; vẫn còn nhiều vấn đề bên trong chưa được bóc tách."
+      },
+      {
+       "t": 16081,
+       "text": "Với bốn loại magie, cần xác định rõ mỗi loại dùng để làm gì, bổ sung nhịp nhàng, thăm dò từ từ rồi mới thay đổi dần."
+      },
+      {
+       "t": 16102,
+       "text": "Canxi cũng vậy: người đang có vấn đề đường ruột hoặc táo bón dùng canxi carbonat không ổn, dùng lithothamnium cũng chưa chắc ổn. Canxi carbonat tốt với người khác nhưng không tốt cho cơ thể người này; phải mua bằng kiến thức chứ không mua theo thương hiệu."
+      },
+      {
+       "t": 16171,
+       "text": "Xem 142 số phát sóng dài rất vất vả với người bệnh Parkinson, nên cần con cái và người thân hỗ trợ để cùng vượt qua bệnh tật."
+      },
+      {
+       "t": 16193,
+       "text": "Mỡ máu của người bệnh bắt đầu có dấu hiệu tăng, có thể do omega 3 bị đẩy lên quá cao."
+      },
+      {
+       "t": 16200,
+       "text": "Danh sách vi chất người bệnh gửi đã được rút gọn nhiều mà vẫn tràn ngập, nếu đọc hết sẽ choáng; vì vậy đừng vội vã, hãy từ từ."
+      }
+     ]
+    },
+    {
+     "start": 16801,
+     "end": 17398,
+     "title": "Parkinson, phòng bệnh bằng hiểu biết; mở đầu chất xơ và chữ Phan Tả Diệp",
+     "points": [
+      {
+       "t": 14400,
+       "text": "Bệnh Parkinson có chìa khóa là lỗi quá trình tổng hợp alpha-synuclein; nguyên nhân đầu tiên là gen di truyền, nhưng hầu hết người mang gen không bị bệnh, bệnh được thúc đẩy bởi lối sống, môi trường và thiếu vi chất."
+      },
+      {
+       "t": 14433,
+       "text": "Để phòng bệnh từ xa cần điều chỉnh lối sống, chế độ ăn, bổ sung đủ vi chất, và nếu mắc bệnh thì phải phát hiện sớm để điều trị trong 'cửa sổ vàng'. Ví dụ bệnh nhân bị từ 2013 nhưng cho là do đi đánh gôn, đến 2017 mới phát hiện."
+      },
+      {
+       "t": 14465,
+       "text": "Không ai chẩn đoán cho mình chính xác và hiểu cơ thể mình bằng chính bản thân mình; cần có kiến thức để trao đổi cùng bác sĩ tìm phương án tốt nhất, chứ đừng đổ hết vấn đề sức khỏe cho bác sĩ."
+      },
+      {
+       "t": 14496,
+       "text": "Bác sĩ nhận định anh Dũng đang ở giai đoạn khá nặng nhưng đã thấy ánh sáng cuối đường hầm nhờ bổ sung vi chất và cải thiện nhiều; cùng trí tuệ và sự hỗ trợ của người thân, tình trạng sẽ giảm bớt thêm."
+      },
+      {
+       "t": 14527,
+       "text": "Ở giai đoạn muộn (13–14 năm) không thể đòi hỏi khỏi hẳn và như người bình thường; chỉ khi phát hiện trong 1–2 năm đầu và biết cách điều chỉnh thì mới thoát được. Với bệnh muộn thì giải thoát cơ thể từng bước và hòa nhập cuộc sống mới."
+      },
+      {
+       "t": 14547,
+       "text": "Bệnh tật chủ yếu do bản thân mình gây ra, nên cần dùng hiểu biết để phòng bệnh, và nếu mắc thì dùng hiểu biết để thoát khỏi bệnh. Bác sĩ cảm ơn anh Dũng đã gửi hồ sơ kỹ càng dù bị Parkinson, một nỗ lực đáng ghi nhận."
+      },
+      {
+       "t": 14597,
+       "text": "Phần chính: vào cuối tháng 11, khi trời lạnh đầu đông, mọi người nghĩ đến giữ ấm và bồi bổ cơ thể, nhưng chất xơ là nền tảng cốt lõi bị đánh giá thấp."
+      },
+      {
+       "t": 14657,
+       "text": "Khoa học hiện đại nâng tầm chất xơ từ công cụ cơ học hỗ trợ tiêu hóa, chống táo bón thành 'kiến trúc sư trưởng' điều hành hệ sinh thái bên trong cơ thể. Hệ tiêu hóa được ví như bộ não thứ hai với mạng lưới thần kinh chằng chịt, đồng thời là pháo đài miễn dịch lớn nhất quyết định sức đề kháng."
+      },
+      {
+       "t": 14688,
+       "text": "Chủ đề sẽ được giải thích dưới góc nhìn y sinh học phân tử: bản chất của chất xơ, và cơ chế từ hóa sinh học đến sinh lý học trong từng tế bào, từng khúc ruột tạo nên sức mạnh của chất xơ."
+      },
+      {
+       "t": 14719,
+       "text": "Chất xơ quen thuộc nhất là xenlulo, có trong rau, các loại hạt, măng...; câu chuyện này gắn với táo bón. Bác sĩ chúc mừng anh Dũng đã thoát tình trạng phải dùng lá Phan Tả Diệp kéo dài."
+      },
+      {
+       "t": 14782,
+       "text": "Phan Tả Diệp là sản phẩm Đông y dùng điều trị táo bón và nhiều người dùng. Bác sĩ dành thời gian nói về nó vì nhiều người hiểu nhầm, hiểu không đến nơi đến chốn, và bắt đầu bằng cách chiết tự chữ Hán."
+      },
+      {
+       "t": 14815,
+       "text": "Chữ 'Phan' có phần trên là bộ Biện và phần dưới là chữ Điền (ruộng). Trong chữ Hán cổ (tượng hình), bộ Biện giống bàn tay giơ lên hoặc bàn chân động vật hoang dã có móng vuốt, ngón, mang nghĩa hái, bẻ, lượm; kết hợp với Điền nghĩa là đi hái cây cỏ trên thửa ruộng."
+      },
+      {
+       "t": 14907,
+       "text": "Chữ này đúng ra đọc là 'phiên', người Việt đọc trại thành 'phan'. Trong Hán cổ, chữ Điền còn có thể hiểu là bãi đất hoang, khu vực hoang vu không người qua lại, không chỉ là ruộng đơn thuần."
+      },
+      {
+       "t": 14940,
+       "text": "Trong thời Trung Nguyên, văn hóa Hoa Hạ coi người Hoa Hạ là trung tâm trời đất, còn những gì không thuộc Hoa Hạ bị coi là người ngoại lai, chủng tộc bên ngoài, tộc người hoang dã; chữ này thể hiện ý nghĩa một bộ tộc bên ngoài như vậy."
+      }
+     ]
+    },
+    {
+     "start": 17400,
+     "end": 17999,
+     "title": "Phan tả diệp (senna): nguồn gốc tên gọi và cơ chế sennoside",
+     "points": [
+      {
+       "t": 4850,
+       "text": "Chữ 'phiên/phan' (fan) trong 'phan tả diệp' mang nghĩa bên ngoài, người ngoại quốc, người xa lạ; ghép với chữ 'nhân' thành 'phiên nhân' là người ngoài. Nó cho thấy loại lá này du nhập từ bên ngoài chứ không có nguồn gốc từ Đông y."
+      },
+      {
+       "t": 4862,
+       "text": "Chữ 'tả' gồm bộ thủy (nước) và chữ tả nghĩa là sổ ra, tháo ra, nên 'tả' là sổ ra nước. 'Diệp' nghĩa là lá. Vậy phan tả diệp là lá ngoại nhập có tính chất xổ ra nước."
+      },
+      {
+       "t": 4892,
+       "text": "Nguồn gốc phan tả diệp phổ biến nhất ở châu Phi, sau đó là Nam Á (Ấn Độ, Pakistan...), không phải của người Đông Á (Việt, Trung, Hàn, Nhật). Sau khi người ta uống thấy có tác dụng nhuận tràng nên dùng lá này điều trị táo bón."
+      },
+      {
+       "t": 4957,
+       "text": "Hoạt chất của phan tả diệp là sennoside (sennoit), công thức phân tử C42H38O20, rất cồng kềnh. Cấu trúc gồm hai nửa giống hệt nhau, mỗi nửa có ba vòng sáu cạnh và một phân tử beta-D-glucose gắn vào."
+      },
+      {
+       "t": 5021,
+       "text": "Kích thước phân tử rất lớn nên sennoside không chui được vào tế bào. Ba vòng carbon sáu cạnh kết hợp với nhau làm cấu trúc rất bền."
+      },
+      {
+       "t": 5084,
+       "text": "Trong nhân có nhóm ceton, nhóm hydroxyl và nhóm axit COOH. Ba nhóm này chuyển dịch electron trong các vòng nên rất dễ kích thích thần kinh đường ruột nếu uống vào trần trụi, gây cồn cào ruột gan, nôn, đau bụng."
+      },
+      {
+       "t": 5113,
+       "text": "Vì vậy sennoside cần 'chiếc áo' bảo vệ, chính là phân tử glucose (C6H12O6). Glucose có nhiều nhóm OH, phân cực mạnh, dễ tan trong nước, thân thiện với niêm mạc tiêu hóa, nên phần lõi không kích thích niêm mạc ở miệng, thực quản, dạ dày, ruột non."
+      },
+      {
+       "t": 5175,
+       "text": "Dù glucose bình thường dễ ngấm qua niêm mạc vào máu, ở đây nó gắn vào cấu trúc quá cồng kềnh nên cả phân tử không thể hấp thu vào mạch máu."
+      },
+      {
+       "t": 5205,
+       "text": "Chữ D trong beta-D-glucose chỉ đồng phân quay phải; đường glucose ta ăn hầu hết là dạng D. Đồng phân quay trái (L) trong tự nhiên rất ít, uống vào không ngấm và không có tác dụng."
+      },
+      {
+       "t": 5237,
+       "text": "Chữ beta/alpha: lấy O làm chuẩn, nếu nhóm OH đầu tiên nằm trái mặt phẳng với CH2OH thì là beta, cùng mặt phẳng thì là alpha. Đường trong kẹo bánh, nước đường, nước ngọt là beta-D-glucose."
+      },
+      {
+       "t": 5298,
+       "text": "Khi uống, sennoside được bảo vệ nên đi qua dạ dày và ruột non không vấn đề. Xuống đại tràng mới có enzym cắt đường glucose và cắt cấu trúc phân tử."
+      },
+      {
+       "t": 5330,
+       "text": "Sau khi bị cắt, chỉ còn phần lõi ba vòng sáu cạnh với nhóm ceton, OH, axit bị 'trần truồng', kích thích mạnh vào niêm mạc ruột (đại tràng)."
+      },
+      {
+       "t": 5361,
+       "text": "Ruột là bộ não thứ hai của cơ thể, có khoảng 100 triệu tế bào thần kinh, với hai đám rối chính. Đám rối thứ nhất là đám rối cơ (đám rối Auerbach) có nhiệm vụ co giãn cơ để đẩy phân xuống dưới."
+      },
+      {
+       "t": 5393,
+       "text": "Đám rối thứ hai là đám rối dưới niêm mạc, có nhiệm vụ hấp thụ."
+      }
+     ]
+    },
+    {
+     "start": 18000,
+     "end": 18599,
+     "title": "Cơ chế và tác hại của lá Phan Tả Diệp khi dùng kéo dài",
+     "points": [
+      {
+       "t": 0,
+       "text": "Thành ruột có đám rối dưới niêm mạc (hấp thụ dưỡng chất vào tế bào) và đám rối cơ, cùng nhiều hạch và sợi thần kinh. Các hoạt chất có vòng sáu cạnh với nhóm ceton, hydroxyl, axit tác động lên các đám rối này."
+      },
+      {
+       "t": 31,
+       "text": "Ở đám rối dưới niêm mạc, hoạt chất ức chế bơm natri và bơm kali (Na+/K+ ATPase), đồng thời kích thích bơm clo. Hậu quả là nước và điện giải (natri, kali, clo) bị hút từ tế bào vào lòng ruột."
+      },
+      {
+       "t": 94,
+       "text": "Khi tác động sâu hơn vào đám rối cơ, nhu động ruột tăng. Phân vốn đang tích nước và điện giải nên mềm ra và bị tống ra ngoài. Đây là cơ chế nhuận tràng của lá Phan Tả Diệp."
+      },
+      {
+       "t": 125,
+       "text": "Liều thường dùng là hãm nước như hãm trà, 2–6 g mỗi lần, tương đương khoảng 20–60 lá tùy người. Lá này không thuộc y học phương Đông mà du nhập từ châu Phi và Đông Á."
+      },
+      {
+       "t": 187,
+       "text": "Nhiều người dùng lá Phan Tả Diệp rất sợ và bị ám ảnh. Lý do là thuốc hút nước và điện giải từ tế bào vào ruột. Mỗi lần tiêu chảy hay rối loạn tiêu hóa, người bệnh rất mệt vì mất nước và điện giải, nên phải bù nước và điện giải."
+      },
+      {
+       "t": 218,
+       "text": "Phan Tả Diệp chỉ có tác dụng nhuận tràng cấp tính, không dùng lâu dài được. Tác dụng kéo dài khoảng 6 giờ. Thuốc không gây đi ngoài ngay: dạ dày và ruột non không sao, khi xuống đại tràng thuốc mới hút nước và điện giải vào lòng đại tràng để hòa loãng phân."
+      },
+      {
+       "t": 280,
+       "text": "Tế bào mất nước và điện giải sẽ mệt mỏi. Tín hiệu đi qua dây thần kinh phế vị lên não, gây cảm giác rất mệt, khó chịu, nhất là khi uống kéo dài ngày."
+      },
+      {
+       "t": 312,
+       "text": "Trong 6 giờ tác dụng, người dùng ợ hơi, khó chịu, đi ngoài khoảng 10 lần nhưng không ra phân, phải ôm nhà vệ sinh. Thuốc kích thích đám rối cơ nên gây những cơn đau quặn bụng. Nếu uống ban đêm sẽ mất ngủ."
+      },
+      {
+       "t": 375,
+       "text": "Tác động lâu dài mới là vấn đề chính: tế bào đại tràng mất nước, mất điện giải lâu ngày sẽ sinh bệnh, thường gặp nhất là polyp đại tràng và u tuyến đại tràng."
+      },
+      {
+       "t": 406,
+       "text": "Dùng lâu còn gây đại tràng đen (nhiễm sắc tố đen ở niêm mạc khi soi đại tràng). Hậu quả về sau là polyp và ung thư."
+      },
+      {
+       "t": 436,
+       "text": "Mất nước gây viêm mạn tính, dẫn tới rò rỉ ruột và hội chứng ruột kích thích."
+      },
+      {
+       "t": 455,
+       "text": "Dùng kéo dài gây nhờn thuốc, phải tăng liều dần. Uống nhiều hơn lại mất nước và điện giải nhiều hơn, tạo thành vòng xoắn."
+      },
+      {
+       "t": 467,
+       "text": "Sau khi nhờn thuốc, nếu ngừng sẽ rơi vào trạng thái giống nghiện và cai nghiện: mệt mỏi, căng thẳng, đau bụng, giống như nghiện các chất khác."
+      },
+      {
+       "t": 488,
+       "text": "Vì vậy, với táo bón chỉ nên dùng Phan Tả Diệp để tẩy ruột cấp tính trong vài ngày. Không nên dùng kéo dài, trừ khi không còn giải pháp nào khác."
+      },
+      {
+       "t": 498,
+       "text": "Nhiều người dùng sai, dùng quá lâu gây mất nước đại tràng. Táo bón vì thế từ cấp tính dần thành mãn tính."
+      },
+      {
+       "t": 528,
+       "text": "Cảnh báo: đừng nghĩ đông y thì không có hại. Dùng kéo dài thì lợi bất cập hại và ảnh hưởng nhiều tới sức khỏe. Với táo bón thì nên chọn các biện pháp khác, còn Phan Tả Diệp chỉ dùng khi cần tẩy ruột."
+      }
+     ]
+    },
+    {
+     "start": 18601,
+     "end": 19199,
+     "title": "Gluco, xenlulo và các loại chất xơ; tác hại lá Phan Tả Diệp",
+     "points": [
+      {
+       "t": 5010,
+       "text": "Anh Dũng bị Parkinson và táo bón đã khắc phục được táo bón nhờ bổ sung vi chất, không còn phải dùng lá Phan Tả Diệp nữa; bác sĩ cho đó là điều rất may mắn và mong người xem tránh việc uống lá này liên tục."
+      },
+      {
+       "t": 5010,
+       "text": "Mẹo nhớ tên thuốc Đông y: chữ 'Phan' (phiên) nghĩa là du nhập từ bên ngoài; chữ 'Hồ' (gồm chữ Cổ và Nguyệt) cũng chỉ vật từ bên ngoài, từ tộc người du mục phương Bắc họ Hồ, ví dụ Hồ Tiêu, Hồ Hoàng Liên."
+      },
+      {
+       "t": 5464,
+       "text": "Cảnh báo người táo bón dùng lá Phan Tả Diệp: không nên dùng kéo dài vì có thể gây ngộ độc, táo bón mãn tính, mất nước đại tràng, polyp, u tuyến, ung thư, viêm loét, rò rỉ ruột, rơi vào vòng xoắn bệnh lý; với người Parkinson còn có xu hướng thúc đẩy Parkinson nặng lên."
+      },
+      {
+       "t": 5526,
+       "text": "Xenlulo là chất xơ cơ bản nhất học từ phổ thông, có nguồn gốc từ thành phần đường (gluco)."
+      },
+      {
+       "t": 5558,
+       "text": "Có ba dạng đường gluco: alpha-D-gluco (mạch vòng, OH ở carbon đầu quay xuống), beta-D-gluco (OH quay lên) và dạng mạch thẳng; trong tự nhiên alpha chiếm khoảng 36%, beta khoảng 64%, mạch thẳng dưới 0,1% và chỉ là trung gian để chuyển qua lại giữa alpha và beta."
+      },
+      {
+       "t": 5619,
+       "text": "Alpha-D-gluco kém bền, dễ bị phá hủy; beta-gluco bền hơn nhiều."
+      },
+      {
+       "t": 5649,
+       "text": "Alpha gluco có vai trò dự trữ dưới dạng glycogen (tinh bột của gan và cơ) để huy động khi hoạt động gắng sức; tạo ATP qua chu trình Krebs chỉ là phụ, trong khi beta gluco chủ yếu tạo ATP và duy trì đường huyết ổn định."
+      },
+      {
+       "t": 5743,
+       "text": "Tinh bột là các phân tử alpha gluco liên kết 1,4 với nhau; vì kém bền nên dễ bị cắt thành đường, ví dụ nhai kỹ tinh bột thấy vị ngọt do thủy phân thành đường."
+      },
+      {
+       "t": 5775,
+       "text": "Xenlulo là các phân tử beta-D-gluco liên kết 1,4; vì bền nên con người không có enzym để thủy phân, và đây chính là chất xơ ăn vào."
+      },
+      {
+       "t": 5805,
+       "text": "Không loài động vật nào có enzym phân hủy xenlulo, kể cả trâu bò; phải nhờ vi khuẩn có lợi: ở người nằm ở đại tràng, ở bò nằm dọc đường tiêu hóa (dạ dày) và nhiều nhất ở manh tràng, còn manh tràng người đã thoái triển nhỏ."
+      },
+      {
+       "t": 5869,
+       "text": "Chất xơ gồm nhiều loại chứ không chỉ xenlulo: hemixenlulo (gần cùng nhóm xenlulo, vách tế bào thực vật, có hai loại tan và không tan)."
+      },
+      {
+       "t": 5898,
+       "text": "Pectin là chất nhầy, keo nhầy thực vật, như ở rau đay, rau mồng tơi."
+      },
+      {
+       "t": 5932,
+       "text": "Lignin là thành phần mạch gỗ, rất cứng, con người không tiêu hóa được; xenlulo và hemixenlulo là vách tế bào thực vật."
+      },
+      {
+       "t": 5959,
+       "text": "Inulin là chất xơ hòa tan; xenlulo thì không tan."
+      },
+      {
+       "t": 5989,
+       "text": "Xenlulo hầu như không bị vi khuẩn phân hủy, số vi khuẩn phân hủy được xenlulo rất ít, không đáng kể."
+      }
+     ]
+    },
+    {
+     "start": 19202,
+     "end": 19799,
+     "title": "Vai trò chất xơ: axetat, propionat, butyrat và táo bón",
+     "points": [
+      {
+       "t": 5202,
+       "text": "Một số chất xơ (như xenlulo) vi khuẩn phân hủy được; khi xuống đại tràng chúng là thức ăn của vi khuẩn có lợi. Nếu ăn không đủ chất xơ, vi khuẩn có lợi chết đói, vi khuẩn có hại trỗi lên, gây táo bón, rò rỉ ruột, hội chứng ruột kích thích và nhiều bệnh khác như Parkinson."
+      },
+      {
+       "t": 5233,
+       "text": "Khi vi khuẩn có lợi ăn chất xơ (không phải xenlulo/gỗ mà là các thành phần khác dễ ăn hơn), chúng tạo ra các axit béo chuỗi ngắn. Chất đầu tiên là axetat (CH3COO-, dạng axit là axit axetic; gắn gốc R như CH3 hay C2H5 thì thành metyl axetat, etyl axetat); bác sĩ khuyên gọi chung là axetat cho đỡ rắc rối."
+      },
+      {
+       "t": 5276,
+       "text": "Axetat là chuỗi rất ngắn, nhỏ, đi lên não và là nguồn năng lượng nuôi tế bào não rất tốt."
+      },
+      {
+       "t": 5287,
+       "text": "Nghiên cứu thấy học sinh ăn đủ chất xơ, chế độ chất xơ cân đối thì học hành thông minh hơn; giải thích là nhờ axetat mang năng lượng lên não."
+      },
+      {
+       "t": 5322,
+       "text": "Chất thứ hai là propionat (C2H5COO-, dạng axit là axit propionic). Nó đi vào gan, điều hòa tổng hợp mỡ máu: giảm mỡ máu xấu LDL, tăng mỡ máu tốt HDL và giảm cholesterol."
+      },
+      {
+       "t": 5368,
+       "text": "Chất thứ ba là butyrat (C3H7COO-, axit butyric) nuôi trực tiếp tế bào niêm mạc đường ruột; khoảng 70% (năng lượng) niêm mạc ruột để khỏe mạnh phụ thuộc vào butyrat, đây là thức ăn của tế bào ruột."
+      },
+      {
+       "t": 5390,
+       "text": "Thiếu chất xơ thì tế bào ruột đói, dẫn đến viêm đại tràng, loét, táo bón, hội chứng ruột kích thích."
+      },
+      {
+       "t": 5408,
+       "text": "Tóm lại: axetat nuôi não, propionat điều hòa mỡ máu, butyrat bảo vệ đường ruột. Ruột khỏe thì không bị hội chứng ruột kích thích, rò rỉ ruột, và các trục ruột-não, thần kinh-ruột cũng ổn; bổ sung chất xơ tốt sẽ giúp giảm dần bệnh tật, ví dụ với trường hợp người bệnh Parkinson được nhắc tới trong chương trình."
+      },
+      {
+       "t": 5470,
+       "text": "Trong lịch sử con người ăn rất nhiều chất xơ, nhưng đến thế kỷ 20 chất xơ bị loại khỏi chế độ ăn do chuộng thức ăn tinh; chỉ khi bị táo bón người ta mới thấy khổ."
+      },
+      {
+       "t": 5542,
+       "text": "Người bình thường đi ngoài như nghỉ phép, thư giãn; người táo bón thì như làm thêm giờ, cảm thấy rất nặng nề và chất lượng cuộc sống giảm."
+      },
+      {
+       "t": 5604,
+       "text": "Chất xơ không tan hút nước, tăng thể tích phân nên dễ nhuận tràng hơn."
+      },
+      {
+       "t": 5624,
+       "text": "Chất xơ tan được vi khuẩn lên men tạo axetat (làm não thông minh), propionat (hạ mỡ máu) và butyrat (bảo vệ niêm mạc ruột, cho ruột có thức ăn để khỏe). Vì vậy ngày nay người ta quay lại coi trọng chất xơ."
+      },
+      {
+       "t": 5835,
+       "text": "Người táo bón thường bị ám ảnh bởi rau mồng tơi, rau đay, rau khoai lang, sữa chua, quả quất... để nhuận tràng, nhưng càng ám thị càng không đi được vì không hiểu bản chất; phải hiểu bản chất và duy trì đường ruột khỏe, hết táo bón mới tránh được bệnh tật."
+      },
+      {
+       "t": 5867,
+       "text": "Một số nhà khoa học kể đi châu Phi thấy bãi phân rất to, không mùi, bệnh tiêu hóa và các bệnh khác của người dân ít hơn nhiều."
+      },
+      {
+       "t": 5898,
+       "text": "Hiện nay nhiều người ép trái cây lấy nước uống thay vì ăn cả trái, đi ngược cơ chế sinh lý; cần bằng mọi cách bổ sung đủ chất xơ."
+      },
+      {
+       "t": 5930,
+       "text": "Gen di truyền chỉ là yếu tố ẩn; nếu để táo bón, rò rỉ ruột và gốc tự do tấn công thì bệnh như Parkinson bùng phát ngay, nên phải giải quyết các vấn đề này."
+      },
+      {
+       "t": 5962,
+       "text": "Kết luận: từ xenlulo mở ra các loại chất xơ khác; nên tránh ăn quá tinh, chọn cách ăn thô để bổ sung đủ chất xơ thì cơ thể mới khỏe mạnh."
+      }
+     ]
+    },
+    {
+     "start": 19801,
+     "end": 20399,
+     "title": "Cách bổ sung chất xơ đúng loại, đủ liều qua ăn uống",
+     "points": [
+      {
+       "t": 19801,
+       "text": "Bữa cơm gia đình là bối cảnh lý tưởng để bổ sung chất xơ; cần bổ sung đúng loại, đúng liều lượng, theo tỷ lệ của 'đĩa thức ăn hạnh phúc' (rau, củ, quả, đạm, chất béo)."
+      },
+      {
+       "t": 19896,
+       "text": "Có hai thái cực nguy hiểm: loại bỏ chất xơ (nhất là người trẻ lười nhai, ăn đồ chế biến tinh sẵn) và bổ sung quá nhiều chất xơ một cách thiếu cơ sở khoa học."
+      },
+      {
+       "t": 19927,
+       "text": "Cả hai thái cực đều có thể gây viêm đường ruột, rò rỉ ruột, hội chứng ruột kích thích, táo bón; chỉ tốt khi bổ sung đủ chất xơ."
+      },
+      {
+       "t": 19959,
+       "text": "Cách bổ sung lý tưởng nhất là qua chế độ ăn cân đối, không phải chọn uống các loại chất xơ riêng lẻ; ăn uống là con đường quan trọng số một."
+      },
+      {
+       "t": 19989,
+       "text": "Thực phẩm giàu chất xơ nhất là các loại hạt: hạt chia (rất giàu), hạt điều, hạnh nhân, mắc ca, óc chó… được coi là 'vua' chất xơ."
+      },
+      {
+       "t": 20021,
+       "text": "Nhóm giàu chất xơ thứ hai là nhóm chứa tinh bột, đứng trước rau; trong đó đứng đầu là họ đậu (đậu trắng, xanh, đỏ, đen, cô ve, Hà Lan), nhiều chất xơ hơn cả ngũ cốc nguyên hạt."
+      },
+      {
+       "t": 20054,
+       "text": "Thứ hai trong nhóm tinh bột là ngũ cốc nguyên hạt (ngô, yến mạch, lúa mạch, lúa mì, gạo lứt); thứ ba là các loại củ (khoai lang, khoai tây, sắn, củ dong). Gạo xát kỹ có hàm lượng chất xơ cực thấp, không đáng kể."
+      },
+      {
+       "t": 20116,
+       "text": "Cần cẩn thận lectin trong ngũ cốc nguyên hạt: nên loại bỏ lectin và tránh các thành phần lectin."
+      },
+      {
+       "t": 20135,
+       "text": "Rau có hàm lượng chất xơ thấp hơn hẳn vì chứa nhiều nước. Trong nhóm rau, nấm nhiều chất xơ nhất và có dưỡng chất tốt; các rau khác, măng… chứa chất xơ không tan."
+      },
+      {
+       "t": 20177,
+       "text": "Nhiều người không biết hạt giàu chất xơ, đậu nhiều hơn ngũ cốc nguyên hạt, củ ít hơn, và nấm là rau giàu chất xơ nhất. Thứ tự phân bố: hạt > đậu > ngũ cốc nguyên hạt > củ > nấm > hoa quả > rau."
+      },
+      {
+       "t": 20209,
+       "text": "Khuyến cáo người lớn bổ sung 20–35 g chất xơ mỗi ngày; với người Việt Nam nên khoảng 25 g, có thể đến 30 g."
+      },
+      {
+       "t": 20260,
+       "text": "Công thức ước lượng để đạt khoảng 30 g chất xơ/ngày: khoảng 150 g ngũ cốc nguyên hạt/đậu/củ, khoảng 500 g rau xanh, khoảng 300 g hoa quả và khoảng 10 g hạt."
+      },
+      {
+       "t": 20300,
+       "text": "Nếu không ăn đủ lượng rau xanh thì phải tăng lượng hạt; ưu tiên chọn thực phẩm nhiều chất xơ, tính áng chừng, càng sát càng tốt."
+      },
+      {
+       "t": 20331,
+       "text": "Chỉ khi không thể ăn đủ qua chế độ ăn mới tính đến bổ sung bằng thực phẩm bảo vệ sức khỏe (phần C); thị trường thế giới đang tràn ngập sản phẩm chất xơ."
+      },
+      {
+       "t": 20361,
+       "text": "Trước khi bổ sung cần hiểu phân loại chất xơ gồm hai nhóm chính; nhóm chất xơ không tan gồm xenlulo, hemixenlulo và thành phần của gỗ (lignin); pectin thuộc nhóm tan."
+      }
+     ]
+    },
+    {
+     "start": 20400,
+     "end": 20996,
+     "title": "Chất xơ tan và không tan: vai trò, cách chọn và bổ sung",
+     "points": [
+      {
+       "t": 2400,
+       "text": "Lignin chính là thành phần mạch gỗ; Chitin có trong thành phần của nấm; xenlulo có trong rau già, măng, thân và lá rau già; hemixenlulo thuộc nhóm có xu hướng non/trẻ hơn."
+      },
+      {
+       "t": 2431,
+       "text": "Chất xơ không tan có đặc điểm không phân hủy được, ăn vào bao nhiêu thì thải ra từng đó, rất ít vi khuẩn phân hủy được nó."
+      },
+      {
+       "t": 2431,
+       "text": "Nhiệm vụ của chất xơ không tan là hút nước và tăng thể tích phân (nhuận tràng), giúp tống phân ra nhiều hơn; chỉ khi thể tích trong đại tràng đủ phân thì đại tràng mới tống được ra ngoài."
+      },
+      {
+       "t": 2462,
+       "text": "Chất xơ hòa tan là loại vi khuẩn ăn được và tạo ra acetat, propionat, butyrat, là các chất rất quan trọng với cơ thể."
+      },
+      {
+       "t": 2492,
+       "text": "Các loại chất xơ hòa tan gồm: pectin (chất nhầy trong rau mồng tơi, rau đay), beta glucan, inulin cùng FOS, và các chất nhầy hoặc nhựa của một số loại cây khác."
+      },
+      {
+       "t": 2522,
+       "text": "Vai trò của ba chất sinh ra: acetat (CH3COO) đi lên nuôi não; propionat (C2H5COO) điều hòa đường và mỡ máu; butyrat (C3H7COO) nuôi tế bào niêm mạc ruột để đường ruột khỏe."
+      },
+      {
+       "t": 2553,
+       "text": "Người táo bón thông thường thì cân đối các thành phần chất xơ để uống, nhưng người có đại tràng quá dài, giãn, nhu động kém mà ăn chất xơ không tan thì càng làm táo bón nặng thêm, nên phải dùng chất xơ hòa tan."
+      },
+      {
+       "t": 2585,
+       "text": "Người có đường ruột rất kém, tế bào thần kinh bị phá hủy nhiều (như ví dụ anh Dũng) nên ăn chất xơ hòa tan, loại có xu hướng tạo ra năng lượng."
+      },
+      {
+       "t": 2615,
+       "text": "Chất xơ hòa tan cũng cần cho người bị rò rỉ ruột, viêm đại tràng, tổn thương đại tràng giảm nhu động, và người có vấn đề vùng sàn chậu như sa trực tràng gây giảm nhu động đại trực tràng."
+      },
+      {
+       "t": 2647,
+       "text": "Chỉ khi chế độ ăn không đủ chất xơ thì mới mua bổ sung; khuyến cáo vẫn là thực hành chế độ ăn phù hợp."
+      },
+      {
+       "t": 2657,
+       "text": "Khi mua chất xơ bổ sung, người già, trẻ em và người mắc bệnh nặng nên chọn nhóm một (cao cấp); người khỏe mạnh bình thường có thể chọn nhóm hai, phù hợp túi tiền hơn."
+      },
+      {
+       "t": 2677,
+       "text": "Khi bổ sung chất xơ bắt buộc phải uống đủ nước: nam trên 2 lít, nữ trên 1,7 lít mỗi ngày; uống ít nước trong khi bổ sung chất xơ là thảm họa."
+      },
+      {
+       "t": 2707,
+       "text": "Các số sau sẽ đi sâu từng loại hạt, từng loại thực phẩm để xây dựng đĩa thức ăn hạnh phúc cho từng người, cân đối bảy khối chất dinh dưỡng, trong đó khối chất xơ cực kỳ quan trọng."
+      },
+      {
+       "t": 2720,
+       "text": "Đừng nghĩ ăn chất xơ là đi ngoài ra hết; chất xơ có rất nhiều lợi ích, và nhiều người mắc bệnh nguy hiểm cần bổ sung chất xơ nhưng bị bỏ quên, khiến chế độ ăn mất cân đối về chất xơ; cần biết thực phẩm nào chứa nhiều chất xơ và loại chất xơ gì để ăn cho phù hợp."
+      },
+      {
+       "t": 2928,
+       "text": "Khuyến cáo: nội dung chương trình chỉ mang tính tham khảo, giáo dục, không thay thế chẩn đoán, tư vấn, điều trị y tế; cần hỏi bác sĩ điều trị trước khi thay đổi dinh dưỡng, lối sống hoặc bổ sung vi chất."
+      }
+     ]
+    },
+    {
+     "start": 21004,
+     "end": 21017,
+     "title": "Đoạn không có nội dung lời nói (chỉ nhạc và chuông)",
+     "points": [
+      {
+       "t": 15004,
+       "text": "Đoạn từ 5:50:04 đến 5:50:17 chỉ có âm nhạc và tiếng chuông trong phụ đề, bác sĩ không nêu nội dung y khoa nào (không có luận điểm, cơ chế, số liệu, liều dùng hay lời khuyên)."
+      }
+     ]
+    }
+   ],
+   "t": "Số 142: Giải mã sức khoẻ toàn diện – Tại sao chất xơ là chìa khoá vàng vực dậy cả tế bào cơ thể?",
+   "o": 3,
+   "model": "claude-sonnet-5-5",
+   "at": "2026-12-19T09:14:48Z",
+   "dur": 21019
   }
  }
 }

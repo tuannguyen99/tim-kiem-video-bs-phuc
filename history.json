@@ -228,6 +228,45 @@
      "reason": "TranscriptsDisabled"
     }
    ]
+  },
+  {
+   "at": "2026-12-19T04:33:18Z",
+   "args": "--video CiFISNQaaBI",
+   "status": "done",
+   "ok": [
+    {
+     "id": "CiFISNQaaBI",
+     "t": "Số 142: Giải mã sức khoẻ toàn diện – Tại sao chất xơ là chìa khoá vàng vực dậy cả tế bào cơ thể?",
+     "lines": 10102
+    }
+   ],
+   "failed": []
+  },
+  {
+   "at": "2026-12-19T09:13:46Z",
+   "args": "--video IG-tQtIk_HY",
+   "status": "done",
+   "ok": [
+    {
+     "id": "IG-tQtIk_HY",
+     "t": "Số 134: GLP-1 và trục Não – Ruột – Miễn dịch: Đỉnh cao y học chuyển hoá và tự chữa lành",
+     "lines": 8264
+    }
+   ],
+   "failed": []
+  },
+  {
+   "at": "2026-12-19T09:14:36Z",
+   "args": "--video ZBdLvCEav4o",
+   "status": "done",
+   "ok": [
+    {
+     "id": "ZBdLvCEav4o",
+     "t": "Số 130: Vitamin B8 (Inositol): Những vai trò sống còn ít ai ngờ tới #BacsiTranVanPhucOfficial",
+     "lines": 6602
+    }
+   ],
+   "failed": []
   }
  ]
 }
