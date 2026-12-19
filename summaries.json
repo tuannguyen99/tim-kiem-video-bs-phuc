@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-19T09:14:48Z",
+ "updated": "2026-12-19T13:27:36Z",
  "videos": {
   "1Ft9vsq3QG4": {
    "overview": "Số 115 trong chuỗi về các vitamin nhóm B (sau B1, B2, B3, B6, B9, B12), phát sóng ngày 23/5/2026, chủ đề \"Vitamin B5 – sự hiện diện thầm lặng và khiêm cung\". Khoảng 70 phút đầu là phần giao lưu: bác sĩ trả lời bình luận khán giả, nhắc lại bảy nhóm vi chất đã xây dựng hơn hai năm qua, điểm lại 18 vi chất cơ bản và nhấn mạnh việc bổ sung vi chất cần đi cùng tình thương, hiểu biết và lối sống hài hòa. Phần chính (từ khoảng phút 78) giải thích B5 (acid pantothenic) là thành phần tạo coenzyme A, \"phương tiện\" đưa đường, béo, đạm vào ti thể để tạo năng lượng; kể năm vai trò của B5; dùng lý thuyết đồ thị để cho thấy B5 là một đỉnh bậc rất cao trong mạng chuyển hóa; phân tích đồng phân quay phải/quay trái (D/L) và vì sao điều này quan trọng khi chọn vitamin; rồi nêu nguy cơ thiếu B5 trong chế độ ăn hiện đại và ba dạng bổ sung (thực phẩm, panthenol bôi da, calcium pantothenate uống).",
@@ -15590,6 +15590,1992 @@
    "model": "claude-sonnet-5-5",
    "at": "2026-12-19T09:14:48Z",
    "dur": 21019
+  },
+  "ZBdLvCEav4o": {
+   "overview": "Đây là số phát sóng thứ 130 của kênh bác sĩ Trần Văn Phúc, tập trung vào vitamin B8 (inositol) – chất thiết yếu bị lãng quên nhưng đang nổi lên với nhiều vai trò quan trọng. Video mở đầu bằng bức tranh 45 chất thiết yếu chia bảy nhóm và hồi tưởng y tế thời bao cấp, sau đó đọc phản hồi khán giả về kết quả bổ sung vi chất (viêm xoang, đau xương khớp, tiểu đường, táo bón), giải thích ung thư vú thể tam âm và phân tích hồ sơ chị Tuyết Mai với sỏi san hô thận do vi khuẩn Proteus, kèm hướng dẫn vệ sinh đúng cách.\n\nPhần chính giải thích inositol: lịch sử từ năm 1850, vì sao bị loại khỏi nhóm vitamin, cách cơ thể tổng hợp từ glucose, cấu trúc vòng sáu cạnh, nhóm OH, gốc phosphat và các đồng phân (myo, D-chiro, scyllo). Từ đó nêu ứng dụng với buồng trứng đa nang, kháng insulin, tiểu đường, mỡ máu, Alzheimer, trầm cảm, Hashimoto, đường ruột. Phù hợp với người quan tâm chăm sóc sức khỏe dựa trên vi chất, người mắc bệnh chuyển hóa, nội tiết, thần kinh và người muốn hiểu cơ chế y học tế bào.",
+   "takeaways": [
+    "Cơ thể có khoảng 45 chất thiết yếu chia bảy nhóm (năng lượng, vitamin, khoáng chất, nước, chất xơ...); kênh đã trình bày 18 vi chất, và hầu hết các chất này bị lãng quên trong khi xã hội dùng quá nhiều calo rỗng.",
+    "Một chất chỉ được gọi là vitamin khi thiết yếu và cơ thể không tự tổng hợp đủ; B4, B8, B10, B11 bị loại vì không thỏa các tiêu chuẩn này, B8 (inositol) bị loại vì cơ thể tự tổng hợp đủ từ glucose.",
+    "Inositol được phát hiện năm 1850, có công thức C6H12O6 giống glucose nhưng là đường cồn, không làm tăng đường huyết; vòng sáu cạnh toàn carbon rất bền, nhóm OH giữ nước, chống oxy hóa, bắt giữ kim loại và protein hỏng, gốc phosphat truyền tín hiệu (như đưa canxi vào tế bào).",
+    "Glucose mạch thẳng tạo AGE (rác glycation) gây lão hóa, xơ vữa, đục thủy tinh thể, hại thận; có thể dọn bằng B1 dạng benfotiamin, B6 dạng pyridoxamine, vitamin C, E (alpha-tocopherol) và A.",
+    "Myo-inositol chiếm 99% inositol trong cơ thể; tỉ lệ vàng Myo:D-chiro là 40:1 (buồng trứng khoảng 100:1), còn ở buồng trứng đa nang tụt xuống khoảng 0,2:1 gây cường androgen, kinh nguyệt rối loạn, khó thụ thai.",
+    "Với buồng trứng đa nang và kháng insulin, bổ sung Myo/D-chiro theo tỉ lệ 40:1 (hoặc cao hơn) theo chỉ định bác sĩ được cho là cải thiện rõ về kinh nguyệt, đường huyết, mỡ máu, gan nhiễm mỡ và mỡ nội tạng.",
+    "Scyllo-inositol là đồng phân ưu tiên vào não, bao bọc amyloid beta, được nêu là hữu ích với Alzheimer, hay quên, trầm cảm, lưỡng cực, ám ảnh cưỡng chế, lo sợ quá mức, động kinh; inositol còn được nhắc cho Hashimoto, ruột kích thích, rò rỉ ruột, cơ và da.",
+    "Theo bác sĩ, người khỏe mạnh không cần bổ sung inositol; người có nguy cơ hoặc bệnh lý có thể thử có kiểm soát, nếu cải thiện rõ nghĩa là tế bào đang thiếu và cần bổ sung. Các tác dụng đầy đủ còn chờ thêm nghiên cứu.",
+    "Ung thư vú thể tam âm (không có thụ thể estrogen, progesterone, HER2) ví như ngôi nhà hoang, dễ tái phát, di căn; cần làm hóa mô miễn dịch và xét nghiệm gen BRCA1/BRCA2. CA 15-3 dưới 30 là bình thường, 30–40 vùng vàng, trên 40 cảnh báo; quan trọng là xu hướng tăng dần.",
+    "Sỏi san hô hình thành chỉ trong 4–6 tuần khi có nhiễm trùng gram âm do Proteus (nitrit dương tính) tiết urease, chuyển urê thành ammoniac, kiềm hóa nước tiểu (pH >7) và kết hợp magie, phosphat, canxi; thuốc đông y tan sỏi làm tăng pH nên không dùng được, cần lấy sỏi qua da và kháng sinh đúng đích.",
+    "Phòng nhiễm khuẩn tiết niệu: lau và xịt nước từ trước ra sau, không dùng xà phòng thường (kiềm) vùng kín, chọn dung dịch pH 3,8–4,5 (nữ) nếu cần, rửa tay 20 giây bằng xà phòng thường, đậy nắp bồn cầu khi xả; uống 2–2,5 lít nước/ngày nhấp từng ngụm.",
+    "Nhiều ca phản hồi (viêm xoang, đau khớp, táo bón, tiểu đường type 2) cải thiện sau bổ sung vi chất; thứ tự ưu tiên là magie, canxi, vitamin D3, rồi vitamin tổng hợp nhóm B hoạt động, vitamin C, kẽm, omega 3 – không dùng riêng lẻ.",
+    "Viêm họng, viêm xoang mãn thường liên quan trào ngược dạ dày thực quản do thiếu vi chất; xoang hàm dễ viêm nhất do lỗ thoát cao và sát chân răng, nên bổ sung vi chất và chăm sóc răng miệng giúp phòng tái phát."
+   ],
+   "sections": [
+    {
+     "start": 2,
+     "end": 598,
+     "title": "Vitamin B8 (Inositol) và bảy nhóm chất thiết yếu của cơ thể",
+     "points": [
+      {
+       "t": 34,
+       "text": "Bác sĩ mở đầu số phát sóng đầu tiên của tháng 9 (ngày mùng 5 tháng 9 năm 2026, phụ đề ghi chưa rõ) với chủ đề vitamin B8 (Inositol) và những vai trò quan trọng bị lãng quên. Chủ đề liên quan đến não bộ, chuyển hóa (tiểu đường, mỡ máu) và buồng trứng đa nang."
+      },
+      {
+       "t": 96,
+       "text": "Kênh YouTube bác sĩ Trần Văn Phúc Official là kênh duy nhất của bác sĩ; họ không phát video trên kênh hay nền tảng video khác. Họ chỉ có một fanpage (bác sĩ Trần Văn Phúc) và một Facebook cá nhân tên Trần Văn Phúc. Khán giả cần cảnh giác với kênh giả mạo."
+      },
+      {
+       "t": 128,
+       "text": "Bác sĩ và ekip khẳng định không quảng cáo, không bảo trợ hay đứng sau nhãn hàng y tế nào và không nhận tiền hay lợi ích vật chất. Kiến thức được chia sẻ vì mục tiêu phụng sự sức khỏe cộng đồng."
+      },
+      {
+       "t": 190,
+       "text": "Số phát sóng thứ 130, phát lúc 9:00 sáng thứ bảy. Inositol tức vitamin B8 là chất mà con người không chỉ quên nhiều chức năng mà còn quên hẳn sự tồn tại của nó, dù nó vô cùng quan trọng với cơ thể."
+      },
+      {
+       "t": 251,
+       "text": "Qua 130 số phát sóng, kênh mới đưa ra 18 vi chất trong tổng số bảy nhóm vi chất. Nhiều chất rất quan trọng từ xưa đến nay không được để ý, nhưng vẫn tác động trực tiếp đến thể chất, tâm lý và trí tuệ mà ta không hay biết."
+      },
+      {
+       "t": 284,
+       "text": "Cơ thể có ít nhất khoảng 45 chất rất quan trọng, thậm chí cực kỳ thiết yếu. Bác sĩ phân chúng vào bảy nhóm chất chung về sức khỏe (khác với bảy nhóm vi chất của kênh)."
+      },
+      {
+       "t": 315,
+       "text": "Nhóm 1 là nhóm sinh năng lượng gồm đường, chất béo và đạm. Đường nói đúng ra là carbohydrat (cơm, gạo, ngô, khoai, sắn, ngũ cốc). Chất béo là dầu mỡ. Đạm là thịt cá, thịt gia cầm, thịt lợn, thịt trâu, thịt bò."
+      },
+      {
+       "t": 378,
+       "text": "Nhóm 2 là vitamin (còn gọi là sinh tố), có rất nhiều loại bị lãng quên. Nhóm 3 là khoáng chất như canxi, magiê, sắt, kẽm, đồng, cũng thường bị bỏ qua."
+      },
+      {
+       "t": 410,
+       "text": "Nhóm 4 là nước, thành phần cực kỳ thiết yếu nhưng bị lãng quên. Kênh đã có hai số phát sóng về nước nhưng lượng người xem vẫn rất ít. Bổ sung đủ nước sẽ giảm thiểu rất nhiều bệnh tật."
+      },
+      {
+       "t": 440,
+       "text": "Nhóm 5 là chất xơ, cũng hoàn toàn không được để ý."
+      },
+      {
+       "t": 472,
+       "text": "Từ năm 2024 đến nay, kênh tập trung vào nhóm 2 và nhóm 3 (vitamin và khoáng chất), tạo nên bảy nhóm vi chất với 18 vi chất thiết yếu đã được trình bày."
+      },
+      {
+       "t": 503,
+       "text": "Cộng chi tiết các nhóm thì có khoảng 45 chất thiết yếu. Con người ứng dụng, để ý và bổ sung được rất ít trong số đó. Muốn sống trên 100 tuổi, hướng tới mục tiêu 130, 150, thậm chí 175 tuổi, cần dần tiệm cận đủ 45 chất này một cách cân bằng, hài hòa, đầy đủ."
+      },
+      {
+       "t": 534,
+       "text": "Vitamin là thuật ngữ hiện đại; trước đây dùng từ quen thuộc là \"sinh tố\". Bác sĩ thích từ sinh tố nhưng nay mọi người chỉ dùng vitamin theo thói quen."
+      },
+      {
+       "t": 567,
+       "text": "Vitamin được thế giới phát hiện vào những năm 20-30 của thế kỷ 20 và thay đổi ngoạn mục cuộc sống loài người. Khi đó các thầy ở trường Đại học Y khoa Đông Dương (nay là Đại học Y Hà Nội) dịch vitamin sang \"sinh tố\" qua chữ Hán phiên âm, như phần lớn thuật ngữ y học khoa học của Việt Nam."
+      }
+     ]
+    },
+    {
+     "start": 601,
+     "end": 1199,
+     "title": "Y tế thời bao cấp: trạm xá, thuốc nam, củ gấu và viên teta",
+     "points": [
+      {
+       "t": 601,
+       "text": "Thời bao cấp (thập niên 70-80), khái niệm bổ sung sinh tố đã được người dân chú ý, dù hiểu biết về sinh tố khi đó chưa đầy đủ; mọi người đã có ý thức bổ sung để cơ thể khỏe mạnh."
+      },
+      {
+       "t": 633,
+       "text": "Khi ốm đau, người dân gắn bó với trạm xá; bệnh viện (gọi là nhà thương) ở xa, khó tiếp cận, chỉ người bệnh rất nặng và 'dân cơ quan' mới đến được, còn người ở làng quê chủ yếu quanh quẩn ở trạm xá làng, xã."
+      },
+      {
+       "t": 663,
+       "text": "Trạm xá thường có lọ thuốc bằng chai thủy tinh nắp cao su buộc vòng kẽm; thuốc phổ biến nhất là thuốc cảm, xuyên tâm liên, xuyên hương, vốn là đông dược thu hái, sao tẩm, nghiền và đóng thành viên, được xem như chữa bách bệnh."
+      },
+      {
+       "t": 726,
+       "text": "Viên aspirin hạ sốt rất hiếm, thường chỉ bệnh viện mới có; trạm xá chủ yếu chỉ có thuốc cảm."
+      },
+      {
+       "t": 757,
+       "text": "Cô y tá xã đổ thuốc (thuốc cảm, xuyên tâm liên, và vitamin B1 là viên nhỏ màu trắng) ra khay nhôm (khay inox rất hiếm), dùng dụng cụ kim loại gạt, đếm đủ suất mỗi người lĩnh, phần còn lại gạt đổ lại vào lọ."
+      },
+      {
+       "t": 788,
+       "text": "Khi không có thuốc, cô y tá kiêm luôn thầy lang; trạm xá và các gia đình thường có vườn thuốc nam (ngải cứu, huyết dụ, sả...) để tự chế biến dược liệu."
+      },
+      {
+       "t": 830,
+       "text": "Trước khi có viên berberin, đau bụng (do rối loạn tiêu hóa, đau dạ dày, hoặc phụ nữ đau bụng kinh) không có thuốc giảm đau, nên y tá huy động người dân ra bờ ruộng, bãi cỏ đào củ gấu (gọi trong phụ đề là củ ấu/cỏ ấu) về làm thuốc."
+      },
+      {
+       "t": 881,
+       "text": "Củ gấu có vị đồng đồng, hơi cay và cực kỳ thơm. Củ đào lên được ngâm nước tiểu 3 ngày đến 1 tuần; tốt nhất là nước tiểu trẻ em khoảng 12 tuổi, lấy giữa dòng, nhưng thực tế thường lấy từ chậu nước giải của gia đình dùng tưới gốc chuối."
+      },
+      {
+       "t": 945,
+       "text": "Sau khi ngâm (3-7 ngày) thì đem đốt trên than hoặc ủ cho (đốt om, phủ đống)."
+      },
+      {
+       "t": 945,
+       "text": "Ngâm nước tiểu là để kiềm hóa, giảm bớt các chất axit gây hăng nồng và độc tính trong củ, làm mùi dịu lại và vị ngọt hơn."
+      },
+      {
+       "t": 976,
+       "text": "Đốt nhằm loại bỏ rễ và vỏ ngoài của củ, đồng thời làm chín củ; sau đó phơi khô, rang tẩm, tán bột, thêm chút đường làm viên tễ có vị ngọt, thơm, hơi cay."
+      },
+      {
+       "t": 1009,
+       "text": "Viên tễ củ gấu dùng chữa đau bụng do rối loạn tiêu hóa, đau bụng kinh, và rối loạn kinh nguyệt như không có kinh hoặc rong kinh."
+      },
+      {
+       "t": 1040,
+       "text": "Thời đó hầu hết thuốc (thuốc cảm, xuyên tâm liên, xuyên hương, berberin, củ gấu) là tự làm từ cỏ cây; chỉ một số ít là tân dược."
+      },
+      {
+       "t": 1064,
+       "text": "Tân dược đầu tiên là viên teta (tetracyclin), rất hiếm, chỉ người bệnh nặng mới được uống; đến sau năm 1975 đến 1980 mới dùng thường xuyên."
+      },
+      {
+       "t": 1100,
+       "text": "Thế hệ sinh khoảng 1978-79 đến thế hệ 8x bị 'bộ răng tetracyclin': răng xỉn, đen, men răng hỏng do thuốc này."
+      },
+      {
+       "t": 1118,
+       "text": "Sau viên teta là thuốc tiêm streptomycin (gọi tắt 'xép') và penicillin ('pê'), tiêm vào mông."
+      },
+      {
+       "t": 1137,
+       "text": "Dây thần kinh hông đi qua vùng mông; tiêm trúng dây thần kinh có thể gây teo chân, liệt. Bác sĩ được học kỹ kỹ thuật tiêm mông, nhưng y tá làng xã không học giải phẫu nên dễ xác định nhầm vị trí, khiến nhiều trẻ bị thọt, chân ngắn chân dài, đi khập khiễng."
+      },
+      {
+       "t": 1190,
+       "text": "Cao hơn nữa là ống thuốc tiêm gọi là ống răng tamisin (có thể là gentamicin hoặc tương tự, phụ đề không rõ)."
+      }
+     ]
+    },
+    {
+     "start": 1201,
+     "end": 1799,
+     "title": "Dụng cụ y tế tái sử dụng và tiệt trùng thời bao cấp",
+     "points": [
+      {
+       "t": 1201,
+       "text": "Thời bác sĩ còn trẻ rất khó khăn, sản phẩm y tế chủ yếu phải tự tạo, tự sản xuất; thuốc hiếm chỉ dành cho bệnh rất nặng (kháng sinh như tamisin xuất hiện về sau)."
+      },
+      {
+       "t": 1231,
+       "text": "Bơm tiêm làm bằng thủy tinh, luộc đi luộc lại nhiều lần; kim tiêm to và cùn. Kim càng to, càng cùn thì càng đau vì xé rách thịt, đứt sợi cơ; trẻ em bị tiêm một lần sẽ nhớ cả đời và sợ y tá. Ngày nay kim rất nhỏ (như khi lấy máu, kiểm tra sức khỏe) gần như không đau."
+      },
+      {
+       "t": 1293,
+       "text": "Sau mỗi bệnh nhân, y tá rửa bơm kim bằng nước cất, bơm kỹ lòng kim, rồi cho vào nồi nhôm/inox gọi là 'song 14' để luộc; kích thước nồi thời đó: nồi cơm 30, nồi cám lợn 50, rồi 80 và 100."
+      },
+      {
+       "t": 1355,
+       "text": "Bơm kim tiêm được luộc bằng bếp dầu, tối thiểu 30 phút và nhiều nhất 45 phút."
+      },
+      {
+       "t": 1387,
+       "text": "Kim phải mài lại khi bị cùn hoặc bị quăn đầu nhọn như móc câu (khi đó đâm không xuyên da, xé thịt, rất đau); không chỉ trạm xá mà cả bệnh viện tỉnh, trung ương đều phải mài kim để tiết kiệm."
+      },
+      {
+       "t": 1418,
+       "text": "Nhà nước phát cho mỗi trạm xá/bệnh viện đá mài riêng, hạt cực mịn khác đá mài gia đình, mới mài được kim."
+      },
+      {
+       "t": 1448,
+       "text": "Cách thử kim có cần mài không: dùng bông kéo dọc các cạnh/mặt của kim (đầu thẳng, bờ sau, bốn góc bốn mặt); nếu sợi bông vướng vào đầu kim nghĩa là kim đã cùn hoặc cong lưỡi câu mà mắt thường không thấy, phải mài lại."
+      },
+      {
+       "t": 1500,
+       "text": "Mọi dụng cụ y tế đều tái sử dụng, kể cả bông gạc, dùng hàng chục lần; bông gạc thấm máu mủ từ chấn thương, mụn nhọt không bị vứt bỏ mà được thu lại."
+      },
+      {
+       "t": 1545,
+       "text": "Quy trình tái sử dụng bông gạc: ngâm (hầu như không có dung dịch sát khuẩn ở bệnh viện huyện, khu vực, trạm xá nên ngâm nước vôi trong), khuấy rửa sạch nước vôi bằng tay không vì không có găng (nước vôi hại da tay), giặt kỹ bằng nước sạch, rồi cho vào nồi inox đun lại 30-45 phút, dùng đến khi bông mủn."
+      },
+      {
+       "t": 1638,
+       "text": "Bệnh viện trung ương lớn mới được phát nồi áp suất Liên Xô có đồng hồ đo áp suất, đạt nhiệt độ lý tưởng 121°C đủ diệt vi khuẩn nhưng chưa diệt được nha bào (có vỏ rất cứng bao quanh vi khuẩn)."
+      },
+      {
+       "t": 1668,
+       "text": "Bệnh viện huyện và trạm xá xã phải tự hấp cách thủy: nồi nhôm/inox lớn có khay hình trụ đục lỗ để hơi đi vào, đặt gạc bông đã giặt vào khay; nước không được sôi trào lên chạm dụng cụ vì nước sôi chỉ đạt 100°C, còn hơi nước trong nồi kín mới lên nhiệt cao hơn; hấp khoảng 45 phút."
+      },
+      {
+       "t": 1709,
+       "text": "Cách làm đó không diệt hết vi khuẩn nên nhiễm trùng chéo rất nhiều, vì tái sử dụng bông băng, ga, gạc dính máu mủ bệnh nhân."
+      },
+      {
+       "t": 1739,
+       "text": "Tiêm truyền thời đó rất khó, chỉ dùng cho bệnh nhân rất nặng như tiêu chảy mất nước nặng, sốc, lỵ, thương hàn, uốn ván."
+      },
+      {
+       "t": 1759,
+       "text": "Không có chai dịch, dây truyền, kim truyền dùng một lần như bây giờ: chai dịch truyền bằng thủy tinh, nắp cao su, có vòng thiếc bảo quản tạm thời; dây truyền bằng cao su vàng hoặc đỏ, tái sử dụng hoàn toàn."
+      }
+     ]
+    },
+    {
+     "start": 1801,
+     "end": 2399,
+     "title": "Thời bao cấp: dịch truyền tự chế, thử nhiệt trên thỏ, truyền cho trẻ",
+     "points": [
+      {
+       "t": 1801,
+       "text": "Ngày xưa truyền dịch dùng ống thủy tinh để nhìn giọt nhỏ xuống; y tá đếm từng giọt trên đồng hồ (ví dụ trẻ em không được truyền quá 15 giọt) và so sánh vài lần trước khi truyền."
+      },
+      {
+       "t": 1812,
+       "text": "Kim truyền rất cùn, rất to và dùng đi dùng lại nhiều lần nên lấy ven cực kỳ khó, là cả một nghệ thuật."
+      },
+      {
+       "t": 1833,
+       "text": "Chai dịch truyền và dây truyền đều được khử khuẩn rồi dùng lại hàng trăm lần mới vứt, vì thời bao cấp bị cấm vận, không nhập được thiết bị và vật tư tiêu hao y tế."
+      },
+      {
+       "t": 1864,
+       "text": "Dịch truyền như đường gluco và nước muối sinh lý 9‰ phải do bệnh viện tự chế; từ tuyến huyện trở lên tự làm nước muối từ muối biển, khoa dược tinh chế loại bỏ canxi, magie và tạp chất cho thật tinh khiết rồi hòa đúng tỉ lệ 9‰."
+      },
+      {
+       "t": 1925,
+       "text": "Đường gluco được tự thủy phân từ sắn, tinh bột, ngô rồi tinh chế nhiều lần cho tinh khiết; công ty dược làm đường và muối, còn pha chế do bệnh viện tự làm."
+      },
+      {
+       "t": 1957,
+       "text": "Khâu pha chế phải lo liều lượng chuẩn, chai lọ chuẩn, nước cất (tự chưng cất như chưng cất rượu) và dây truyền đảm bảo; nếu không dễ gây rét run, sốc ngay khi vừa đặt đường truyền, rất đáng sợ."
+      },
+      {
+       "t": 2000,
+       "text": "Để thử an toàn, mỗi bệnh viện nuôi một đàn thỏ khỏe mạnh (cho ăn lá sắn dây, đo thân nhiệt hằng ngày); mỗi mẻ dịch được tiêm vào tĩnh mạch tai thỏ trước khi xuất khoa dược."
+      },
+      {
+       "t": 2054,
+       "text": "Lấy ven tai thỏ khó hơn lấy ven người vì ven nhỏ, mảnh, dễ vỡ; thỏ được cố định trong hộp gỗ chỉ thò đầu ra, người thực hiện phải tay nghề cao, yêu động vật và không làm thỏ đau hay sợ."
+      },
+      {
+       "t": 2114,
+       "text": "Chọn thỏ vì nhiệt độ thỏ thay đổi rất nhanh, cực kỳ nhạy với môi trường và các chất đưa vào cơ thể; sau tiêm cứ 30 phút đo nhiệt độ hậu môn một lần."
+      },
+      {
+       "t": 2145,
+       "text": "Nếu nhiệt độ thỏ chỉ tăng 0,5–0,6 độ thì sản phẩm an toàn để tiêm cho bệnh nhân; tăng quá mức đó phải bỏ và đem tái chế, sản xuất lại."
+      },
+      {
+       "t": 2176,
+       "text": "Khi xuống khoa phòng còn một bước 'khám dịch truyền': y tá giơ chai ra ánh sáng, dốc lên dốc xuống để kiểm tra cặn, vẩn, tủa (rất nguy hiểm), bào tử hay sợi nấm, váng bằng mắt thường; có bất thường thì phải làm lại."
+      },
+      {
+       "t": 2237,
+       "text": "Tiêm truyền cho trẻ em thời đó rất khủng khiếp vì không có kim lòng nhựa, kim bướm hay kim nhỏ; kim cùn, cũ, to nên ven tay chân trẻ nhỏ vỡ ngay."
+      },
+      {
+       "t": 2267,
+       "text": "Vì vậy chỉ lấy ven ở trán, thái dương hoặc trên đầu; trẻ bị cạo một mảng tóc rộng, bôi cồn sát trùng làm nổi ven (hoặc vỗ nhẹ cho nổi ven) rồi chọc theo đường gân xanh."
+      },
+      {
+       "t": 2298,
+       "text": "Kim kim loại cứng nên trẻ chỉ cần cử động nhẹ là chệch ven, sưng u; do đó người nhà phải đè tay, chân, gối, hai vai và giữ đầu trẻ nhiều giờ để truyền."
+      },
+      {
+       "t": 2361,
+       "text": "Gia đình vẫn rất hợp tác vì thời đó mọi người coi tiêm truyền là quan trọng, quý; đi khám mà không được tiêm thì không coi là đã khám bệnh, nên cả trẻ con cũng hợp tác."
+      }
+     ]
+    },
+    {
+     "start": 2401,
+     "end": 2999,
+     "title": "Thuốc đỏ, thuốc tím và cách trị mụn nhọt dân gian",
+     "points": [
+      {
+       "t": 2401,
+       "text": "Thuốc đỏ là thuốc sát khuẩn đỏ dùng bôi vết thương nông ngoài da (ví dụ trẻ ngã trầy đầu gối). Thành phần là thủy ngân hữu cơ, độc nên diệt được vi khuẩn, nhưng vì độc nên về sau bị bỏ không dùng nữa."
+      },
+      {
+       "t": 2447,
+       "text": "Thuốc tím có hai loại. Loại thứ nhất là KMnO4 (kali permanganat), sát khuẩn tốt, là thành phần xúc tác trong nhiều phản ứng hóa học; dùng bôi mụn nhọt, ổ áp xe, ổ nhiễm trùng. Thuốc đỏ dùng cho chấn thương mới, còn thuốc tím dùng cho mụn nhọt và áp xe."
+      },
+      {
+       "t": 2498,
+       "text": "Loại thuốc tím thứ hai là xanh methylen, dùng cho chốc đầu, chủ yếu do nấm, ghẻ và ký sinh trùng trên đầu."
+      },
+      {
+       "t": 2531,
+       "text": "Mụn tổ ong trên đầu trẻ em ngày xưa có thể lên hàng chục đến hàng trăm cái, để lại nhiều sẹo trên da đầu ở thế hệ của bác sĩ. Mụn này do tụ cầu vàng."
+      },
+      {
+       "t": 2553,
+       "text": "Tụ cầu vàng ngày nay rất nguy hiểm: đinh râu có thể gây méo mặt hoặc tử vong, viêm phổi do tụ cầu cực kỳ nặng. Thời trước cùng lắm bị đinh râu, dù vẫn có người tử vong."
+      },
+      {
+       "t": 2582,
+       "text": "Mụn tổ ong là mụn mà sau khi lấy hết mủ để lại hố rất sâu, giống tổ ong sau khi lấy nhộng ra."
+      },
+      {
+       "t": 2594,
+       "text": "Chốc đầu là từ chỉ các mụn do nấm, ký sinh trùng, ghẻ, chấy rận cắn; tụ cầu thì gây mụn ở nơi có lỗ chân lông và nhiều tuyến bã nhờn như mặt, đầu, lưng, ngực."
+      },
+      {
+       "t": 2626,
+       "text": "Mụn ở lưng gọi là ổ bối, một ổ lớn như ổ mối với nhiều hố sâu, điều trị rất khó khăn, phải tiêm kháng sinh như streptomycin, tetracyclin, gentamicin."
+      },
+      {
+       "t": 2657,
+       "text": "Tụ cầu gây viêm lỗ chân lông, tuyến bã nhờn rồi thành mủ. Do thiếu giáo dục vệ sinh, mụn nhọt ngứa, gãi làm lây sang chỗ khác, nên trên đầu có cả loạt ổ ong."
+      },
+      {
+       "t": 2688,
+       "text": "Cách xử lý ngày xưa: cắt tóc ngắn rồi bôi thuốc tím lên đầu, đầu tím, tanh hôi, ruồi bu. Viên tiêu độc (như tetracyclin tán ra rắc lên) không hiệu quả mấy."
+      },
+      {
+       "t": 2725,
+       "text": "Cách dân gian: nấu nước cây cứt lợn, cây vòi voi để gội đầu, tắm; chứa alcaloid và chất sát trùng giống kháng sinh nên có tác dụng. Nhưng có nguy cơ ngộ độc mãn tính tích lũy; bác sĩ khuyên không nên tắm lá nữa, nhất là cho trẻ con, vì thời nay đủ kháng sinh và vệ sinh."
+      },
+      {
+       "t": 2784,
+       "text": "Lá cây xà cừ nấu nước tắm, gội đầu cũng hiệu quả nhưng gây ngộ độc nhiều hơn cây vòi voi và cây cứt lợn."
+      },
+      {
+       "t": 2814,
+       "text": "Bổ sung đủ vi chất và sống đúng lối sống bác sĩ hướng dẫn thì sẽ không bị mụn nhọt. Bác sĩ vẫn gặp nhiều người, từ trẻ nhỏ đến thanh niên 19-20 tuổi, bị mụn, áp xe, phải siêu âm, chích rạch, dùng kháng sinh uống và tiêm phức tạp; nguyên nhân chủ yếu là thiếu vi chất."
+      },
+      {
+       "t": 2863,
+       "text": "Cách dùng hạt gấc: phơi khô hạt gấc sau khi ăn quả, rang sấy, tán bột nhỏ, buổi tối cho rượu vào ngâm, dàn lên tờ giấy mỏng đắp lên chỗ mụn nhọt. Cách này dễ, đơn giản nhưng hiệu quả không cao."
+      },
+      {
+       "t": 2887,
+       "text": "Cơ chế: rượu làm nóng, kích thích da giãn mạch, máu mang bạch cầu và đại thực bào đến tiêu diệt vi khuẩn; chất trong hạt gấc cũng diệt khuẩn. Sau 1-2 ngày mụn mưng mủ thành ổ áp xe, nhấc ra sẽ hút được mủ."
+      },
+      {
+       "t": 2939,
+       "text": "Hiệu quả nhất là hạt đình lịch (mua ở hiệu thuốc đông y, ngày xưa hái ở bờ ruộng lúa): rang sao, tán nhỏ, khi dùng đổ khoảng 1-2 thìa vào cốc nước ngâm cho hạt hút nước thành dịch sệt quánh."
+      },
+      {
+       "t": 2969,
+       "text": "Chắt bỏ phần nước phía trên, lấy phần dẻo quánh dàn lên tờ giấy đắp vào mụn đang sưng tấy; chỉ qua một đêm hôm sau mụn hút mủ, tạo ngòi và mủ tuột ra hết."
+      }
+     ]
+    },
+    {
+     "start": 3003,
+     "end": 3599,
+     "title": "Vitamin B8 và lý do nhiều vitamin nhóm B bị loại",
+     "points": [
+      {
+       "t": 3,
+       "text": "Ngày xưa khi chưa có kháng sinh, người ta đắp (thuốc dân gian) lên các ổ viêm, nhọt: nếu đắp ở giai đoạn sớm thì nó tan đi; nếu muộn đã thành mủ thì khu trú thành ổ áp xe, khi nhấc ra sẽ hút được cái ngòi ra và khỏi."
+      },
+      {
+       "t": 33,
+       "text": "Vitamin B1 là viên thuốc rất quý ngày xưa, dùng chữa bệnh tê phù; trẻ em hoặc người lớn bị phù chân, phù tay ra trạm xá sẽ được y tá phát thuốc B1 về uống."
+      },
+      {
+       "t": 64,
+       "text": "Ngày xưa hầu như không có vitamin nào khác ngoài B1; bệnh hay gặp là quáng gà: khoảng 4-5 giờ chiều mắt nhìn mờ, không nhìn được, giống con gà đến tầm đó không thấy rõ vật; bản chất là thiếu vitamin A."
+      },
+      {
+       "t": 95,
+       "text": "Viên vitamin A (màu hồng/đỏ) phát ở trạm xá cho trẻ rất quý và hiếm; vì vậy loa, đài phát thanh hướng dẫn dân nấu xôi gấc, ăn quả gấc vì gấc bổ sung rất nhiều vitamin A để chữa quáng gà; các gia đình đều trồng gấc."
+      },
+      {
+       "t": 127,
+       "text": "Ngoài gấc còn dùng nước cam, các loại hoa quả đỏ làm nguồn 'sinh tố'; thời đó không có viên bổ sung như bây giờ, toàn bộ dùng sản phẩm tự nhiên, và may là khi ấy vitamin, khoáng chất (canxi, magie...) trong thực phẩm tương đối nhiều."
+      },
+      {
+       "t": 158,
+       "text": "Ngày nay do canh tác, thu hái, điều kiện sống, đất bạc màu nên hàm lượng vitamin và khoáng chất trong thực phẩm giảm nhiều, không đủ, nên bắt buộc phải bổ sung."
+      },
+      {
+       "t": 191,
+       "text": "Hầu hết 45 chất thiết yếu bị quên lãng; xã hội hiện nay ăn quá nhiều đường, chất béo, đạm (nhiều năng lượng) nhưng thiếu vitamin, khoáng chất, nước, chất xơ – tức dùng calo rỗng, đây là nguồn cơn sinh ra bệnh tật."
+      },
+      {
+       "t": 222,
+       "text": "Vitamin ra đời từ những năm 1920-1930, thay đổi ngoạn mục cuộc sống; chương trình đã kéo dài hơn 2 năm, đi qua 18 vị chất và một loạt vitamin, trong đó vitamin nhóm B cực kỳ quan trọng."
+      },
+      {
+       "t": 254,
+       "text": "Chương trình đã làm B1, B2, B3, B5, B6, B7, B9, B12; còn lại B4, B8, B10, B11, mà sách vở và truyền thông gần như không đề cập tới B4, B8, B10, B11."
+      },
+      {
+       "t": 286,
+       "text": "Lý do: những năm 1920-30 khi phát hiện vitamin, các nhà khoa học, bác sĩ, nhà hóa sinh đều muốn ghi dấu ấn bằng một vitamin nên đặt tên lần lượt, nhóm B có tới B15, 16, 17, hai mươi mấy; về sau nhiều chất được đặt tên hóa ra không phải vitamin."
+      },
+      {
+       "t": 316,
+       "text": "Hai tiêu chuẩn để được gọi là vitamin: (1) là chất thiết yếu, thiếu thì cơ thể không tồn tại được; (2) cơ thể không tự tổng hợp được, hoặc tổng hợp không đủ (ví dụ vitamin D tự tổng hợp được nhưng thiếu nên phải bổ sung). Phải thỏa cả hai điều kiện."
+      },
+      {
+       "t": 410,
+       "text": "B4 bị loại: bản chất là adenin (thành phần nucleotit cấu tạo ADN/ARN) hoặc colin; cơ thể tự tổng hợp được và đủ nên không thỏa tiêu chuẩn thứ hai, dù rất thiết yếu."
+      },
+      {
+       "t": 472,
+       "text": "B10 (viết tắt PABA) bị loại vì không thiết yếu, không thỏa tiêu chuẩn thứ nhất."
+      },
+      {
+       "t": 490,
+       "text": "B11 bị loại vì bản chất tương đương/giống vitamin B9 (axit folic) (phụ đề ghi axit salicylic)."
+      },
+      {
+       "t": 503,
+       "text": "B8 (inositol) cũng bị loại vì tuy thiết yếu nhưng cơ thể hoàn toàn tự tổng hợp đủ, không thỏa tiêu chuẩn thứ hai; B8 được phát hiện từ năm 1850 và sau này thấy rất quan trọng."
+      },
+      {
+       "t": 534,
+       "text": "Một bác sĩ người Đức chiết xuất từ cơ tim ra chất có vị ngọt; 'ino' trong tiếng Hy Lạp nghĩa là cơ, vị ngọt giống đường (glucose, fructose, sucrose có đuôi -ose) nên ông đặt tên là Inose."
+      },
+      {
+       "t": 566,
+       "text": "Về sau thấy đây là dạng đường rượu (đường cồn) giống glucose, tên inositol; nó được sản xuất từ glucose, và cùng công thức phân tử C6H12O6 với glucose."
+      }
+     ]
+    },
+    {
+     "start": 3600,
+     "end": 4197,
+     "title": "Inositol (B8): lịch sử, tiềm năng chữa bệnh và phản hồi khán giả",
+     "points": [
+      {
+       "t": 3600,
+       "text": "Inositol được tạo ra từ glucose trong cơ thể nên không thỏa mãn điều kiện thứ hai của vitamin (chỉ thỏa mãn điều kiện thứ nhất), vì vậy B8 bị loại khỏi danh sách vitamin; tuy nhiên bác sĩ vẫn gọi là vitamin B8 theo thói quen cho dễ hình dung, còn thuật ngữ 'inositol' phổ biến và quan trọng hơn."
+      },
+      {
+       "t": 3631,
+       "text": "Đầu thế kỷ 20 inositol được coi là quan trọng và xếp vào vitamin B8, nhưng sau đó thấy cơ thể tự tổng hợp đủ từ glucose (không thiếu đường) nên giới khoa học cho là không cần thiết và quên lãng nó nhiều năm."
+      },
+      {
+       "t": 3663,
+       "text": "Gần đây giới khoa học mới phát hiện inositol có rất nhiều chức năng quan trọng, thay đổi đáng kể cuộc sống; nhiều sản phẩm inositol đã được bán, nước dùng nhiều nhất là Mỹ, tiếp đến là châu Âu."
+      },
+      {
+       "t": 3694,
+       "text": "Bác sĩ nhận định inositol có tương lai hứa hẹn với tiểu đường, béo phì, mỡ máu, gan nhiễm mỡ, bệnh tim mạch, bệnh trí tuệ như Alzheimer, trầm cảm, và rối loạn hệ sinh dục (sẽ dùng inositol rất nhiều)."
+      },
+      {
+       "t": 3725,
+       "text": "Bác sĩ tin rằng trong tương lai không xa inositol sẽ đi vào nhóm sản phẩm hướng tới bệnh ung thư; hiện nó đang nổi lên thành sản phẩm rất quan trọng."
+      },
+      {
+       "t": 3757,
+       "text": "Bác sĩ khuyên những người bị tiểu đường, mỡ máu, gan nhiễm mỡ, béo phì mà đang bế tắc với thuốc thì nên thử inositol; nếu hiệu quả, đây có thể là cứu cánh thoát khỏi 'ngõ cụt' bệnh tật, nhất là khi trẻ em và thanh niên nay đã mắc nhiều."
+      },
+      {
+       "t": 3787,
+       "text": "Xã hội hiện nay không thiếu đồ ăn, sản phẩm hay tiền bạc, chỉ thiếu sức khỏe, mà để có sức khỏe thì thiếu kiến thức; thiếu kiến thức thì không thể có thân khỏe, tâm an, trí sáng."
+      },
+      {
+       "t": 3848,
+       "text": "Chương trình đi sâu vào bản chất vấn đề ở mức tế bào để phòng bệnh từ xa, tránh thiếu các chất này; nếu đã thiếu thì bổ sung để cải thiện cuộc sống và chinh phục các bệnh khó."
+      },
+      {
+       "t": 3878,
+       "text": "Đây là số phát sóng 130, đầu tháng 9; bác sĩ nhắn các phụ huynh bận đưa con đi khai giảng (nhất là lớp 1) sau đó hãy dành thời gian nghiên cứu kỹ, và khuyến khích con cháu học các kiến thức y khoa này vì có nhiều kiến thức liên quan phổ thông, đại học và đời sống."
+      },
+      {
+       "t": 3909,
+       "text": "Bác sĩ khuyên cầm giấy bút ghi chép khi xem, tốt nhất xem trên màn hình tivi để ghi thông tin chính xác, đầy đủ và hệ thống hóa thành bài học."
+      },
+      {
+       "t": 3979,
+       "text": "Phần đọc phản hồi khán giả: chương trình xúc động khi nhận bình luận từ khắp nơi, xem đó là những bông hoa đẹp trên hành trình phụng sự cộng đồng."
+      },
+      {
+       "t": 4040,
+       "text": "Khán giả Trần Thị Kim Lan (sinh 1966), được phân tích hồ sơ ở số 125, cảm ơn bác sĩ vì kiến thức và cách truyền đạt dễ hiểu, thực tế."
+      },
+      {
+       "t": 4102,
+       "text": "Bà Lan kể trước đây uống canxi cacbonat hoặc canxi vô định hình thì bị trào ngược dạ dày; sau khi học từ các số phát sóng, bà chọn sản phẩm chất lượng, hợp túi tiền: magie glycinat, canxi chelat, vitamin nhóm B dạng hoạt động, omega 3 hàm lượng EPA và DHA cao, nhờ đó giảm được nhiều vấn đề bệnh tật; hiện chỉ còn thoát vị đĩa đệm cổ gây đau nhất."
+      },
+      {
+       "t": 4135,
+       "text": "Bà Lan cho biết do vội nên chưa ghi bệnh nền quan trọng khi gửi hồ sơ: ung thư vú thể tam âm giai đoạn 3 từ năm 2022, mổ tháng 10/2022, hoàn thành phác đồ từ tháng 1 đến tháng 5/2023."
+      },
+      {
+       "t": 4167,
+       "text": "Hiện bà tái khám mỗi 3 tháng; chỉ số CA 15-3 (phụ đề ghi 'CA13') dao động 35–42; bác sĩ điều trị cho rằng với tiền sử bệnh thì chỉ số cao đều như vậy chỉ cần tiếp tục theo dõi, không quá lo ngại."
+      }
+     ]
+    },
+    {
+     "start": 4200,
+     "end": 4799,
+     "title": "Phản hồi khán giả về hiệu quả bổ sung vi chất và chăm sóc sức khỏe",
+     "points": [
+      {
+       "t": 600,
+       "text": "Một khán giả gửi lời cảm ơn, hứa áp dụng đúng lời dặn, bổ sung đầy đủ vi chất rồi sẽ gửi lại hồ sơ cập nhật để bác sĩ xem lại."
+      },
+      {
+       "t": 632,
+       "text": "Chị Võ Thị Huệ, người bán vé số, đã chỉ cho một khách quen có bụng to cách uống magie (maoxit/ma dê) để tổng vệ sinh đường ruột."
+      },
+      {
+       "t": 663,
+       "text": "Sau 4 ngày uống magie, người khách đi ngoài ngày 2 lần, bụng nhẹ hơn hẳn; trước đó 2 ngày mới đi được 1 lần."
+      },
+      {
+       "t": 695,
+       "text": "Bạn Nguyễn Mạnh Bình, 30 tuổi, bị tiểu đường tuýp 2 được phát hiện cách đây một năm; nhờ kiến thức từ chương trình, sau 3 tháng đảo ngược bệnh, sau 9 tháng cắt được thuốc, các chỉ số đều về mức tốt và giảm cân."
+      },
+      {
+       "t": 758,
+       "text": "Bạn Phương Phạm kể mẹ 64 tuổi, từng mổ cột sống do thoát vị đĩa đệm 5 năm trước, đau nhức khớp (gối, vai, ngón tay) liên tục, nhất là khi trở trời, mất ngủ vì đau, dùng nhiều thuốc xương khớp còn bị phù mặt, tích nước, đau dạ dày nên sợ đi khám."
+      },
+      {
+       "t": 854,
+       "text": "Sau khoảng 1 tháng bổ sung canxi, magie, omega 3 và vitamin D, mẹ bạn Phương hết đau ngón tay, co duỗi gối nhẹ nhàng hơn, bớt căng cứng cơ thể và tinh thần vui vẻ hơn."
+      },
+      {
+       "t": 885,
+       "text": "Bạn Phương nhấn mạnh sức khỏe là cả quá trình, mỗi người một cơ địa, bổ sung không thay thế thăm khám hay điều trị khi cần; cả gia đình giờ chủ động bổ sung dinh dưỡng và đang chọn vitamin tổng hợp phù hợp."
+      },
+      {
+       "t": 1010,
+       "text": "Bác Nguyễn Hải Triều bị viêm xoang mãn tính hơn 40 năm (kháng sinh, kháng viêm, hút dịch mỗi tuần), sau nghỉ hưu còn mất ngủ kinh niên, đau xương khớp, trào ngược dạ dày."
+      },
+      {
+       "t": 1042,
+       "text": "Bác làm theo hướng dẫn bổ sung vi chất kết hợp ăn 2 tép tỏi mỗi ngày; kết quả viêm xoang cải thiện, ngủ được, đau xương khớp giảm khoảng 90% và bác tiếp tục uống vi chất."
+      },
+      {
+       "t": 1074,
+       "text": "Một khán giả có mẹ 88 tuổi loãng xương, thoái hóa cột sống nặng, lưng gù, thường phải uống và tiêm thuốc giảm đau; sau gần một năm bổ sung vi chất, mẹ hết đau khớp và sức khỏe cải thiện nhiều."
+      },
+      {
+       "t": 1106,
+       "text": "Em gái khán giả này bị ung thư vú, rất yếu, nhờ bổ sung vi chất đầy đủ mà sức khỏe và tinh thần cải thiện rõ rệt; vợ chồng và hai con cũng bổ sung gần 1 năm, cải thiện cả thể chất lẫn tinh thần."
+      },
+      {
+       "t": 1137,
+       "text": "MC Khánh Lành cảm nhận những chia sẻ từ các khán giả (cô Trần Thị Kim Lan, chị Võ Thị Huệ, các bạn Bình, Phương, Triều) rất ấm áp, là ngọn lửa sưởi ấm ekip chương trình."
+      }
+     ]
+    },
+    {
+     "start": 4800,
+     "end": 5398,
+     "title": "Cộng đồng chia sẻ kết quả vi chất, Vu Lan báo hiếu, viêm xoang/họng",
+     "points": [
+      {
+       "t": 1200,
+       "text": "Bác sĩ mở đầu số đầu tháng 9, cho rằng tháng 9 là tháng đẹp nhất năm: mùa thu, nắng vàng, gió heo may, nhiều xúc động; đặc biệt xúc động vì có những bình luận đầy cảm xúc từ khán giả."
+      },
+      {
+       "t": 1232,
+       "text": "Chị Võ Thị Huệ, bán vé số, dù mưu sinh vất vả vẫn dành thời gian xem kênh và viết bình luận. Chị không chỉ dùng vi chất cho bản thân mà còn lan tỏa kiến thức cho người khác, điều bác sĩ xem là sự động viên rất lớn."
+      },
+      {
+       "t": 1263,
+       "text": "Một khách hàng của chị Huệ, thường mua vé số, bụng rất to và táo bón kéo dài nhiều năm, đã cải thiện tốt sau khi bổ sung vi chất. Trước đây hai ngày mới đi ngoài một lần, nay bụng nhẹ, không còn to, đi ngoài hai lần mỗi ngày; bác sĩ nói đi ngoài ba lần/ngày vẫn là bình thường, như vậy là hết táo bón. Khách hàng gọi chị là bác sĩ và chị rất vui."
+      },
+      {
+       "t": 1286,
+       "text": "Bạn Bình, 30 tuổi, sau khi bổ sung vi chất đã lấy lại sức khỏe. Bác sĩ khuyên bạn không chỉ giữ kiến thức cho mình mà hãy lan tỏa tới bố mẹ, anh chị em, người thân, bạn bè, nhất là bố mẹ."
+      },
+      {
+       "t": 1326,
+       "text": "Bác sĩ nhắc lại rằng khi đường ruột, nhất là đại tràng, không tốt thì sẽ sinh ra rất nhiều bệnh tật khác nhau."
+      },
+      {
+       "t": 1389,
+       "text": "Chị Phương Phạm tìm hiểu kênh kỹ, mua vi chất chuẩn cho mẹ vốn bị đau xương khớp, mất ngủ và nhiều bệnh khác, đi viện nhiều nơi không cải thiện. Sau bổ sung vi chất, mẹ hết đau khớp, chất lượng cuộc sống tốt lên."
+      },
+      {
+       "t": 1422,
+       "text": "Mẹ chị Phương từng uống thuốc giảm đau khớp gây tích nước, phù mặt và phù tay chân; bác sĩ đoán đó là corticoid. Ông nói dùng corticoid lâu sẽ gây suy tuyến thượng thận, có hàng chục biến chứng và tác dụng không mong muốn, để lại hậu quả nặng nề; người bệnh đau không chịu nổi nhưng sợ không dám dùng thuốc hay đi viện."
+      },
+      {
+       "t": 1485,
+       "text": "Hôm nay đầu tháng 9 dương lịch nhưng theo âm lịch là cuối tháng 7 (24 tháng 7 âm lịch). Tháng 7 âm lịch là tháng Vu Lan báo hiếu, tháng cô hồn, gắn với truyện Ngưu Lang Chức Nữ; lễ Vu Lan chính vào 15 tháng 7 âm lịch nhưng cả tháng đều là tháng báo hiếu cha mẹ, đặc biệt là mẹ."
+      },
+      {
+       "t": 1549,
+       "text": "Báo hiếu bằng cách chăm sóc mẹ cả thể chất, tinh thần và các vấn đề đời sống. Phong tục cài hoa hồng lên áo: hoa đỏ nếu mẹ còn sống, hoa trắng nếu mẹ đã mất."
+      },
+      {
+       "t": 1580,
+       "text": "Báo hiếu còn thể hiện qua việc thiện nguyện, ăn uống thanh đạm, ăn chay, bữa ăn hòa hợp cân đối, lên chùa thắp hương cầu nguyện, làm việc thiện."
+      },
+      {
+       "t": 1612,
+       "text": "Về phóng sinh: cần làm đúng cách, không phóng sinh bừa bãi gây ô nhiễm môi trường và làm các con vật đau đớn (mua chỗ này, thả thượng nguồn rồi bị bắt lại ở hạ nguồn); không phóng sinh theo phong trào, để chụp ảnh, quay clip đăng mạng xã hội. Việc tốt nên làm âm thầm."
+      },
+      {
+       "t": 1643,
+       "text": "Các việc thiện như giúp người khó khăn, ngày xưa nấu cháo thí cúng cô hồn, nay vẫn còn cháo thí, cho tiền, thức ăn, thực phẩm. Đây là nét văn hóa nhớ cội nguồn của tháng 7."
+      },
+      {
+       "t": 1674,
+       "text": "Những việc này là chăm sóc sức khỏe phần tâm và trí, còn kênh hướng tới chăm sóc phần thân bằng bổ sung đầy đủ vi chất để thoát các bệnh tật kéo dài nhiều năm."
+      },
+      {
+       "t": 1706,
+       "text": "Trường hợp khán giả Nguyễn Hải Triều bị viêm xoang: bác sĩ nói viêm xoang thuộc chuyên khoa tai mũi họng, khiến người bệnh chán nản, bế tắc. Trong ngành y có câu 'lai dai như tai mũi họng': viêm họng mãn, viêm tai, viêm xoang hay tái đi tái lại, ngày xưa mặc định là gần như không khỏi."
+      },
+      {
+       "t": 1739,
+       "text": "Nay nhiều người viêm họng, ho, hắng giọng nhiều năm, chữa đủ thuốc đông y tây y vẫn bế tắc, nhưng sau bổ sung vi chất thì khỏi."
+      },
+      {
+       "t": 1769,
+       "text": "Bác sĩ đảm bảo hầu hết người viêm họng mãn tính, nếu bổ sung vi chất đúng và đủ, chỉ 6 tháng đến 1 năm sẽ khác hoàn toàn và gần như không còn viêm họng. Theo ông, đa số viêm họng là do thiếu vi chất, và thiếu vi chất gây trào ngược dạ dày thực quản nên bệnh lai dai."
+      }
+     ]
+    },
+    {
+     "start": 5401,
+     "end": 5998,
+     "title": "Viêm xoang, trào ngược dạ dày thực quản và vai trò của vi chất",
+     "points": [
+      {
+       "t": 5401,
+       "text": "Sau khi bổ sung đủ vi chất và giải quyết được trào ngược dạ dày thực quản thì sẽ hết viêm họng tái đi tái lại (ngứa họng, khó chịu, hôi miệng). Nếu không giải quyết thì tình trạng này kéo dài cả đời, làm người bệnh mất tự tin."
+      },
+      {
+       "t": 5432,
+       "text": "Ca khán giả Nguyễn Hải Triều bị viêm xoang nặng, mỗi tuần phải chọc hút một lần, dùng rất nhiều kháng sinh và thuốc chống viêm. Bác sĩ nhớ ngày xưa điều trị viêm xoang phải dùng corticoid hạ liều bậc thang, ngắt quãng, kèm kháng sinh, mỗi 2-3 tuần một đơn mà vẫn không khỏi; người bệnh đau, mệt, khạc mủ, hơi thở hôi đến mức đứng cách 1-2 m dù đeo khẩu trang vẫn ngửi thấy."
+      },
+      {
+       "t": 5493,
+       "text": "Trước đây viêm xoang được cho là do cơ địa dị ứng, nhưng thực tế rất nhiều người bổ sung vi chất xong thì khỏi viêm xoang sau nhiều năm bị bệnh. Lý do: viêm xoang do thiếu vi chất, và viêm xoang còn nằm trong bệnh cảnh trào ngược dạ dày thực quản."
+      },
+      {
+       "t": 5524,
+       "text": "Trào ngược dạ dày thực quản liên quan tới khoảng 60 căn bệnh khác nhau, trong đó có viêm họng và viêm xoang; bản thân trào ngược lại do thiếu vi chất hoặc dùng vi chất sai."
+      },
+      {
+       "t": 5555,
+       "text": "Để lập lại cân bằng đường ruột và nhu động ruột thì cần bổ sung magie (magnesium glycinate/citrate), magie oxit và canxi citrat; khi nhu động ruột được lập lại thì không còn trào ngược, từ đó giải quyết được viêm họng, viêm xoang."
+      },
+      {
+       "t": 5586,
+       "text": "Khán giả Hải Triều nhiều khả năng bị viêm xoang hàm hoặc xoang sàng, là những xoang hay viêm và khó điều trị."
+      },
+      {
+       "t": 5616,
+       "text": "Xoang hàm là xoang lớn nhất, nằm ở hai bên gò má thuộc xương hàm trên (xương hàm dưới không có xoang nên chuyên môn chỉ cần gọi là xoang hàm). Khi viêm, ấn vào chỗ hơi hõm ở gò má sẽ tức, đau lan cả vùng mặt; huyệt này cũng là một huyệt bấm khi viêm xoang."
+      },
+      {
+       "t": 5668,
+       "text": "Xoang trán nằm phía trên, vùng đầu lông mày, ấn vào cũng đau tức và sau đó dễ chịu."
+      },
+      {
+       "t": 5679,
+       "text": "Xoang sàng nằm ngăn giữa mũi (phía trên) và miệng (phía dưới); xoang bướm nằm sâu giữa hộp sọ. Có 5 xoang nhưng cần nắm ít nhất 4 xoang này."
+      },
+      {
+       "t": 5710,
+       "text": "Trong 4 xoang, xoang hàm dễ viêm nhất và khó điều trị nhất, thứ hai là xoang sàng. Lý do thứ nhất: xoang hàm có kích thước lớn nhất."
+      },
+      {
+       "t": 5741,
+       "text": "Lý do thứ hai: lỗ thoát dịch của xoang hàm nằm ở vị trí cao nhất của hộp xoang và thông với mũi, nên dịch từ mũi dễ chảy vào mà dịch trong xoang lắng xuống, không thoát ra được."
+      },
+      {
+       "t": 5805,
+       "text": "Lý do thứ ba: xoang hàm nằm sát răng nanh và các răng hàm phía trên; có bệnh nhân chân răng chui hẳn vào xoang (bác sĩ gặp rất nhiều khi chụp CT). Răng hay viêm nhiễm, viêm quanh cuống, sâu, viêm nha chu do thiếu vi chất, nên vi khuẩn từ chân răng đi vào xoang gây bệnh."
+      },
+      {
+       "t": 5838,
+       "text": "Khi bổ sung vi chất thì răng chắc khỏe, hết lung lay, hết viêm lợi và hôi miệng, nhờ đó tránh được viêm xoang."
+      },
+      {
+       "t": 5868,
+       "text": "Thứ tự xoang dễ tổn thương: xoang hàm, xoang sàng, xoang trán, xoang bướm. Các xoang thông với nhau, và tai, mũi, họng, mắt cũng thông nhau (ví dụ nhỏ mắt hoặc nhỏ mũi thì thấy đắng trong miệng; nằm ngửa có thể trào nước mắt qua ống lệ tị), nên viêm một nơi dễ kéo theo tổn thương nơi khác."
+      },
+      {
+       "t": 5918,
+       "text": "Xoang sàng là xoang bị nhiều nhất. Trước đây phải điều trị đi điều trị lại bằng kháng sinh, chống viêm, corticoid, hút xoang; nhưng rất nhiều người sau khi bổ sung vi chất thì khỏi hẳn, có người bổ sung 2 năm thì xoang hết hoàn toàn."
+      },
+      {
+       "t": 5943,
+       "text": "Nguyên nhân gốc là thiếu vi chất ở mức tế bào dẫn tới hàng loạt bệnh, quan trọng nhất là trào ngược dạ dày thực quản, từ đó gây viêm tai, viêm xoang, viêm họng, viêm răng và cả tổn thương mắt. Ngày xưa thường đổ cho dị ứng và thời tiết."
+      },
+      {
+       "t": 5963,
+       "text": "Thời tiết thay đổi (giao mùa hè-thu, nắng mưa thất thường, trời ẩm) làm cơ thể tiêu thụ rất nhiều vi chất, đặc biệt là magie."
+      }
+     ]
+    },
+    {
+     "start": 6000,
+     "end": 6597,
+     "title": "Ung thư vú thể tam âm: ba ổ khóa và 'ngôi nhà hoang'",
+     "points": [
+      {
+       "t": 1600,
+       "text": "Thiếu vi chất khiến cơ thể uể oải, ốm yếu, mệt mỏi và sinh ra nhiều bệnh khác như trào ngược dạ dày thực quản, tổn thương tế bào ở nhiều nơi. Bổ sung vi chất giúp cắt vòng xoắn bệnh lý từ gốc tế bào, không chỉ ở xương khớp, xoang, đường ruột hay tâm sinh lý."
+      },
+      {
+       "t": 1830,
+       "text": "Nếu chỉ đi hút xoang, điều trị triệu chứng, người bệnh thường đã dùng nhiều corticoid (dùng lâu là thảm họa), thuốc giảm đau chống viêm và kháng sinh. Những thứ này là chất độc, lại làm thiếu thêm vi chất giải độc, tạo vòng luẩn quẩn; vì vậy bổ sung vi chất là 'đồ ăn thuốc uống'."
+      },
+      {
+       "t": 1893,
+       "text": "Một khán giả có người thân bị ung thư vú; sau khi cả gia đình bổ sung vi chất, nhiều bệnh tật được cải thiện và người nhà khống chế được bệnh, cuộc sống tốt."
+      },
+      {
+       "t": 1933,
+       "text": "Chị Trần Thị Kim Lan (đã có hồ sơ ở số 125) quên cung cấp bệnh nền quan trọng là ung thư vú. Bác sĩ khuyên khi gửi hồ sơ sức khỏe cần cung cấp đầy đủ thông tin vì điều đó quan trọng cho chính người bệnh."
+      },
+      {
+       "t": 1960,
+       "text": "Chị Kim Lan phẫu thuật tháng 10/2022, kết thúc liệu trình điều trị tháng 1/2023, thể tam âm, giai đoạn 3 (giai đoạn muộn), nên chắc chắn rất lo lắng."
+      },
+      {
+       "t": 2586,
+       "text": "Ung thư vú thể tam âm gây lo lắng vì ba đặc điểm: rất dễ tái phát, dễ di căn và mức độ ác tính cao. Người bệnh cần hiểu rõ và có kiến thức để khống chế, không tái phát, không di căn."
+      },
+      {
+       "t": 2647,
+       "text": "Ví dụ: tế bào ung thư vú như một ngôi nhà có ba cánh cửa với ba ổ khóa: estrogen, progesterone (hai hormone buồng trứng) và protein kích thích tăng trưởng HER2."
+      },
+      {
+       "t": 2679,
+       "text": "Estrogen tăng từ ngày đầu kỳ kinh, lên đỉnh giữa kỳ (ngày 14 của chu kỳ 28 ngày) rồi giảm dần đến hết chu kỳ, theo dạng hình sin."
+      },
+      {
+       "t": 2710,
+       "text": "Progesterone ngược lại: giảm thấp nhất ở giữa kỳ kinh, rồi tăng lên ở nửa sau chu kỳ để giúp thai làm tổ. Hai hormone buồng trứng có xu hướng ngược nhau."
+      },
+      {
+       "t": 2772,
+       "text": "HER2 là protein kích thích tăng trưởng của tế bào ung thư vú, là ổ khóa thứ ba."
+      },
+      {
+       "t": 2803,
+       "text": "Mỗi ổ khóa có thể có (dương tính) hoặc không có (âm tính). Nếu cả ba không có thì gọi là tam âm. Có ổ khóa thì chỉ cần dùng đúng chìa khóa để mở và khống chế tế bào."
+      },
+      {
+       "t": 2867,
+       "text": "Nếu dương tính, bác sĩ dùng nội tiết tố để ức chế estrogen/progesterone không cho tăng nữa, và dùng thuốc điều trị đích để giải quyết protein HER2."
+      },
+      {
+       "t": 2898,
+       "text": "Ung thư vú dương tính với các thành phần này thì tiên lượng tốt, điều trị hiệu quả, dễ khống chế; đó là may mắn trong cái không may của người bị ung thư."
+      },
+      {
+       "t": 2930,
+       "text": "Tam âm ví như ngôi nhà hoang, không có ổ khóa nào để tác động, nên phức tạp hơn, ác tính cao, dễ di căn, dễ tái phát; còn dương tính là ngôi nhà có chủ, có khóa, có chìa giải quyết dễ dàng."
+      },
+      {
+       "t": 2985,
+       "text": "Chị Kim Lan thuộc tình huống 'ngôi nhà hoang'. Khi chẩn đoán, bác sĩ làm xét nghiệm hóa mô miễn dịch đầu tiên để xem tế bào ung thư có ba cánh cửa/ba ổ khóa (estrogen, progesterone, HER2) hay không; nếu có thì dễ điều trị."
+      }
+     ]
+    },
+    {
+     "start": 6600,
+     "end": 7197,
+     "title": "Xét nghiệm ung thư vú tam âm, gen BRCA và CA 15-3",
+     "points": [
+      {
+       "t": 3000,
+       "text": "Nếu không có ba ổ khóa (ba thụ thể) thì việc điều trị khó khăn, phức tạp; vì vậy bác sĩ cần làm xét nghiệm hóa mô miễn dịch để xem có ba ổ khóa này hay không."
+      },
+      {
+       "t": 3000,
+       "text": "Xét nghiệm thứ hai là kiểm tra 'sổ hộ khẩu' của ngôi nhà hoang (khối ung thư), tức xét nghiệm gen, để biết 'chủ nhà' là loại tội phạm nào; gen cần tìm là BRCA1 và BRCA2, những gen đột biến liên quan ung thư vú."
+      },
+      {
+       "t": 3094,
+       "text": "Khi xác định được gen đột biến, bác sĩ sẽ điều trị đích hoặc hóa chất nhắm đúng gen đó để tiêu diệt, khống chế và không cho khối u phát triển."
+      },
+      {
+       "t": 3094,
+       "text": "Tóm lại: hóa mô miễn dịch để xem có ổ khóa không; nếu có ổ khóa thì dễ, chỉ cần dùng hormone hoặc thuốc đích. Xét nghiệm gen để xác định rõ đối tượng gây bệnh."
+      },
+      {
+       "t": 3125,
+       "text": "Nếu có đột biến BRCA1/BRCA2, mẹ có thể truyền cho cả con gái lẫn con trai, nên cả hai đều phải được theo dõi và giải quyết."
+      },
+      {
+       "t": 3157,
+       "text": "Ví dụ một nữ diễn viên điện ảnh Mỹ nổi tiếng: bản thân chưa bị ung thư nhưng mẹ đã mất vì ung thư; xét nghiệm gen thấy mang đột biến nên cô chấp nhận cắt cả hai vú và buồng trứng để phòng ngừa."
+      },
+      {
+       "t": 3188,
+       "text": "Gen đột biến này gây ung thư vú ở nữ (nam giới cũng có thể bị nhưng ít hơn), ngoài ra còn ung thư buồng trứng, ung thư tụy và ung thư tuyến tiền liệt."
+      },
+      {
+       "t": 3188,
+       "text": "Nam giới mang gen này nên đi khám mỗi 3–6 tháng để phát hiện ung thư vú, tụy, tuyến tiền liệt; nữ cần theo dõi ung thư buồng trứng, vú và tụy."
+      },
+      {
+       "t": 3219,
+       "text": "Để phòng cho con cháu, cần bổ sung vi chất để cơ thể không bị đột biến gen; khi đã đột biến và thành ung thư thì khác. Lý do đột biến sẽ được bác sĩ nói tiếp ở phần ung thư vú sau."
+      },
+      {
+       "t": 3249,
+       "text": "Với chị Trần Thị Kim Lan, ung thư là thể tam âm (hóa mô miễn dịch cho thấy 'ngôi nhà hoang'); chị chưa cung cấp kết quả BRCA1/2 cũng như lộ trình điều trị chi tiết nên chưa đủ thông tin để kết luận hết. Một yếu tố rất quan trọng để khống chế bệnh là bổ sung vi chất đầy đủ."
+      },
+      {
+       "t": 3281,
+       "text": "Chị Lan lo lắng về dấu ấn ung thư CA 15-3, xét nghiệm dao động 35–42 từ trước phẫu thuật đến nay."
+      },
+      {
+       "t": 3313,
+       "text": "Ngưỡng CA 15-3: dưới 30 là bình thường; 30–40 là vùng vàng; trên 40 bắt đầu chuyển đỏ, có dấu hiệu nguy hiểm."
+      },
+      {
+       "t": 3344,
+       "text": "CA 15-3 cũng có thể tăng trong viêm tuyến vú, các nhân xơ, tổn thương tuyến vú và nhiều vấn đề khác; điều đáng lo là khi xét nghiệm theo thời gian số tăng dần và chuyển sang vùng đỏ."
+      },
+      {
+       "t": 3377,
+       "text": "Từ năm 2022 đến nay chỉ số của chị ổn định ở 35–42, nằm trong vùng vàng, chưa nói lên điều gì xấu; chị không cần quá lo lắng. Điều đáng mừng là chỉ số không tăng và chị đã phẫu thuật, hoàn tất liệu trình ung thư vú (tháng 1 đến tháng 5/2023)."
+      },
+      {
+       "t": 3439,
+       "text": "Chị có kiến thức tốt về vi chất: đã mua được canxi tốt và Omega-3 có tỉ lệ DHA khá cao; bác sĩ cho rằng chị có thể khống chế bệnh rất tốt."
+      },
+      {
+       "t": 3469,
+       "text": "Bác sĩ kể nhiều bệnh nhân ung thư sau khi bổ sung vi chất thay đổi ngoạn mục, ví dụ người ung thư não nằm một chỗ, đau đớn thì giảm đau đầu, hết mệt mỏi chán nản, vui vẻ hơn, chất lượng và thời gian sống cải thiện, dù không nói là khỏi hẳn."
+      },
+      {
+       "t": 3501,
+       "text": "Cũng có người ung thư phổi giai đoạn rất muộn, không còn phương pháp điều trị, sau khi bổ sung vi chất thì dần ổn định."
+      },
+      {
+       "t": 3532,
+       "text": "Ung thư không phải 'con ngáo ộp'; quá sợ và lo lắng sẽ tiêu tốn vi chất, làm hệ miễn dịch suy yếu, khiến tế bào ung thư dễ bùng phát và tấn công."
+      },
+      {
+       "t": 3563,
+       "text": "Bổ sung vi chất giúp hệ miễn dịch tốt lên để tiêu diệt tế bào ung thư, hoặc ít nhất khống chế không cho phát triển."
+      },
+      {
+       "t": 3593,
+       "text": "Lời khuyên cho chị Lan: yên tâm theo phác đồ và theo dõi chặt chẽ của bác sĩ ung thư, đồng thời bổ sung vi chất tốt, sống thanh thản, làm nhiều việc tốt."
+      }
+     ]
+    },
+    {
+     "start": 7201,
+     "end": 7799,
+     "title": "Tổng kết bình luận khán giả và mở hồ sơ chị Tuyết Mai (sỏi san hô, bệnh thận)",
+     "points": [
+      {
+       "t": 7201,
+       "text": "Chìa khóa để chiến thắng ung thư là thanh lọc tâm sinh lý, sống tích cực, làm việc tốt, lan tỏa điều tốt đẹp, đồng thời phải hiểu rõ các vấn đề và căn bệnh của cơ thể mình; ung thư vú không khó hiểu nếu tiếp cận đúng cách."
+      },
+      {
+       "t": 7231,
+       "text": "Trong số phát sóng này có sáu bình luận của khán giả về kết quả sau khi dùng vi chất và xem kênh; bác sĩ cảm ơn và mong khán giả tiếp tục bình luận để chọn ra những trường hợp nhiều thông tin, cảm xúc để phân tích."
+      },
+      {
+       "t": 7262,
+       "text": "Bác sĩ khẳng định đọc hầu hết mọi bình luận rất kỹ, kể cả bình luận chửi, và sẽ đọc dần những bình luận cũ chưa kịp thả tim hay like; chửi không làm bác sĩ lay động."
+      },
+      {
+       "t": 7324,
+       "text": "Con đường của kênh cần thời gian 10 năm để có câu trả lời; mới đi được gần 2 năm rưỡi (còn 11 ngày nữa), và những thay đổi ngoạn mục của bệnh nhân là câu trả lời xác đáng rằng hướng đi là đúng."
+      },
+      {
+       "t": 7355,
+       "text": "Bác sĩ tin y học sẽ dần đi theo hướng chăm sóc sức khỏe toàn diện dựa trên y học tế bào, xử lý tổn thương từ cấp độ tế bào, chứ không chỉ thấy đau đâu chữa đó (viêm xoang cho kháng sinh, corticoid, giảm đau; đau khớp cho giảm đau, corticoid)."
+      },
+      {
+       "t": 7386,
+       "text": "Nếu không giải quyết căn nguyên (bỏ lectin, ăn cân đối, bổ sung đủ vi chất) thì không hết được đau khớp; ví dụ một khán giả đau khớp đến mức sợ không dám đi bệnh viện hay uống thuốc, đêm không ngủ, sau khi bổ sung vi chất đã khỏi trên 90%, và bác sĩ chưa coi là xong cho đến khi hết đau hẳn."
+      },
+      {
+       "t": 7416,
+       "text": "Khoảng 80–90% bệnh nhân vào khám chưa cần phác đồ chuyên dụng của y khoa, chỉ cần bổ sung vi chất và thay đổi lối sống; vi chất là nền tảng cơ bản."
+      },
+      {
+       "t": 7447,
+       "text": "Thứ tự cần bổ sung: magie đầu tiên, tiếp theo canxi, rồi vitamin D3 – bộ ba tam giác vàng; nhưng không tách rời các chất khác, chỉ bổ sung riêng vitamin D hoặc canxi-magie hay chỉ bộ ba này thì chỉ đỡ phần nào, hiệu quả không tốt."
+      },
+      {
+       "t": 7467,
+       "text": "Các nhóm tiếp theo gồm vitamin tổng hợp (chú ý nhóm B thể hoạt động, cực kỳ quan trọng), vitamin C, kẽm, và nhóm thứ bảy là omega 3."
+      },
+      {
+       "t": 7490,
+       "text": "Vitamin B8 thực chất không phải B8 mà là inositol, xếp vào B8 không phù hợp lắm; chất này đang nổi lên và bác sĩ tiên lượng 5–10 năm nữa sẽ rất quan trọng với sức khỏe, nên cần tìm hiểu ngay để ứng dụng vào các trường hợp bệnh khó."
+      },
+      {
+       "t": 7549,
+       "text": "Mở phần hồ sơ khán giả Trần Thị Tuyết Mai (sinh 1974, 52 tuổi), gửi thư mong bác sĩ phân tích bức tranh sức khỏe toàn diện; chỉ số cơ thể: cao 1,49 m, nặng 46 kg, ba vòng 86–76–86 cm, vòng đùi 43 cm, vòng cánh tay 25,5 cm."
+      },
+      {
+       "t": 7614,
+       "text": "Xét nghiệm tại hai bệnh viện tuyến cuối cho thấy huyết học, đường, mỡ máu, chức năng gan, dự trữ sắt, kẽm, đồng, vitamin B12, vitamin D và tuyến giáp (sau phẫu thuật ung thư thể nhú năm 2023) đều trong giới hạn bình thường."
+      },
+      {
+       "t": 7644,
+       "text": "Vấn đề tập trung ở hệ tiết niệu: siêu âm nhu mô hai thận tăng âm, nang thận hai bên, sỏi san hô thận trái kích thước 50 mm; nhiễm trùng tiểu nặng với bạch cầu nước tiểu 842, hồng cầu 81; protein niệu vượt ngưỡng; eGFR giảm còn 70, cho thấy bệnh thận mạn tính tổn thương thầm lặng."
+      },
+      {
+       "t": 7679,
+       "text": "Bác sĩ viết bản nhận xét tặng chị, liên hệ tâm lý, lối sống, áp lực vô hình, tính cách trách nhiệm, nhẫn nhịn với bệnh lý hiện tại; nội dung mở đầu mô tả chị là người chỉn chu, giàu trách nhiệm, hay gánh vác lo toan cho người thân mà quên chăm sóc chính mình."
+      }
+     ]
+    },
+    {
+     "start": 7801,
+     "end": 8396,
+     "title": "Phân tích thể trạng, nội tiết và nguy cơ thận–tiết niệu của chị Mai, 52 tuổi",
+     "points": [
+      {
+       "t": 4201,
+       "text": "Người phụ nữ nhạy cảm, yêu tự do nhưng mang trách nhiệm lớn; những nỗi niềm dồn nén nhiều thập kỷ không có lối thoát được chuyển hóa thành các rối loạn sinh học. Ở tuổi 52 hệ nội tiết có nhiều bước ngoặt, miễn dịch và khả năng tự chữa lành bắt đầu suy yếu."
+      },
+      {
+       "t": 4262,
+       "text": "Chỉ số cơ thể chị Mai: cao 1,49 m, nặng 46 kg, BMI 20,72 (lý tưởng với phụ nữ châu Á, không béo phì cũng không gầy); nhưng chuyển hóa có biến động đáng chú ý."
+      },
+      {
+       "t": 4293,
+       "text": "Ba vòng 86–76–86 cm; WHR (eo/mông) = 76/86 = 0,88, vượt ngưỡng 0,80 ở nữ, cảnh báo mỡ trung tâm (béo bụng) và tăng nguy cơ rối loạn chuyển hóa. Tỉ lệ eo/chiều cao = 0,51, trong khi ngưỡng an toàn là dưới 0,50."
+      },
+      {
+       "t": 4324,
+       "text": "Vòng đùi 43 cm và vòng cánh tay 25,5 cm cho thấy khối cơ ngoại vi (cơ tay, đùi, mông) có xu hướng teo nhẹ theo thoái hóa tuổi tác, làm giảm khả năng tiêu thụ glucose của cơ và giảm độ bền thể lực."
+      },
+      {
+       "t": 4386,
+       "text": "Cơ chế thứ nhất là sụt giảm estrogen: khi trẻ, estrogen điều phối mỡ phân bố ở dưới da, mông, đùi; ở tuổi 52 estrogen giảm làm mất cơ chế này nên mỡ dồn vào khoang bụng bao quanh tạng, đồng thời giảm tổng hợp protein cơ khiến cơ tay và đùi mỏng đi."
+      },
+      {
+       "t": 4418,
+       "text": "Cơ là cơ quan tiêu thụ glucose và năng lượng chính; khi khối cơ ngoại vi giảm và thiếu vận động kháng lực, năng lượng dư dễ chuyển thành mỡ nội tạng. Ít lao động chân tay và thiếu bài tập tăng cơ làm quá trình tích mỡ trung tâm và teo cơ tay chân nhanh hơn."
+      },
+      {
+       "t": 4448,
+       "text": "Cơ chế thứ hai là cortisol: tế bào mỡ nội tạng vùng bụng có mật độ thụ thể cortisol cao hơn mỡ dưới da; cortisol do thượng thận tiết khi căng thẳng. Cortisol cao kéo dài đưa cơ thể vào trạng thái báo động tích lũy năng lượng, giảm tổng hợp protein tái tạo cơ ngoại vi và ưu tiên tích mỡ vùng bụng."
+      },
+      {
+       "t": 4479,
+       "text": "Chị Mai chỉn chu, trách nhiệm, lo cho người thân, nhạy cảm, hay nhẫn nhịn và giấu tâm sự; sự mất cân bằng giữa mong muốn tự do nội tâm và áp lực trách nhiệm tự đặt ra khiến thần kinh nội tiết luôn ở trạng thái báo động nhẹ, cortisol duy trì cao và thúc đẩy tích mỡ nội tạng theo thời gian."
+      },
+      {
+       "t": 4541,
+       "text": "Mỡ nội tạng tăng cùng giảm khối cơ không chỉ đổi vóc dáng mà còn làm tăng áp lực ổ bụng, có thể chèn ép nhẹ mạch máu nuôi thận và vùng niệu sinh dục, giảm lưu thông tuần hoàn tối ưu ở các cơ quan này."
+      },
+      {
+       "t": 4572,
+       "text": "Về xét nghiệm: huyết học, chuyển hóa đường, mỡ máu, chức năng gan đều bình thường; kho dự trữ tạo máu vững, nguy cơ tiểu đường và xơ vữa mạch thấp."
+      },
+      {
+       "t": 4600,
+       "text": "Sau phẫu thuật ung thư tuyến giáp và điều trị I-131 năm 2023, các chỉ số tuyến giáp ổn định trong giới hạn an toàn, liệu pháp hormone thay thế phát huy hiệu quả tối ưu."
+      },
+      {
+       "t": 4624,
+       "text": "Ung thư tuyến giáp thể nhú năm 2023 có liên hệ nhân quả với lối sống và tâm lý qua ba gốc rễ. Thứ nhất là dồn nén cảm xúc: tuyến giáp ở cổ, trung tâm biểu đạt và tiếng nói nội tâm; nhẫn nhịn, giấu nỗi niềm làm cảm xúc tiêu cực bị nén, ngưng trệ dòng năng lượng và tạo áp lực sinh học lên tế bào giáp."
+      },
+      {
+       "t": 4636,
+       "text": "Thứ hai là căng thẳng mãn tính và suy giảm miễn dịch: lo âu, nghĩ nhiều làm cortisol tăng liên tục, làm kiệt quệ hàng rào giám sát miễn dịch nên cơ thể không phát hiện và tiêu diệt kịp thời các tế bào đột biến."
+      },
+      {
+       "t": 4666,
+       "text": "Thứ ba là lối sống quá tải và thiếu vi chất: thức khuya, ôm đồm công việc ép tuyến giáp và động cơ chuyển hóa làm việc quá công suất; thiếu các vi chất bảo vệ ADN như selen, kẽm, vitamin D, C, E làm tăng stress oxy hóa và thúc đẩy hình thành khối u."
+      },
+      {
+       "t": 4699,
+       "text": "Khối u giáp năm 2023 là tiếng kêu cứu đầu tiên của cơ thể; nếu gốc rễ gồng mình, nhẫn nhịn, quên chăm sóc bản thân chưa được giải tỏa, sự mất cân bằng sẽ chuyển sang cơ quan yếu tiếp theo là hệ thận–tiết niệu, trọng tâm cần chú ý trong hồ sơ của chị."
+      },
+      {
+       "t": 4731,
+       "text": "Siêu âm thận: sỏi san hô thận trái kích thước lớn 50 mm, nhu mô thận tăng âm, dấu hiệu viêm thận mạn tính. Nước tiểu: bạch cầu 842 tế bào, hồng cầu 81 tế bào, nitrit dương tính (chỉ điểm nhiễm trùng tiểu)."
+      },
+      {
+       "t": 4746,
+       "text": "Chức năng lọc cầu thận: protein niệu 0,35 g/l, UPCR 0,35 (bình thường dưới 0,15); creatinin máu khoảng 75,8–83; eGFR giảm còn 70 (chuẩn trên 90). Các bất thường này có mối quan hệ nhân quả chuỗi chặt chẽ, với sỏi san hô 50 mm là cấu trúc gây nhiễm trùng và chảy máu vi thể."
+      }
+     ]
+    },
+    {
+     "start": 8400,
+     "end": 8998,
+     "title": "Ca sỏi san hô thận trái của chị Mai: nguyên nhân và kế hoạch chăm sóc",
+     "points": [
+      {
+       "t": 1200,
+       "text": "Khối sỏi cứng, góc cạnh cắm sâu vào hệ thống đài bể thận trái, liên tục cọ sát niêm mạc đường tiết niệu nên gây xuất huyết vi thể (hồng cầu 81 tế bào)."
+      },
+      {
+       "t": 1210,
+       "text": "Sỏi gây tắc nghẽn cơ học, cản dòng chảy nước tiểu và tạo vùng ứ đọng; đây là môi trường lý tưởng cho vi khuẩn bùng phát, gây nhiễm trùng niệu cấp hoặc bán cấp, với bạch cầu tăng lên 842 tế bào."
+      },
+      {
+       "t": 1230,
+       "text": "Nhiễm trùng kéo dài gây viêm mạn tính, cộng áp lực ứ đọng nước tiểu làm tổn thương màng lọc cầu thận; màng lọc hở khiến protein rò rỉ ra nước tiểu (protein niệu 0,35)."
+      },
+      {
+       "t": 1262,
+       "text": "Viêm nhiễm dai dẳng và sỏi phá dần các đơn vị chức năng thận, dẫn đến xơ hóa nhu mô (siêu âm nhu mô tăng âm) và eGFR giảm xuống 70 ml/phút/1,73 m², dấu hiệu điển hình của bệnh thận mạn giai đoạn 2."
+      },
+      {
+       "t": 1294,
+       "text": "Sỏi san hô 50 mm, viêm thận mạn và giảm chức năng lọc không xuất hiện ngẫu nhiên mà là kết quả tích tụ lâu ngày từ tính cách, tâm sinh lý và lối sống, thể hiện mối liên hệ giữa tâm thần và thể chất."
+      },
+      {
+       "t": 1305,
+       "text": "Theo quan niệm y học cổ truyền, thận chủ thủy, chủ sự cất giữ, lọc rửa và quản lý nỗi sợ; người phụ nữ luôn gồng mình, ôm đồm, nghĩ cho người khác mà quên bản thân khiến dòng thủy ngưng trệ, lắng đọng thành đá."
+      },
+      {
+       "t": 1326,
+       "text": "Chị Mai có tâm hồn tinh tế, yêu tự do nhưng thực tế lại chu đáo, hay nhẫn nhịn, giấu cảm xúc, lo trước cái lo của thiên hạ; mâu thuẫn này gây căng thẳng thần kinh mạn tính (stress âm thầm)."
+      },
+      {
+       "t": 1357,
+       "text": "Căng thẳng kích hoạt hệ thần kinh giao cảm liên tục, làm co thắt mạch máu nhỏ nuôi thận, giảm dòng máu đến lọc ở cầu thận, đổi pH nước tiểu và giảm nhịp co bóp niệu quản; ứ đọng tinh thần phản chiếu ứ đọng nước tiểu trong bể thận."
+      },
+      {
+       "t": 1388,
+       "text": "Thói quen thiếu nước và nhịn tiểu: do bận rộn chị quên uống nước hoặc nhịn tiểu, nước tiểu cô đặc, tinh thể canxi, oxalat không được rửa trôi mà kết tinh thành mầm sỏi; nước tiểu lưu lâu trong bể thận tạo thời gian cho tinh thể bám và lớn thành sỏi 50 mm."
+      },
+      {
+       "t": 1421,
+       "text": "Uống nước dồn dập: chỉ uống khi quá khát và uống một ly lớn khiến thận quá tải đột ngột, thay vì dòng chảy nhẹ nhàng liên tục cả ngày để rửa trôi lắng cặn."
+      },
+      {
+       "t": 1432,
+       "text": "Giấc ngủ chập chờn do lo âu, suy nghĩ ban đêm làm xáo trộn nhịp sinh học, giảm tái tạo tế bào nhu mô thận và suy giảm hàng rào miễn dịch niêm mạc tiết niệu, tạo điều kiện cho vi khuẩn xâm nhập gây nhiễm trùng."
+      },
+      {
+       "t": 1452,
+       "text": "Thiếu hụt vi chất nhiều năm làm mất hàng rào tự nhiên chống kết tinh sỏi trong nước tiểu, khiến tế bào biểu mô thận bị stress oxy hóa và tổn thương từ cấp độ tế bào."
+      },
+      {
+       "t": 1485,
+       "text": "Các điểm tế bào suy thoái trở thành nhân mầm để tinh thể khoáng chất bám dính, tích tụ thành sỏi san hô; miễn dịch niêm mạc suy yếu làm nhiễm trùng bùng phát (bạch cầu 842) và giảm chức năng lọc là hậu quả tất yếu."
+      },
+      {
+       "t": 1517,
+       "text": "Khối sỏi là sản phẩm kết tinh của những nỗi niềm nén chặt, những ngày quên uống nước, thiếu vi chất và quên chăm sóc bản thân; đó là bài học nhân quả cơ thể nhắc chị quay về tự chữa lành."
+      },
+      {
+       "t": 1548,
+       "text": "Kế hoạch chăm sóc toàn diện kết hợp y khoa hiện đại, dinh dưỡng chuẩn xác và phục hồi tâm sinh lý nhằm giải quyết sỏi, dập tắt viêm nhiễm và bảo tồn chức năng thận còn lại."
+      },
+      {
+       "t": 1558,
+       "text": "Chị cần khám và tư vấn trực tiếp bác sĩ ngoại khoa tiết niệu tuyến cuối tại bệnh viện tuyến trung ương để đánh giá sỏi san hô thận trái."
+      },
+      {
+       "t": 1579,
+       "text": "Ưu tiên phương pháp xâm lấn tối thiểu nhưng điều trị triệt để như lấy sỏi qua da đường hầm nhỏ, giúp loại bỏ tối đa sỏi, giải phóng tắc nghẽn và bảo vệ nhu mô thận lành."
+      },
+      {
+       "t": 1595,
+       "text": "Tuân thủ phác đồ của bác sĩ nội thận để đưa bạch cầu 842 về an toàn, kiểm soát protein niệu 0,35, phục hồi độ lọc cầu thận và làm chậm tiến trình suy thận."
+      },
+      {
+       "t": 1611,
+       "text": "Dinh dưỡng cân đối, ăn thanh đạm, giảm muối, kiểm soát lượng đạm vừa phải, hạn chế thực phẩm giàu oxalat."
+      },
+      {
+       "t": 1626,
+       "text": "Uống nước như một liệu pháp: 2 đến 2,5 lít mỗi ngày, nhấp từng ngụm nhỏ liên tục từ sáng đến tối để tạo dòng chảy nhẹ rửa trôi lắng cặn, tuyệt đối không uống dồn dập."
+      },
+      {
+       "t": 1650,
+       "text": "Bổ sung đủ nhóm vi chất thiết yếu gồm magie, canxi, vitamin D, vitamin tổng hợp, vitamin C, kẽm, omega 3 để phục hồi tổn thương cấp tế bào, tái tạo niêm mạc và cân bằng môi trường nước tiểu."
+      },
+      {
+       "t": 1675,
+       "text": "Nghỉ ngơi và giải tỏa nội tâm: buông bỏ sự ôm đồm, chia sẻ việc nhà và nỗi lo với gia đình, cho phép bản thân nghỉ ngơi, ngừng lo lắng quá mức cho người khác."
+      },
+      {
+       "t": 1690,
+       "text": "Ngủ 7 đến 8 tiếng mỗi ngày, nên đi ngủ trước 22:30 để cơ thể phục hồi, tái tạo nhu mô thận và ổn định miễn dịch."
+      },
+      {
+       "t": 1700,
+       "text": "Duy trì đi bộ, yoga hoặc thiền mỗi ngày để giải tỏa căng thẳng giao cảm, giúp mạch máu thận thư giãn và lưu thông dòng chảy nội môi."
+      },
+      {
+       "t": 1708,
+       "text": "Phương châm sống tặng chị Trần Thị Tuyết Mai. Về thân: trút bỏ gánh vác quá sức, trân quý chính mình, kiên trì tích lũy thói quen nhỏ mỗi ngày và đặt ranh giới rõ ràng cho lòng tốt."
+      },
+      {
+       "t": 1745,
+       "text": "Về tâm: thôi gượng cười vừa lòng thế thái, đừng nén uất nghẹn vào trong, mở lòng bộc bạch cảm xúc và thả lỏng mong cầu ngoại cảnh để đón biến cố bằng sự tĩnh lặng an nhiên."
+      },
+      {
+       "t": 1769,
+       "text": "Về trí: coi gập ghềnh bệnh tật là cảnh trí nâng tầm nhận thức, đóng vai người quan sát cuộc đời để biến chông gai thành nấc thang học hỏi và giải thoát linh hồn."
+      }
+     ]
+    },
+    {
+     "start": 9000,
+     "end": 9598,
+     "title": "Sỏi san hô thận trái ở chị Tuyết Mai: bản chất, nguyên nhân hình thành",
+     "points": [
+      {
+       "t": 2,
+       "text": "Bác sĩ khuyên người nghe giữ tâm nhẹ nhàng, biết buông lo toan, trân trọng từng nhịp thở. Khi tâm trí thanh thản, 'dòng thủy trong cơ thể' sẽ trong lại và những 'viên đá muộn phiền' sẽ tan dần theo thời gian."
+      },
+      {
+       "t": 30,
+       "text": "Lưu ý: bản nhận xét sức khỏe toàn diện chỉ có giá trị tham khảo, không thay thế lời khuyên y tế, chẩn đoán hay điều trị. Ai đang có vấn đề sức khỏe phải đến cơ sở y tế chuyên khoa uy tín để được bác sĩ có chuyên môn thăm khám, chẩn đoán và điều trị."
+      },
+      {
+       "t": 93,
+       "text": "Bác sĩ cảm ơn chị Trần Thị Tuyết Mai đã gửi hồ sơ bệnh án rất đầy đủ, với thông số và chỉ số xét nghiệm chi tiết. Biên tập viên chỉ đọc bản tóm tắt, còn hồ sơ chi tiết được đưa lên màn hình."
+      },
+      {
+       "t": 124,
+       "text": "Bác sĩ chỉ viết một phần nội dung trong bản nhận xét vì viết thêm sẽ chiếm quá nhiều thời lượng và khán giả sẽ mệt. Còn nhiều vấn đề ẩn phía sau, và đây là những bài học lớn đối với chị Tuyết Mai."
+      },
+      {
+       "t": 170,
+       "text": "Vấn đề nổi bật nhất là chị có sỏi san hô ở thận trái, kích thước 50 mm."
+      },
+      {
+       "t": 187,
+       "text": "Sỏi san hô khác sỏi thường (giống viên đá nằm trong thận): nó giống san hô ngoài biển, sừng hươu hoặc củ gừng. Nó bám dính chặt, đúc khuôn vào các đài bể thận."
+      },
+      {
+       "t": 220,
+       "text": "Sỏi san hô đúc khuôn chiếm tới khoảng 90% dung tích đài bể thận. Kích thước thông thường là 6–7 cm, còn sỏi của chị 5 cm nên còn tương đối bé."
+      },
+      {
+       "t": 245,
+       "text": "Loại sỏi này gây nhiễm trùng và dẫn đến suy thận rất nặng nề về sau."
+      },
+      {
+       "t": 255,
+       "text": "Sỏi thường cần hình thành trong thời gian rất dài, còn sỏi san hô chỉ mất 4–6 tuần để tạo thành viên sỏi 6–7 cm, tức tốc độ hình thành cực nhanh."
+      },
+      {
+       "t": 295,
+       "text": "Thành phần bắt buộc của sỏi san hô gồm ba chất: magiê, ammoni (NH4+, khác với ammoniac NH3) và gốc phốt phát. Ngoài ra đương nhiên còn có canxi như các loại sỏi khác."
+      },
+      {
+       "t": 376,
+       "text": "Điều kiện thứ nhất để hình thành sỏi san hô là phải có nhiễm trùng (viêm nhiễm) ở đài bể thận, đường tiết niệu."
+      },
+      {
+       "t": 389,
+       "text": "Điều kiện thứ hai là nước tiểu bị kiềm hóa (pH lớn hơn 7). Nhiễm trùng cộng với kiềm hóa nước tiểu sẽ tạo ra sỏi san hô."
+      },
+      {
+       "t": 409,
+       "text": "Dấu hiệu nhiễm trùng tiết niệu của chị: xét nghiệm nước tiểu có bạch cầu 842 tế bào, con số rất lớn. Bạch cầu là lực lượng 'cảnh sát' tiêu diệt vi khuẩn nên phản ánh có viêm nhiễm."
+      },
+      {
+       "t": 465,
+       "text": "Thể nitrit dương tính phản ánh nhiễm trùng do vi khuẩn gram âm; cứ nitrit dương tính là nghĩ đến nhiễm trùng gram âm."
+      },
+      {
+       "t": 488,
+       "text": "Trên siêu âm, nhu mô thận tăng âm nghĩa là viêm mạn và hậu quả là suy thận. Chị đã bắt đầu suy thận với mức lọc cầu thận 70 (giá trị thấp)."
+      },
+      {
+       "t": 535,
+       "text": "Vi khuẩn gram âm gây nhiễm trùng hay gặp nhất là E. coli, ngoài ra còn các vi khuẩn gram âm khác như Proteus."
+      },
+      {
+       "t": 565,
+       "text": "Hai loại vi khuẩn này có trong phân. Âm hộ, âm đạo ở phụ nữ gần hậu môn nên dễ bị lây từ phân. Khi nitrit dương tính (gram âm), nguồn lây dễ nhất là từ phân."
+      }
+     ]
+    },
+    {
+     "start": 9601,
+     "end": 10199,
+     "title": "Vệ sinh đúng cách phòng nhiễm khuẩn gram âm, Proteus và sỏi san hô",
+     "points": [
+      {
+       "t": 2400,
+       "text": "Với bệnh nhân Tuyết Mai, cần tuân thủ chặt chẽ quy trình đi vệ sinh. Khi rửa, luôn xịt nước từ trước ra sau, tuyệt đối không xịt từ sau ra trước. Một tay cầm vòi xịt phía trước, tay kia rửa phía sau, hướng nước chảy ra phía sau."
+      },
+      {
+       "t": 2431,
+       "text": "Trước khi xịt nước, dùng giấy vệ sinh lau sạch trước, cũng lau từ trước ra sau, để tránh kéo vi khuẩn từ hậu môn vào âm hộ, âm đạo."
+      },
+      {
+       "t": 2493,
+       "text": "Bước thứ hai là xịt nước sạch (nước ấm sạch là tốt), rất quan trọng."
+      },
+      {
+       "t": 2506,
+       "text": "Không dùng xà phòng thường để rửa vùng kín vì xà phòng thường có pH kiềm, rất thuận lợi cho vi khuẩn đường ruột phát triển."
+      },
+      {
+       "t": 2522,
+       "text": "Nếu muốn dùng dung dịch vệ sinh thì phải có tính axit: phụ nữ chọn pH 3,8–4,5; nam giới chọn pH 4,5–5,5. Phải đọc kỹ pH trên nhãn."
+      },
+      {
+       "t": 2587,
+       "text": "Nước rửa/xà phòng trên thị trường thường có pH cao, tạo cơ hội cho E. coli, Proteus và các vi khuẩn gram âm khác. Chỉ cần sót vài con là chúng bùng lên rất nhanh vì vi khuẩn đường ruột phát triển nhanh."
+      },
+      {
+       "t": 2618,
+       "text": "Tóm tắt quy trình: lau giấy vệ sinh trước, rồi xịt nước, tất cả theo hướng trước ra sau, và chỉ dùng dung dịch pH thấp 3,8–4,5 nếu cần. Nguyên tắc này áp dụng cho cả nam và nữ."
+      },
+      {
+       "t": 2680,
+       "text": "Sau khi đi vệ sinh phải rửa tay: 20 giây dưới vòi nước chảy bằng xà phòng thường."
+      },
+      {
+       "t": 2690,
+       "text": "Không dùng xà phòng kháng khuẩn để rửa tay vì không diệt hết vi khuẩn mà tạo bào tử và vi khuẩn kháng thuốc tồn tại trên tay và môi trường. Việc nhiều người mua xà phòng kháng khuẩn để rửa tay là sai."
+      },
+      {
+       "t": 2710,
+       "text": "Khi xả nước bồn cầu phải đậy nắp. Nhà vệ sinh không đảm bảo thì không đạt yêu cầu."
+      },
+      {
+       "t": 2720,
+       "text": "Nếu cả nhà chỉ có một nhà vệ sinh, cần phân bổ người dùng hợp lý. Người sau vào ngay sau khi người trước xả nước, nhất là buổi sáng, sẽ tiếp xúc với vi khuẩn trong giọt bắn và bám trên bệ xung quanh nên dễ lây bệnh. Nên giãn cách, và nếu có điều kiện thì nhà nên có nhiều nhà vệ sinh."
+      },
+      {
+       "t": 2773,
+       "text": "Nhà vệ sinh phải được coi trọng hàng đầu, như ở Nhật. Bác sĩ nhận định nhiều biệt thự và nhà cao cấp ở Việt Nam thiết kế nhà vệ sinh sai vì kỹ sư và chủ nhà thiếu kiến thức, và sẽ nói về quy chuẩn nhà vệ sinh vào dịp khác. Thiết kế sai là mầm bệnh."
+      },
+      {
+       "t": 2834,
+       "text": "Nguyên nhân nhiễm khuẩn chủ yếu xuất phát từ phân, nên phải chú ý việc đi vệ sinh."
+      },
+      {
+       "t": 2850,
+       "text": "Trong các vi khuẩn gram âm, Proteus sinh enzyme urease, chuyển ure thành ammoniac và gây sỏi san hô. E. coli và các vi khuẩn khác không làm vậy."
+      },
+      {
+       "t": 2896,
+       "text": "Chỉ dựa vào nitrit dương tính (gram âm) và đặc điểm kiềm hóa nước tiểu, không cần soi kính hiển vi cũng suy ra bệnh nhân nhiễm Proteus. Nhiều bác sĩ trẻ không nắm được điều này. Làm kháng sinh đồ sẽ cho kết quả đúng là con này."
+      },
+      {
+       "t": 2926,
+       "text": "Proteus là con duy nhất trong nhóm gram âm sinh urease làm kiềm hóa nước tiểu, và đó là nguyên nhân gây sỏi san hô."
+      },
+      {
+       "t": 2928,
+       "text": "Khi đã biết là Proteus thì điều trị kháng sinh nhắm đúng con này. Bác sĩ không nêu tên kháng sinh cụ thể để tránh bị cho là quảng cáo."
+      },
+      {
+       "t": 2959,
+       "text": "Kết luận ca bệnh: nhiễm trùng với bạch cầu niệu rất cao, nitrit dương tính (nhiễm gram âm), siêu âm nhu mô thận tăng âm cho thấy viêm thận mạn, và có suy thận với mức lọc cầu thận chỉ còn 70."
+      },
+      {
+       "t": 2989,
+       "text": "Nguyên nhân gram âm xuất phát từ phân, do đi vệ sinh sai cách, nhà vệ sinh thiết kế sai, hoặc nhiều người trong gia đình dùng chung nhà vệ sinh."
+      }
+     ]
+    },
+    {
+     "start": 10201,
+     "end": 10798,
+     "title": "Kiềm hóa nước tiểu do Proteus và sỏi san hô",
+     "points": [
+      {
+       "t": 2790,
+       "text": "Đi vệ sinh sai cách làm vi khuẩn từ hậu môn lên đường tiết niệu: không dùng giấy vệ sinh lau bớt phân trước, xịt nước hoặc lau từ sau ra trước, hoặc dùng xà phòng thường (pH kiềm) để rửa nên không diệt sạch vi khuẩn; chỉ sót ít con thì chúng sinh sôi nhanh."
+      },
+      {
+       "t": 2853,
+       "text": "Vi khuẩn có lông, di chuyển nhanh, bò lên âm hộ, âm đạo rồi vào đường tiết niệu gây nhiễm trùng; trong các loại vi khuẩn, chỉ Proteus kiềm hóa được nước tiểu, các loại khác không."
+      },
+      {
+       "t": 2884,
+       "text": "Bác sĩ chỉ đưa nhận xét tổng quát thiên về lối sống, hành vi, thói quen cho bệnh nhân (chị Tuyết Mai); phần phân tích chi tiết các con số thì không đưa vào bảng nhận xét vì sẽ quá dài."
+      },
+      {
+       "t": 2918,
+       "text": "Phân loại pH nước tiểu: bình thường 4,5–8; dưới 4,5 là toan (axit); 4,5–5,5 là hơi toan (toan nhẹ); 6,5–8 là hơi kiềm; trên 8 là kiềm thực sự; khoảng lý tưởng nhất là 5,5–6,5 (tài liệu có nơi nói mốc 5)."
+      },
+      {
+       "t": 2952,
+       "text": "Nguyên nhân nước tiểu kiềm: ăn quá nhiều đạm, hoặc tiêu cơ vân nhiều."
+      },
+      {
+       "t": 2992,
+       "text": "Ví dụ bình luận của khán giả: tập thể dục thể thao rồi ure máu tăng, có dấu hiệu suy thận, hỏi có uống nước chanh pha muối để kiềm/toan hóa được không. Bác sĩ cho rằng khán giả hiểu sai: tập sai, quá sức gây tiêu cơ vân, dẫn tới suy thận và kiềm hóa nước tiểu, nên dùng nước chanh để toan hóa là tư duy sai; phải sửa tận gốc là tập thể dục đúng."
+      },
+      {
+       "t": 3284,
+       "text": "Với chị Tuyết Mai, có thể có teo cơ vân ở chi trên và chi dưới do giảm vận động, tuổi tác, thay đổi estrogen, progesterone; chưa biết cách ngăn nên cơ tiêu, teo đi trong khi mỡ lại tích ở nội tạng."
+      },
+      {
+       "t": 3316,
+       "text": "Nếu pH trên 8 nguy cơ bị sỏi san hô; pH 6,5–8 cũng đã có khả năng mắc sỏi san hô."
+      },
+      {
+       "t": 3347,
+       "text": "Sỏi san hô gồm magie + amoni + phosphat (kèm canxi); magie, canxi, phosphat vốn có sẵn, vấn đề là amoni sinh ra từ đâu."
+      },
+      {
+       "t": 3378,
+       "text": "Ăn nhiều đạm (protein) hoặc tiêu cơ thì ở gan sinh sản phẩm phụ là amoniac (NH3), rất độc với cơ thể."
+      },
+      {
+       "t": 3402,
+       "text": "Gan giải độc bằng cách tổng hợp amoniac với CO2, nước (và glutamat) thành urê (CO(NH2)2), không độc."
+      },
+      {
+       "t": 3472,
+       "text": "Vi khuẩn Proteus (gram âm) tiết enzyme urease chuyển ngược urê thành NH3 độc; NH3 cộng H+ thành NH4+ (amoni). NH3/NH4+ làm kiềm hóa nước tiểu và cùng với magie, canxi, phosphat tạo nên sỏi san hô."
+      },
+      {
+       "t": 3538,
+       "text": "Cách khắc phục kiềm hóa nước tiểu thứ nhất: tiêu diệt vi khuẩn Proteus (đã định danh; có thể kiểm chứng bằng kháng sinh đồ) để cắt nguồn sinh urease."
+      },
+      {
+       "t": 3566,
+       "text": "Thứ hai: giảm ăn protein để giảm tạo NH3 và urê."
+      },
+      {
+       "t": 3580,
+       "text": "Thứ ba: chỉnh chế độ vận động để chặn tiêu cơ vân ở chi trên và chi dưới, đồng thời hiểu và làm chủ hormone nội tiết tố của mình."
+      }
+     ]
+    },
+    {
+     "start": 10801,
+     "end": 11399,
+     "title": "Sỏi san hô: cơ chế do Proteus và giới hạn của đông y",
+     "points": [
+      {
+       "t": 1,
+       "text": "Viên sỏi bám dính chặt vào nhu mô thận chính là ổ nhiễm trùng; nếu không giải quyết sỏi thì ổ nhiễm trùng cứ tái diễn, rất khó điều trị."
+      },
+      {
+       "t": 15,
+       "text": "Cách giải quyết là gặp bác sĩ ngoại khoa tiết niệu để lấy sỏi qua da theo đường mổ tối thiểu: bác sĩ chọc chính xác, đưa ống thông vào đúng vị trí để bác sĩ tiết niệu tán và hút sỏi ra."
+      },
+      {
+       "t": 55,
+       "text": "Có thể kết hợp lấy sỏi qua đường hầm tối thiểu với nội soi đi từ dưới lên qua bàng quang, niệu quản để lấy các mảnh sỏi nhỏ vỡ ra khi tán, cố gắng làm sạch; chỉ khi sạch sỏi mới hết viêm nhiễm (viêm xuyên sỏi)."
+      },
+      {
+       "t": 64,
+       "text": "Nhiều người hay đi đông y chữa sỏi thận (quảng cáo 'ba đời chữa sỏi thận' ngoài cổng bệnh viện); đông y giải quyết sỏi dựa trên hai nguyên lý: thuốc tan sỏi và thuốc giãn cơ trơn bể thận, niệu quản để tống sỏi ra."
+      },
+      {
+       "t": 152,
+       "text": "Thuốc đông y tan sỏi hoạt động bằng cách tăng pH nước tiểu; trong sỏi san hô nước tiểu vốn đã kiềm sẵn, nên tăng thêm sẽ nặng hơn, vì vậy ai bị sỏi san hô đừng dùng thuốc đông y."
+      },
+      {
+       "t": 189,
+       "text": "Sỏi axit gồm sỏi acid uric (gắn với bệnh gút) và sỏi cystin, hình thành trong môi trường toan; chẩn đoán khi xét nghiệm nước tiểu thấy toan hóa, và cần bác sĩ chẩn đoán hình ảnh nhiều kinh nghiệm mới phân biệt được sỏi uric hay cystin."
+      },
+      {
+       "t": 220,
+       "text": "Sỏi oxalat canxi và sỏi san hô có xu hướng trung tính/kiềm nên không dùng được đông y; chỉ khi xét nghiệm nước tiểu toan hóa và hướng tới sỏi uric hoặc cystin mới dùng đông y."
+      },
+      {
+       "t": 284,
+       "text": "Đông y chỉ có giá trị với sỏi dưới 6 mm, mà sỏi dưới 6 mm chỉ cần uống nước và chạy nhảy dây là có thể tự ra; ngày xưa sỏi dưới 6 mm không được coi là sỏi (gọi là cặn) vì siêu âm, CT kém, nay ngưỡng phát hiện nhỏ dần còn 3–4 mm."
+      },
+      {
+       "t": 328,
+       "text": "Sỏi trên 10 mm thì đông y không có ý nghĩa; sỏi san hô quá lớn và dính chặt nên dù dùng thuốc giãn cơ trơn cũng không thể ra được."
+      },
+      {
+       "t": 349,
+       "text": "Đông y chỉ nên tham khảo, điều trị được khi là sỏi axit, pH nước tiểu thấp và sỏi nhỏ; sỏi lớn thì thuốc tan rất lâu, uống hết bao nhiêu thuốc thì thận cũng đã hỏng, có nguy cơ thành suy thận."
+      },
+      {
+       "t": 379,
+       "text": "Trường hợp chị Tuyết Mai: nhiễm vi khuẩn Proteus, có thể do vệ sinh chưa đúng cách (hay gặp nhất) hoặc lây nhiễm chéo từ bệnh viện, mặc chung quần áo."
+      },
+      {
+       "t": 411,
+       "text": "Proteus có lông, di chuyển rất nhanh từ đường tiết niệu lên thận, bể thận, gây viêm thận bể thận, sỏi san hô và suy thận."
+      },
+      {
+       "t": 441,
+       "text": "Vi khuẩn tiết enzyme urease chuyển ure thành ammoniac (chất độc), làm kiềm hóa nước tiểu; ammoni kết hợp với magie, canxi và phosphat tạo viên sỏi hình củ gừng/san hô."
+      },
+      {
+       "t": 473,
+       "text": "Ngoài sỏi, chị còn tích mỡ trung tâm và teo cơ vân, đều có giải pháp để tự khắc phục; hiểu cơ chế này sẽ phòng được sỏi san hô, vì viêm đường tiết niệu do các vi khuẩn này có thể gây sỏi chỉ sau 4–6 tuần."
+      },
+      {
+       "t": 504,
+       "text": "Kết quả xét nghiệm nước tiểu không nên đọc chung chung (viêm đường tiết niệu, viêm bàng quang) mà phải đọc chi tiết, sâu hơn thì mới cho thấy thông tin thật sự."
+      },
+      {
+       "t": 534,
+       "text": "Khi gửi hồ sơ cần cung cấp: ngày tháng năm sinh (bắt buộc), vòng ngực, vòng eo, vòng mông, vòng chi trên, vòng chi dưới, chiều cao, cân nặng, đo thật chuẩn (cách mặc áo ngực, đo nằm hay đứng, dóng chân đã hướng dẫn trước); có số đo chuẩn mới phân tích được."
+      },
+      {
+       "t": 565,
+       "text": "Từ hồ sơ của một người, người khác có thể học được những sai lầm trong cuộc sống; kênh quan niệm mỗi bệnh nhân, mỗi căn bệnh, mỗi hồ sơ là một câu chuyện cuộc đời."
+      }
+     ]
+    },
+    {
+     "start": 11402,
+     "end": 11999,
+     "title": "Vitamin B8 (inositol) là gì: lịch sử, bản chất và vai trò",
+     "points": [
+      {
+       "t": 610,
+       "text": "Bác sĩ nhắc người gửi hồ sơ sức khỏe cần cung cấp đầy đủ thông tin, vì nhiều hồ sơ không đạt chuẩn do thiếu chỗ này chỗ kia."
+      },
+      {
+       "t": 634,
+       "text": "Nghề nghiệp, địa chỉ nơi ở và địa dư (nước cứng/nước mềm, khí hậu, thời tiết) rất quan trọng vì ảnh hưởng lớn đến cuộc sống và thói quen ăn uống từng vùng. Bác sĩ luôn tìm hiểu ẩm thực, lối sống, công trình văn hóa, lịch sử, xã hội ở mỗi nơi. Không có thông tin nào là thừa khi theo đuổi sức khỏe toàn diện."
+      },
+      {
+       "t": 729,
+       "text": "Phần 1 của chương trình đặt câu hỏi 'Vitamin B8 là gì?'. Các bài báo thường giới thiệu B8 (inositol) là bí quyết cho tóc suôn mượt, da sáng khỏe, giúp xoa dịu lo âu, ổn định tâm trạng, và hỗ trợ chị em bị buồng trứng đa nang cũng như chuyển hóa cơ thể."
+      },
+      {
+       "t": 790,
+       "text": "Những thông tin phổ biến đó chỉ là phần nổi của tảng băng chìm. Phía sau là một thế giới sinh hóa tinh vi và cấu trúc không gian ba chiều mà bác sĩ đã hệ thống lên bảng."
+      },
+      {
+       "t": 853,
+       "text": "Vitamin B8 (inositol) được phát hiện từ năm 1850, cách nay 176 năm. Có thể coi đây là vitamin đầu tiên được phát hiện, trước cả vitamin C, nhưng sau đó rơi vào lãng quên."
+      },
+      {
+       "t": 884,
+       "text": "Lý do tên gọi: một bác sĩ người Đức chiết xuất chất này từ cơ tim ('ino' nghĩa là cơ), nếm thấy vị ngọt nên thêm đuôi '-ose' như đường. Về sau mới biết nó không phải đường như glucose mà là đường cồn (đường rượu), nên đuôi được đổi thành '-itol', thành inositol."
+      },
+      {
+       "t": 947,
+       "text": "Inositol có công thức phân tử C6H12O6, giống hệt glucose; hai chất chỉ khác nhau về công thức cấu tạo."
+      },
+      {
+       "t": 978,
+       "text": "Một chất chỉ được xếp là vitamin khi (1) là chất thiết yếu, thiếu nó cơ thể không tồn tại được, và (2) cơ thể không tự tổng hợp được hoặc tổng hợp không đủ, phải lấy thêm từ bên ngoài. Inositol là chất thiết yếu (thiếu là cơ thể diệt vong) nhưng cơ thể tự tổng hợp đủ, nên bị chuyển khỏi nhóm vitamin sang nhóm đường cồn."
+      },
+      {
+       "t": 1042,
+       "text": "Vì cơ thể tự tổng hợp được nên người ta quên inositol, cho đến những năm gần đây mới phát hiện nó rất quan trọng với bệnh nhân Alzheimer, trầm cảm, rối loạn lưỡng cực, ám ảnh cưỡng chế, hay sợ hãi, đầu óc kém minh mẫn."
+      },
+      {
+       "t": 1073,
+       "text": "Inositol cũng rất tốt cho người gan nhiễm mỡ, mỡ máu cao, tiểu đường và buồng trứng đa nang; tham gia miễn dịch, chuyển hóa, làm đẹp da, chống lão hóa, chống đục thủy tinh thể và chống tổn thương thận."
+      },
+      {
+       "t": 1103,
+       "text": "Bác sĩ cho rằng sắp tới có thể là kỷ nguyên của inositol; nhiều hãng nổi tiếng đã sản xuất và bán inositol để người dân bổ sung, đó là lý do chọn chủ đề này."
+      },
+      {
+       "t": 1136,
+       "text": "Vì inositol giống glucose và được tổng hợp từ glucose trong cơ thể, nên cần điểm lại glucose. Glucose xuất phát từ carbohydrat và là thành phần chính đi vào chu trình (chu trình Krebs theo phụ đề, ghi là 'CRP') để tạo năng lượng."
+      },
+      {
+       "t": 1166,
+       "text": "Glucose có ba đồng phân: alpha-glucose và beta-glucose (hai dạng mạch vòng) và dạng mạch thẳng ở giữa."
+      },
+      {
+       "t": 1196,
+       "text": "Đồng phân alpha đóng vai trò dự trữ đường và năng lượng dưới dạng glycogen, được dự trữ ở gan và cơ."
+      }
+     ]
+    },
+    {
+     "start": 12002,
+     "end": 12597,
+     "title": "Glucose alpha, beta, mạch thẳng và cách dọn rác AGE",
+     "points": [
+      {
+       "t": 7202,
+       "text": "Khi thừa đường, cơ thể chuyển thành alpha glucose rồi thành glycogen dự trữ ở gan và cơ; glycogen được lôi ra dùng khi tập thể dục cường độ gắng sức hoặc khi nhịn đói, chuyển lại thành glucose để có năng lượng."
+      },
+      {
+       "t": 7233,
+       "text": "Beta glucose có nhiệm vụ cung cấp ATP: đi vào chu trình Krebs để tạo ATP, giải phóng CO2 và nước. Alpha chủ yếu để dự trữ, beta chủ yếu để tạo 'đồng tiền năng lượng' tiêu khắp cơ thể."
+      },
+      {
+       "t": 7265,
+       "text": "Dạng mạch thẳng của glucose chỉ tồn tại rất ít trong cơ thể; nó là chất trung gian để alpha và beta chuyển qua lại (phải phá vòng thành mạch thẳng rồi mới đóng vòng lại), ví dụ khi năng lượng thừa thì chuyển để cất vào kho dự trữ."
+      },
+      {
+       "t": 7328,
+       "text": "Tóm lại: alpha dự trữ năng lượng dưới dạng glycogen, beta tạo ATP trong chu trình Krebs, mạch thẳng là trung gian chuyển đổi hai dạng."
+      },
+      {
+       "t": 7348,
+       "text": "Dạng mạch thẳng gây ra hai việc: một tích cực là tạo thành vitamin B8 (inositol) tốt cho cơ thể; một tiêu cực là tạo 'rác' (AGE) qua hiện tượng gắn đường vào protein gọi là glycation."
+      },
+      {
+       "t": 7361,
+       "text": "Mối nguy nằm ở nhóm chức andehit của đường mạch thẳng. Andehit là thành phần trong formol ngâm xác và từng bị kẻ xấu dùng làm phở, bảo quản thực phẩm (nay bị cấm); andehit rất độc, ví dụ rượu uống vào chuyển hóa thành andehit độc cho gan."
+      },
+      {
+       "t": 7421,
+       "text": "Hậu quả thứ nhất: andehit gắn vào chuỗi hemoglobin của hồng cầu (hồng cầu mang nhân hem vận chuyển oxy, hemoglobin là protein), tạo HbA1c. Hemoglobin bị gắn đường khó vận chuyển oxy và hoạt động kém, con số này phản ánh bệnh lý tiền tiểu đường và tiểu đường (xét nghiệm đường huyết trung bình 3 tháng)."
+      },
+      {
+       "t": 7504,
+       "text": "Hậu quả thứ hai: andehit gắn vào các protein khác tạo AGE ('rác' glycation), đi đến đâu gây bệnh đến đó."
+      },
+      {
+       "t": 7516,
+       "text": "AGE gắn vào collagen (dưới da, trong cơ, trong xương) gây lão hóa da, già sớm, loãng xương, giòn xương."
+      },
+      {
+       "t": 7546,
+       "text": "AGE gắn vào mạch máu gây xơ vữa mạch cảnh, mạch vành, mạch não, mạch chi, mạch thận (gây suy thận) và mạch chủ."
+      },
+      {
+       "t": 7579,
+       "text": "Ở mắt, AGE tích tụ ở thủy tinh thể và võng mạc gây đục thủy tinh thể, thoái hóa võng mạc, lão thị, nhìn mờ."
+      },
+      {
+       "t": 7600,
+       "text": "Ở thận, AGE gây xơ vữa, dày và cứng các mao mạch thận, dẫn đến tăng huyết áp, suy thận, viêm thận mạn."
+      },
+      {
+       "t": 7630,
+       "text": "Cách dọn rác AGE trước hết là bổ sung đủ vi chất. B1 dạng benfotiamin là 'khắc tinh' của AGE: đủ B1 sẽ hút AGE rồi chuyển hóa và thải ra ngoài. Người có tuổi hoặc có bệnh nền dùng benfotiamin; người trẻ chưa bệnh nền có thể dùng thiamin vì ở người kém/có bệnh nền thiamin chạy vòng quanh không hoạt động."
+      },
+      {
+       "t": 7704,
+       "text": "B6 không hút AGE nhưng đóng vai trò cái bẫy, giữ AGE lại không cho tiếp cận các cơ quan và protein khác. Phải mua dạng pyridoxamine, không phải pyridoxal 5 phosphate vì dạng này hoàn toàn không bẫy được AGE."
+      },
+      {
+       "t": 7765,
+       "text": "Vitamin C cạnh tranh, bám nhanh vào protein và chiếm chỗ, không cho đường hoặc AGE bám vào."
+      },
+      {
+       "t": 7780,
+       "text": "Vitamin E nên dùng dạng alpha tocopherol, bảo vệ protein để đường mạch thẳng không bám vào."
+      }
+     ]
+    },
+    {
+     "start": 12600,
+     "end": 13199,
+     "title": "Nhánh tổng hợp inositol từ glucose và cấu trúc myo-inositol",
+     "points": [
+      {
+       "t": 3600,
+       "text": "Bác sĩ nhắc nhánh tiêu cực của đường mạch thẳng: nó sinh ra các 'rác' trong cơ thể (nhóm chất dầu thực vật được nhắc là dọn rác rất tốt); sau đó chuyển sang nhánh tích cực."
+      },
+      {
+       "t": 3630,
+       "text": "Nhánh tích cực: glucose mạch thẳng chuyển thành glucose-6-phosphate; dưới tác dụng enzyme ISyn (inositol synthase, 'I-S-yn-thase') tạo thành chất trung gian là inositol phosphate (inositol-1-phosphate), một chất trung gian của 'đường cồn' này."
+      },
+      {
+       "t": 3662,
+       "text": "Enzyme thứ hai là IMPase (I = inositol, M = mono tức là 1, P = phosphat, ase = enzyme): chuyển chất trung gian thành đường chính là myo-inositol."
+      },
+      {
+       "t": 3693,
+       "text": "Từ myo-inositol, tùy nhu cầu cơ thể, tạo ra chín đồng phân khác nhau; thực tế chỉ khoảng bốn đồng phân quan trọng, trong đó hai (có thể ba) đồng phân là chính, năm đồng phân còn lại chưa rõ tác dụng."
+      },
+      {
+       "t": 3723,
+       "text": "Đồng phân số 4, số 5 đang được nghiên cứu cô lập tế bào ung thư (mới ở mức nghiên cứu); khoa học hiện đã chỉ ra tác dụng của đồng phân số 1, 2, 3 và bắt đầu với số 4."
+      },
+      {
+       "t": 3772,
+       "text": "Thí nghiệm trên thỏ và chuột: tiêm chất ức chế một trong hai enzyme ISyn hoặc IMPase thì động vật chết ngay, chứng tỏ không có inositol thì cơ thể không sống được; inositol là thiết yếu."
+      },
+      {
+       "t": 3815,
+       "text": "Inositol cơ thể tự tổng hợp được từ glucose, nên ban đầu người ta xóa sổ nó khỏi danh sách vitamin; nhưng có lúc cơ thể không tổng hợp đủ (thiếu enzyme, lão hóa, chuyển hóa sai), và khi bổ sung thì hiệu quả tốt lên, mở ra một kỷ nguyên mới cho nó."
+      },
+      {
+       "t": 3846,
+       "text": "Nhắc lại về đường mạch thẳng: số lượng ít nhưng rắc rối, tạo ra 'rác' trong cơ thể và gây nhiều bệnh; muốn dọn rác phải dùng B1, B6, C, E và A."
+      },
+      {
+       "t": 3878,
+       "text": "Phải mua đúng dạng chất mới dọn được: ví dụ B6 chọn pyridoxal-5-phosphate, thêm pyridoxamine; vitamin E phải là alpha-tocopherol. Không phải cứ uống viên vitamin E nào cũng hiệu quả; đây là y học tế bào, giúp cơ thể trẻ ra, mắt sáng, thận khỏe, mạch máu sạch."
+      },
+      {
+       "t": 3940,
+       "text": "Công thức phân tử của myo-inositol giống glucose: C6H12O6, cũng là sản phẩm trực tiếp nhiều nhất, từ đó sinh ra chín đồng phân."
+      },
+      {
+       "t": 3996,
+       "text": "Công thức cấu tạo: vòng sáu cạnh gồm toàn bộ 6 nguyên tử carbon (khác glucose có 5 carbon và 1 oxy trong vòng)."
+      },
+      {
+       "t": 4033,
+       "text": "Chỉ carbon số 2 có nhóm OH hướng lên trên, năm nhóm OH còn lại hướng xuống dưới; ví như bàn sáu ghế, một người ngẩng đầu ở ghế số 2 và năm người cúi đầu. Carbon khác biệt nhất được đánh số 2 theo danh pháp quốc tế."
+      },
+      {
+       "t": 4128,
+       "text": "Vòng sáu cạnh cực kỳ bền vững; vòng năm và sáu cạnh là bộ khung của rất nhiều vitamin và chất hóa học (ví dụ các chất đã học như 'xe cẩu', 'chìa khóa'), kết quả của hàng tỷ năm tiến hóa."
+      },
+      {
+       "t": 4758,
+       "text": "Vòng ba và bốn cạnh không được chọn vì cấu trúc nhỏ, không ổn định, dễ gây va đập và nhiều vấn đề (bác sĩ nói là quá chắc, khó phá vỡ nhưng không ổn định); vòng hai cạnh thì không tạo thành đa giác."
+      }
+     ]
+    },
+    {
+     "start": 13201,
+     "end": 13799,
+     "title": "Vitamin B8 (inositol): cấu trúc vòng, nhóm OH, gốc phosphat và đồng phân",
+     "points": [
+      {
+       "t": 3601,
+       "text": "Vòng khó bị phá vỡ nhưng phải vững. Theo ví dụ chiếc xe cẩu, phần thân/bệ và các cánh tay phải vững vì cánh tay rung lắc hàng triệu lần mỗi phút mà không hỏng. Vòng năm cạnh (như vitamin B7) và vòng sáu cạnh đều rất bền."
+      },
+      {
+       "t": 3631,
+       "text": "Vòng sáu cạnh của inositol bền hơn vòng sáu cạnh của glucose. Inositol được làm hoàn toàn bằng 'thép' carbon, còn glucose có trộn thêm một nguyên tử oxy nên kém bền, linh động hơn. Glucose linh động vì làm nhiệm vụ cung cấp ATP và tổng hợp. Inositol tham gia các chức năng điều chỉnh của tế bào nên chọn vòng sáu cạnh cực bền để không lay chuyển hay thay đổi."
+      },
+      {
+       "t": 3696,
+       "text": "Một vitamin cần hai thứ: một khung vững và một cánh tay hoặc chìa khóa để bắt, gắp hoặc mở các bộ phận. Ở inositol, nhóm chức hydroxyl (OH) chính là cánh tay đó và thể hiện chức năng của chất."
+      },
+      {
+       "t": 3737,
+       "text": "Chức năng thứ nhất của nhóm OH là duy trì áp suất thẩm thấu, tức giữ nước cho tế bào. Nhóm OH rất ưa nước. Ví dụ, người ta cho đường vào để bảo quản thực phẩm vì các nhóm OH của đường hút nhiều nước và bảo vệ vật được bảo quản."
+      },
+      {
+       "t": 3792,
+       "text": "Nếu thiếu vitamin B8 thì áp suất thẩm thấu trong tế bào không được giữ. Tế bào mất nước, teo tóp và bị hủy hoại."
+      },
+      {
+       "t": 3823,
+       "text": "Chức năng thứ hai của nhóm OH là bắt giữ các phân tử khác. Ví dụ, đường glucose mạch thẳng tạo ra 'rác', còn inositol đi bắt giữ các protein đang bị hỏng."
+      },
+      {
+       "t": 3854,
+       "text": "Inositol còn bắt giữ trên bề mặt tế bào để thực hiện chức năng. Ví dụ, nó tác động lên thụ thể insulin trên bề mặt tế bào, kích hoạt insulin để mở cửa tế bào."
+      },
+      {
+       "t": 3886,
+       "text": "Chức năng thứ ba của nhóm OH là chống oxy hóa cực mạnh, tức bảo vệ tế bào. Nó bắt giữ các ion bị thừa như ion sắt và kim loại nặng (chì, thủy ngân) để không gây độc cho cơ thể."
+      },
+      {
+       "t": 3915,
+       "text": "Nó cũng bắt giữ các sản phẩm oxy hóa khử được thải ra, vốn là nguyên nhân của mọi vấn đề bệnh tật. Ví dụ, ăn lectin hoặc các chất độc đều tạo ra chất oxy hóa, và inositol (vitamin B8) bắt giữ các chất này."
+      },
+      {
+       "t": 3949,
+       "text": "Cơ chế bảo vệ tế bào là tiêu diệt và trung hòa các chất oxy hóa thông qua việc cho và nhận proton, electron, đồng thời thu giữ kim loại."
+      },
+      {
+       "t": 3980,
+       "text": "Chức năng tiếp theo là gắn gốc phosphat (PO4). Gắn phosphat giống như dán nhãn lên tường để thông báo cần làm việc gì, tức là truyền tin."
+      },
+      {
+       "t": 4012,
+       "text": "Ví dụ, khi gốc phosphat gắn vào đúng vị trí của myo-inositol, tín hiệu sinh ra yêu cầu tế bào đưa canxi vào hoặc đưa ra khỏi tế bào, chẳng hạn để co cơ (như co cơ tim đã nói ở số trước). Canxi muốn vào tế bào thì bắt buộc phosphat phải gắn vào vitamin B8 dạng myo-inositol. Nếu thiếu thì canxi không vào được tế bào."
+      },
+      {
+       "t": 4047,
+       "text": "Gắn phosphat còn dùng để truyền nhiều loại tin khác với tốc độ rất nhanh. Tóm lại, vòng tạo sự bền vững, nhóm OH thực hiện các chức năng của vitamin, còn gốc PO4 thực hiện chức năng truyền tin, như lệnh từ trung ương yêu cầu làm việc gì đó."
+      },
+      {
+       "t": 4106,
+       "text": "Myo-inositol là dạng inositol gặp nhiều nhất trong cơ thể, chiếm 99%. Tám đồng phân còn lại chỉ chiếm khoảng 1%."
+      },
+      {
+       "t": 4139,
+       "text": "Đồng phân thứ hai là D-chiro-inositol (đồng phân quay phải, tay phải thuận), còn có dạng L-chiro (quay trái, không thuận). L-chiro gần như không có tác dụng gì mấy, nên chủ yếu quan tâm D-chiro."
+      },
+      {
+       "t": 4170,
+       "text": "Dạng chiro xuất hiện khi có hai nhóm OH đối xứng với nhau trên vòng."
+      }
+     ]
+    },
+    {
+     "start": 13802,
+     "end": 14398,
+     "title": "Các đồng phân inositol: chiro, scyllo, cis và vai trò",
+     "points": [
+      {
+       "t": 3002,
+       "text": "Đồng phân có hai nhóm OH quay lên là chiro; chiro quay phải (D-chiro) rất có tác dụng, còn quay trái (L-chiro) thuận tay trái nên gần như không có chức năng. D-chiro có mặt khắp nơi, nhiều ở não, gan, thận và tuyến sinh dục (buồng trứng, tinh hoàn)."
+      },
+      {
+       "t": 3033,
+       "text": "L-chiro chỉ có một ít trên lipit màng tế bào và chỉ làm vài việc đơn giản chưa rõ; màng tế bào được ví là bộ não của tế bào vì mọi chỉ huy đều thực hiện ở màng."
+      },
+      {
+       "t": 3095,
+       "text": "D-chiro (hai nhóm OH đối xứng) tham gia cùng một loạt chức năng như myo-inositol, chỉ khác tỉ lệ nên cho hiệu quả khác nhau; đây là hai đồng phân cực kỳ quan trọng."
+      },
+      {
+       "t": 3096,
+       "text": "Myo-inositol cộng D-chiro-inositol điều hòa insulin, liên quan tiểu đường nên người tiểu đường, kháng insulin rất cần hai đồng phân này; từ tiểu đường còn liên quan đến mỡ máu."
+      },
+      {
+       "t": 3128,
+       "text": "Hai đồng phân này còn điều hòa hormone sinh dục nam (androgen) và hormone sinh dục nữ (progesterone)."
+      },
+      {
+       "t": 3159,
+       "text": "Ở nam giới liên quan đến số lượng và chất lượng tinh trùng; ở nữ liên quan đến kinh nguyệt, buồng trứng đa nang, rụng trứng và có thai. Myo và D-chiro là hai đồng phân quan trọng số một."
+      },
+      {
+       "t": 3193,
+       "text": "Đồng phân thứ ba là scyllo-inositol, cấu tạo các nhóm OH quay lên xuống xen kẽ, được ví là đồng phân giãn cách xã hội (bàn lục giác sáu ghế, người ngửa người cúi)."
+      },
+      {
+       "t": 3285,
+       "text": "Scyllo là đồng phân tối ưu về cấu trúc vì các nhóm hydroxyl không chật chội, dễ tạo liên kết hóa học và thực hiện chức năng, nên được ưu tiên đưa vào hệ thần kinh và não."
+      },
+      {
+       "t": 3316,
+       "text": "Trong Alzheimer, protein amyloid beta là protein rác trong não, hủy hoại tế bào não, tạo ổ thoái hóa chất trắng. Scyllo-inositol bao bọc amyloid beta để không hủy hoại tế bào khác, rồi dần đào thải chúng nên khắc phục Alzheimer."
+      },
+      {
+       "t": 3348,
+       "text": "Người nhớ nhớ quên quên có thể thử bổ sung nhóm scyllo; nghiên cứu cho thấy tỉ lệ cải thiện tốt rất cao."
+      },
+      {
+       "t": 3379,
+       "text": "Người hội chứng Down đến độ tuổi nhất định cũng có amyloid beta trên não gây nhớ quên và rối loạn tâm trí, cáu gắt chửi bới. Bác sĩ khuyên cần bổ sung vi chất, nếu không khắc phục được thì thử bổ sung hai đồng phân trên theo chuẩn và thêm scyllo."
+      },
+      {
+       "t": 3444,
+       "text": "Scyllo còn hiệu quả khá tốt với trầm cảm, rối loạn lưỡng cực, lo lắng và sợ hãi quá mức, ám ảnh cưỡng chế nhờ cơ chế xử lý amyloid beta; thậm chí được dùng cả trong động kinh."
+      },
+      {
+       "t": 3478,
+       "text": "Đồng phân thứ tư là cis-inositol: tất cả nhóm OH cùng một mặt phẳng, rất chật chội, kém bền, chưa phát hiện chức năng rõ ràng."
+      },
+      {
+       "t": 3505,
+       "text": "Tính chất nội bộ 'đánh nhau' của cis-inositol đang được thử ý tưởng vây bắt, cô lập tế bào ung thư, nhưng mới ở giai đoạn ý tưởng nghiên cứu, chưa có nghiên cứu sâu."
+      },
+      {
+       "t": 3536,
+       "text": "Các đồng phân thứ năm đến thứ chín thường có ở vi khuẩn, thực vật; cơ thể người có ít và chức năng không rõ. Chỉ có ba đồng phân rõ ràng: myo (chiếm 99%, chỉ một nhóm OH ngỏng lên), D-chiro và scyllo."
+      },
+      {
+       "t": 3567,
+       "text": "D-chiro có hai nhóm OH đối diện quay lên, bốn nhóm còn lại quay xuống; kết hợp với myo giải quyết tiểu đường, mỡ máu, dọn rác, chống độc. Scyllo thì tối ưu hóa theo kiểu giãn cách xã hội."
+      }
+     ]
+    },
+    {
+     "start": 14402,
+     "end": 14999,
+     "title": "Tỉ lệ vàng Myo/D-chiro inositol và buồng trứng đa nang",
+     "points": [
+      {
+       "t": 4002,
+       "text": "Cơ thể rất thông minh: những chất tinh túy, đã được sắp xếp và xử lý các phần phức tạp sẽ được đưa lên thần kinh trung ương để giải quyết các vấn đề ở đó."
+      },
+      {
+       "t": 4020,
+       "text": "Inositol về bản chất có công thức phân tử giống hệt glucose; được phát hiện năm 1850, sau đó bị lãng quên, rồi bước vào giai đoạn phục hồi và hiện đang bùng nổ với nhiều tác dụng được phát hiện."
+      },
+      {
+       "t": 4040,
+       "text": "Về lý luận, cơ thể tự tổng hợp đủ, nhưng ở người mắc một số bệnh, bổ sung inositol lại thấy hiệu quả; nhờ đó người ta thấy chuỗi vấn đề từ glucose đến inositol (một đường cồn của glucose) là kiến thức rất quan trọng."
+      },
+      {
+       "t": 4065,
+       "text": "Inositol (cả dạng silo-inositol) còn được dùng làm mỹ phẩm cao cấp đắp trên da, thẩm thấu qua da để chống lão hóa; ý nghĩa là giúp collagen không bị đường bám vào và tạo ra rác, nhờ đó da căng, đẹp, trẻ lâu hơn; dùng đường uống cộng đắp ngoài da thì càng tốt."
+      },
+      {
+       "t": 4127,
+       "text": "Toàn bộ kiến thức này xuất phát từ hóa phổ thông và là cả quá trình tiến hóa; hiểu bản chất thì sẽ nhớ và áp dụng được. Nếu không hiểu mà mua inositol trên thị trường uống thì phần thừa ra, tốn tiền mà không giải quyết được vấn đề."
+      },
+      {
+       "t": 4190,
+       "text": "Câu hỏi đặt ra: có phải uống càng nhiều inositol càng tốt không, uống bao nhiêu là đủ, và bản chất khoa học đằng sau vai trò của nó là gì."
+      },
+      {
+       "t": 4213,
+       "text": "Cơ thể tự tổng hợp inositol từ glucose với hàm lượng được tính là tương đối đủ, nhưng thực nghiệm trên bệnh nhân lại cho thấy bổ sung cải thiện rất thần kỳ, nên cần xem xét lại."
+      },
+      {
+       "t": 4235,
+       "text": "Theo quan điểm cá nhân bác sĩ, người khỏe mạnh không cần thiết phải bổ sung inositol; người có nguy cơ hoặc có dấu hiệu tổn thương bệnh lý thì có thể bổ sung một cách khoa học, đúng cách để xem cải thiện đến đâu."
+      },
+      {
+       "t": 4260,
+       "text": "Nếu bổ sung mà cải thiện rõ ràng thì chứng tỏ tế bào đang tổn thương ở mức thiếu inositol, và khi đó bắt buộc phải bổ sung."
+      },
+      {
+       "t": 4270,
+       "text": "Tỉ lệ vàng của inositol là 40:1, giữa Myo-inositol (40) và D-chiro-inositol (1); đây là hai đồng phân quan trọng nhất và là tỉ lệ có trong cơ thể."
+      },
+      {
+       "t": 4305,
+       "text": "Hầu hết các nơi trong cơ thể tuân theo tỉ lệ 40:1, nhưng một số nơi khác đi; riêng buồng trứng tỉ lệ lên tới 100:1. Vì vậy khi bổ sung phải chọn đúng tỉ lệ tương thích thì mới hiệu quả."
+      },
+      {
+       "t": 4342,
+       "text": "Trong buồng trứng, vấn đề liên quan đến nội tiết tố của phụ nữ (và cả đàn ông) là tỉ lệ LH/FSH, các hormone của tuyến yên."
+      },
+      {
+       "t": 4382,
+       "text": "Khi Myo-inositol đủ hoặc tăng, nó kích thích tăng FSH (tăng mẫu số) nên tỉ lệ LH/FSH giảm xuống."
+      },
+      {
+       "t": 4407,
+       "text": "Tỉ lệ LH/FSH giảm làm chuyển hóa androgen (hormone sinh dục nam, như testosterone, buồng trứng cũng tiết nhưng ít) sang estrogen (hormone sinh dục nữ), khiến người phụ nữ có xu hướng nữ tính hóa."
+      },
+      {
+       "t": 4478,
+       "text": "Ngược lại, với D-chiro-inositol thì quá trình đảo ngược: androgen tăng, estrogen giảm, dẫn đến nam tính hóa, tức cường androgen (cường hormone sinh dục nam)."
+      },
+      {
+       "t": 4508,
+       "text": "Buồng trứng đa nang là bệnh cảnh rất hay gặp với đặc điểm androgen tăng và estrogen giảm; xét nghiệm cho thấy tỉ lệ Myo:D-chiro không còn 100:1 mà tụt xuống chỉ khoảng 0,2:1, tức giảm quá nhiều."
+      },
+      {
+       "t": 4540,
+       "text": "Tỉ lệ 0,2:1 này gây cường androgen và estrogen xuống rất thấp, làm người phụ nữ có xu hướng biến thành đàn ông."
+      },
+      {
+       "t": 4552,
+       "text": "Triệu chứng đầu tiên của buồng trứng đa nang là kinh nguyệt: chu kỳ kéo dài trên 35 ngày hoặc vô kinh (mất kinh hẳn)."
+      },
+      {
+       "t": 4570,
+       "text": "Dấu hiệu thứ hai là cường androgen (testosterone/androgen cao), biểu hiện bằng việc đàn ông hóa."
+      }
+     ]
+    },
+    {
+     "start": 15001,
+     "end": 15599,
+     "title": "Đa nang buồng trứng, thần kinh, kháng insulin: bổ sung Myo/D-chiro Inositol",
+     "points": [
+      {
+       "t": 4201,
+       "text": "Khi androgen (hormone sinh dục nam) tăng, người phụ nữ có các dấu hiệu nam hóa: mọc ria mép, hói đầu (trán hình chữ M), da nhờn, nhiều mụn trứng cá, đổi giọng; kèm tăng cân vô tội vạ không kiểm soát được dù ăn ít, khó có thai, muộn có thai và vô sinh (thường xuyên gặp). Đây là biểu hiện lâm sàng của buồng trứng đa nang."
+      },
+      {
+       "t": 4231,
+       "text": "Chẩn đoán buồng trứng đa nang bằng siêu âm hoặc cộng hưởng từ: thể tích buồng trứng lớn hơn 10 g (nói trong phụ đề là 10 g), vỏ buồng trứng rất dày."
+      },
+      {
+       "t": 4263,
+       "text": "Vì trứng không rụng được nên các nang trứng dạt ra ngoại vi thay vì tập trung ở trung tâm, xếp thành hình hạt cườm (như vòng hạt cườm đeo tay); các nang khá đều nhau, thường gặp 5-6 mm (có thể từ 2 đến 90 mm theo phụ đề, hay gặp 5-60 mm), khoảng 12-20 nang trên một lát cắt."
+      },
+      {
+       "t": 4295,
+       "text": "Ba tiêu chuẩn siêu âm: kích thước buồng trứng lớn, các nang nhỏ đồng đều, và nang tập trung ngoại vi tạo dấu hiệu vòng hạt cườm. Cơ chế là androgen tăng, estrogen giảm, do myo-inositol giảm rất thấp và chủ yếu chỉ còn D-chiro-inositol."
+      },
+      {
+       "t": 4327,
+       "text": "Ngày xưa điều trị buồng trứng đa nang bằng mổ bóc vỏ buồng trứng hoặc dùng nội tiết nhưng ít hiệu quả, rất khó khăn; nhiều bạn trẻ 17-21 tuổi rơi vào tình trạng bế tắc."
+      },
+      {
+       "t": 4359,
+       "text": "Hướng giải quyết: bổ sung để nâng tỉ lệ myo-inositol lên cao và hạ D-chiro-inositol xuống, ít nhất tỉ lệ 40:1, thậm chí có thể 100:1. Phải do bác sĩ chỉ định, dùng liều khá cao đến rất cao; các nghiên cứu cho thấy cải thiện cực kỳ tốt."
+      },
+      {
+       "t": 4423,
+       "text": "Về thần kinh, mất ngủ: bổ sung inositol sẽ kích thích tạo G3 (theo phụ đề), giúp đi vào giấc ngủ dễ dàng, nên thử khi các phương án khác không khỏi."
+      },
+      {
+       "t": 4453,
+       "text": "Alzheimer: amyloid beta là protein xấu tạo mảng bám amyloid gây thoái hóa nhu mô não; inositol được đề cập trong nhóm bệnh thần kinh này."
+      },
+      {
+       "t": 4484,
+       "text": "Các vấn đề thần kinh khác có thể áp dụng: trầm cảm, rối loạn lưỡng cực, sợ hãi quá mức, ám ảnh cưỡng chế, động kinh, và suy giảm trí nhớ (nhớ nhớ quên quên, sa sút trí tuệ không thuộc Alzheimer, khả năng nhớ đột nhiên rất kém)."
+      },
+      {
+       "t": 4515,
+       "text": "Với nhóm thần kinh này ưu tiên scyllo-inositol (silo, đồng phân dạng dãn cách, tối ưu để đi vào thần kinh), nhưng vẫn không quên bổ sung myo và D-chiro theo tỉ lệ 40:1, kết hợp để xem mức cải thiện."
+      },
+      {
+       "t": 4546,
+       "text": "Vấn đề thứ ba là chuyển hóa (cơ quan chuyển hóa quan trọng nhất là gan), trước hết là kháng insulin liên quan đến tiểu đường. Đái tháo đường típ 2 chắc chắn có kháng insulin; típ 1 có thể có hoặc không."
+      },
+      {
+       "t": 4609,
+       "text": "Biểu hiện lâm sàng của kháng insulin: tích mỡ trung tâm/mỡ tạng gây to bụng (tăng tỉ số vòng eo/vòng mông); tích mỡ vùng đầu mặt cổ khiến mắt húp, má chảy xệ, nọng cằm, da nhão, mặt thũng, cổ có ngấn; mỡ dưới da hai bên vai (vai u thịt bắp), mỡ vùng mông và đùi tăng."
+      },
+      {
+       "t": 4667,
+       "text": "Dấu hiệu da khác: gai đen (nay rất nhiều ở trẻ em) và các mụn thịt nhỏ nổi ở vùng cổ ở người tiền tiểu đường, tiểu đường, kháng insulin."
+      },
+      {
+       "t": 4703,
+       "text": "Triệu chứng toàn thân: mệt mỏi, luôn buồn ngủ nhưng lại không ngủ được; ở phụ nữ tóc rụng, thưa nhưng lông các nơi (ria mép, lông chân, lông mu, lông nách) lại mọc dài hơn, tức rụng tóc và rậm lông."
+      },
+      {
+       "t": 4733,
+       "text": "Dấu hiệu xét nghiệm của kháng insulin: rối loạn mỡ máu, tiểu đường và tiền tiểu đường."
+      },
+      {
+       "t": 4757,
+       "text": "Với kháng insulin ưu tiên bổ sung myo-inositol trên D-chiro-inositol tỉ lệ 40:1; các báo cáo cho thấy cải thiện ngoạn mục, nên thử ở người khó khống chế tiểu đường."
+      },
+      {
+       "t": 4780,
+       "text": "Cách dùng: hoặc mua sản phẩm tích hợp đúng tỉ lệ 40:1, hoặc mua tách rời nhưng phải uống sao cho khi myo là 40 thì D-chiro đạt 1."
+      }
+     ]
+    },
+    {
+     "start": 15601,
+     "end": 16068,
+     "title": "Inositol: tác dụng trên chuyển hóa, miễn dịch, tuyến giáp, ruột, cơ",
+     "points": [
+      {
+       "t": 4801,
+       "text": "Ngoài kháng insulin và đường huyết, sau khi uống inositol mỡ máu giảm khá nhiều, gan nhiễm mỡ giảm, mỡ nội tạng và mỡ dưới da cũng giảm, nên cơ thể đẹp lên; đây là lý do sản phẩm được quan tâm vì thay đổi chất lượng cuộc sống và tình trạng bệnh lý."
+      },
+      {
+       "t": 4832,
+       "text": "Từ cải thiện kháng insulin, áp dụng sang đái tháo đường và rối loạn mỡ máu là điều đương nhiên; mỡ máu là vấn đề rất quan trọng."
+      },
+      {
+       "t": 4863,
+       "text": "Hệ miễn dịch là nhóm tác dụng thứ tư: khi bổ sung inositol theo tỉ lệ 40:1 (hai dạng đồng phân), hệ miễn dịch cải thiện, giảm các tình trạng viêm nhiễm và tổn thương khác."
+      },
+      {
+       "t": 4896,
+       "text": "Tuyến giáp là nhóm thứ năm: với bệnh Hashimoto, inositol được cho là rất tốt, trong khi hiện nay đa số người bệnh Hashimoto gần như bó tay và dần tiến tới suy giáp."
+      },
+      {
+       "t": 4896,
+       "text": "Khi bổ sung, nhu mô tuyến giáp phục hồi tốt, có thể thoát khỏi tình trạng Hashimoto, kể cả những trường hợp đang viêm tổn thương rất nặng hoặc đã rơi vào cường giáp hay suy giáp."
+      },
+      {
+       "t": 4926,
+       "text": "Nhóm thứ sáu là các tổn thương khác: da (làm đẹp, ví dụ đắp dạng sản phẩm chứa inositol lên da)."
+      },
+      {
+       "t": 4956,
+       "text": "Đường ruột: bổ sung tỉ lệ 40:1 theo nghiên cứu giải quyết được hội chứng ruột kích thích, khắc phục hội chứng rò rỉ ruột, và cải thiện đau dạ dày, táo bón, trào ngược."
+      },
+      {
+       "t": 4973,
+       "text": "Ngoài ra còn có mắt (đục thủy tinh thể, nhìn mờ), thận và hệ tiết niệu."
+      },
+      {
+       "t": 4987,
+       "text": "Cơ: trong các phòng gym người ta dùng tỉ lệ 40:1 để kích thích phát triển cơ."
+      },
+      {
+       "t": 5001,
+       "text": "Với trường hợp teo cơ, giảm khối lượng cơ ở các chi mà không cải thiện được, có thể bổ sung theo tỉ lệ 40:1 kết hợp vận động để tăng khối cơ."
+      },
+      {
+       "t": 5019,
+       "text": "Kết luận: vitamin B8 (gọi theo thói quen là inositol) nếu hiểu đúng thì ẩn chứa nhiều tác dụng; nếu hiểu sai thì bị lãng quên. Hiện đã có sản phẩm bán trên thị trường và sẽ còn được khám phá thêm nhiều ứng dụng."
+      },
+      {
+       "t": 5051,
+       "text": "Bài nói có hai mục tiêu: giúp hiểu rõ inositol là gì và ứng dụng ban đầu trong một số trường hợp; tác dụng đầy đủ cần chờ thêm kết quả nghiên cứu."
+      },
+      {
+       "t": 5063,
+       "text": "Uống inositol giống đường glucose nhưng không gây tăng đường huyết, nên có thể dùng trong các bệnh lý nêu trên, theo dõi mức độ cải thiện và cá thể hóa cho từng người."
+      },
+      {
+       "t": 5084,
+       "text": "Inositol là sản phẩm rất quan trọng, nhưng vì bị loại khỏi danh mục vitamin B8 nên hiện ít được chú ý."
+      },
+      {
+       "t": 5114,
+       "text": "Người dẫn chương trình tóm lại: đã hiểu inositol là gì, vai trò trong cơ thể, cấu trúc dạng ghế và dạng giãn cách, các đồng phân hiệu quả, và rằng sự sống vận hành theo những tỉ lệ nhất định, vừa vặn, không thừa thãi để có sức khỏe bền vững."
+      }
+     ]
+    }
+   ],
+   "t": "Số 130: Vitamin B8 (Inositol): Những vai trò sống còn ít ai ngờ tới #BacsiTranVanPhucOfficial",
+   "o": 15,
+   "model": "claude-sonnet-5-5",
+   "at": "2026-12-19T13:27:36Z",
+   "dur": 16069
   }
  }
 }
